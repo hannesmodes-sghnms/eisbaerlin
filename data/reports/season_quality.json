@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "game_type": 1,
-  "generated_at_utc": "2026-11-21T11:30:09Z",
+  "generated_at_utc": "2026-11-22T11:44:35Z",
   "totals": {
     "matches": 120,
     "player_match_rows": 4959,
@@ -1395,7 +1395,7 @@
       "goal_shots": 718,
       "player_game_rows": 6270,
       "hard_failures": 0,
-      "warnings": 205
+      "warnings": 204
     },
     "hard_failures": [],
     "warnings": [
@@ -2142,15 +2142,6 @@
         "team_id": 9,
         "details": {
           "time_s": 1288
-        }
-      },
-      {
-        "code": "goal_balance_attendant_disagreement",
-        "message": "EQ goal has 5v4 attendants; possible delayed penalty/extra attacker",
-        "match_id": 4510,
-        "team_id": 8,
-        "details": {
-          "time_s": 484
         }
       },
       {

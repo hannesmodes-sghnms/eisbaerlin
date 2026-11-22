@@ -1,6 +1,6 @@
 # DEL 2026/27 data quality
 
-Generated: 2026-11-21T11:30:09Z
+Generated: 2026-11-22T11:44:35Z
 
 ## Totals
 
@@ -28,7 +28,7 @@ Generated: 2026-11-21T11:30:09Z
 ## Cross-source integrity
 
 - Hard failures: 0
-- Warnings: 205
+- Warnings: 204
 - Goal events checked: 729
 - Goal shots checked: 718
 
@@ -84,7 +84,7 @@ Generated: 2026-11-21T11:30:09Z
 - goal_balance_attendant_disagreement: match 4443 · EQ goal has 6v5 attendants; possible delayed penalty/extra attacker
 - goal_balance_attendant_disagreement: match 4444 · EQ goal has 6v5 attendants; possible delayed penalty/extra attacker
 - goal_balance_attendant_disagreement: match 4448 · EQ goal has 6v5 attendants; possible delayed penalty/extra attacker
-- … 155 more
+- … 154 more
 
 ## Per match
 
