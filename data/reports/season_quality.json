@@ -1,46 +1,46 @@
 {
   "season": 2026,
   "game_type": 1,
-  "generated_at_utc": "2026-11-22T11:44:35Z",
+  "generated_at_utc": "2026-11-23T13:20:44Z",
   "totals": {
-    "matches": 120,
-    "player_match_rows": 4959,
-    "shifts": 92184,
-    "shots": 12957,
-    "faceoffs": 7034,
-    "events": 3029,
-    "player_game_stats": 6270,
-    "team_game_stats": 240,
+    "matches": 127,
+    "player_match_rows": 5246,
+    "shifts": 97487,
+    "shots": 13716,
+    "faceoffs": 7427,
+    "events": 3207,
+    "player_game_stats": 6646,
+    "team_game_stats": 254,
     "unclassified_shots": 0,
-    "reconstructed_goal_shots": 5
+    "reconstructed_goal_shots": 6
   },
   "on_ice_quality": {
-    "boundary_adjusted": 72,
-    "event_special": 3,
-    "exact": 12813,
-    "low_confidence": 69
+    "boundary_adjusted": 76,
+    "event_special": 4,
+    "exact": 13566,
+    "low_confidence": 70
   },
   "manpower": {
-    "5v5": 9455,
-    "5v4": 2066,
-    "4v5": 483,
-    "6v5": 317,
-    "4v4": 143,
+    "5v5": 10017,
+    "5v4": 2171,
+    "4v5": 513,
+    "6v5": 341,
+    "4v4": 151,
     "3v3": 116,
-    "5v3": 87,
-    "5v6": 77,
-    "4v3": 49,
-    "6v4": 48,
-    "0v0": 33,
+    "5v3": 94,
+    "5v6": 86,
+    "6v4": 57,
+    "4v3": 51,
+    "0v0": 34,
     "3v5": 24,
     "3v4": 11,
+    "4v6": 5,
     "7v5": 5,
-    "4v6": 4,
     "5v2": 4,
+    "PS": 4,
     "10v7": 3,
     "2v5": 3,
     "6v3": 3,
-    "PS": 3,
     "10v6": 2,
     "5v10": 2,
     "6v10": 2,
@@ -62,8 +62,8 @@
     "9v6": 1,
     "9v7": 1
   },
-  "dzone_faceoff_to_shot_10s": 121,
-  "dzone_faceoff_win_to_shot_10s": 92,
+  "dzone_faceoff_to_shot_10s": 129,
+  "dzone_faceoff_win_to_shot_10s": 98,
   "per_match": [
     {
       "match_id": 4389,
@@ -1384,18 +1384,95 @@
       "shifts": 762,
       "boundary_adjusted": 0,
       "low_confidence": 0
+    },
+    {
+      "match_id": 4511,
+      "match_date": "2026-11-22",
+      "home_team_name": "Nürnberg Ice Tigers",
+      "away_team_name": "Pinguins Bremerhaven",
+      "shots": 100,
+      "faceoffs": 48,
+      "shifts": 713,
+      "boundary_adjusted": 0,
+      "low_confidence": 0
+    },
+    {
+      "match_id": 4512,
+      "match_date": "2026-11-22",
+      "home_team_name": "Adler Mannheim",
+      "away_team_name": "Kölner Haie",
+      "shots": 111,
+      "faceoffs": 58,
+      "shifts": 725,
+      "boundary_adjusted": 1,
+      "low_confidence": 0
+    },
+    {
+      "match_id": 4513,
+      "match_date": "2026-11-22",
+      "home_team_name": "ERC Ingolstadt",
+      "away_team_name": "EHC Red Bull München",
+      "shots": 115,
+      "faceoffs": 66,
+      "shifts": 791,
+      "boundary_adjusted": 1,
+      "low_confidence": 0
+    },
+    {
+      "match_id": 4514,
+      "match_date": "2026-11-22",
+      "home_team_name": "Iserlohn Roosters",
+      "away_team_name": "Löwen Frankfurt",
+      "shots": 88,
+      "faceoffs": 43,
+      "shifts": 768,
+      "boundary_adjusted": 0,
+      "low_confidence": 0
+    },
+    {
+      "match_id": 4515,
+      "match_date": "2026-11-22",
+      "home_team_name": "Straubing Tigers",
+      "away_team_name": "Eisbären Berlin",
+      "shots": 119,
+      "faceoffs": 58,
+      "shifts": 768,
+      "boundary_adjusted": 1,
+      "low_confidence": 0
+    },
+    {
+      "match_id": 4516,
+      "match_date": "2026-11-22",
+      "home_team_name": "Schwenninger Wild Wings",
+      "away_team_name": "Augsburger Panther",
+      "shots": 106,
+      "faceoffs": 68,
+      "shifts": 838,
+      "boundary_adjusted": 1,
+      "low_confidence": 1
+    },
+    {
+      "match_id": 4517,
+      "match_date": "2026-11-22",
+      "home_team_name": "Krefeld Pinguine",
+      "away_team_name": "Grizzlys Wolfsburg",
+      "shots": 120,
+      "faceoffs": 52,
+      "shifts": 700,
+      "boundary_adjusted": 0,
+      "low_confidence": 0
     }
   ],
   "integrity": {
     "checks": {
-      "team_game_matches": 120,
-      "matches": 120,
-      "team_game_rows": 240,
-      "goal_events": 729,
-      "goal_shots": 718,
-      "player_game_rows": 6270,
+      "team_game_matches": 127,
+      "matches": 127,
+      "team_game_rows": 254,
+      "goal_events": 782,
+      "goal_shots": 771,
+      "player_game_rows": 6646,
       "hard_failures": 0,
-      "warnings": 204
+      "warnings": 211
     },
     "hard_failures": [],
     "warnings": [
@@ -2142,6 +2219,36 @@
         "team_id": 9,
         "details": {
           "time_s": 1288
+        }
+      },
+      {
+        "code": "goal_attendants_incomplete",
+        "message": "goal attendants do not resolve to 3..6 skaters per side",
+        "match_id": 4513,
+        "team_id": 1,
+        "details": {
+          "time_s": 957,
+          "for_count": 1,
+          "against_count": 0
+        }
+      },
+      {
+        "code": "reconstructed_goal_shot",
+        "message": "official goal event was missing from the DEL shot feed and was reconstructed without coordinates",
+        "match_id": 4514,
+        "team_id": 7,
+        "details": {
+          "event_time_s": 3542,
+          "shot_id": -28451
+        }
+      },
+      {
+        "code": "goal_balance_attendant_disagreement",
+        "message": "EQ goal has 6v5 attendants; possible delayed penalty/extra attacker",
+        "match_id": 4516,
+        "team_id": 15,
+        "details": {
+          "time_s": 3559
         }
       },
       {
@@ -3603,6 +3710,38 @@
         }
       },
       {
+        "code": "implausible_manpower",
+        "message": "1 shot(s) have incomplete/overlapping shift context",
+        "match_id": 4513,
+        "details": {
+          "shots": 1,
+          "for_range": [
+            1,
+            1
+          ],
+          "against_range": [
+            0,
+            0
+          ]
+        }
+      },
+      {
+        "code": "implausible_manpower",
+        "message": "1 shot(s) have incomplete/overlapping shift context",
+        "match_id": 4516,
+        "details": {
+          "shots": 1,
+          "for_range": [
+            0,
+            0
+          ],
+          "against_range": [
+            0,
+            0
+          ]
+        }
+      },
+      {
         "code": "player_attempts_vs_shots",
         "message": "sum of player shot attempts differs from raw shot-feed attempts",
         "match_id": 4433,
@@ -3683,6 +3822,26 @@
         }
       },
       {
+        "code": "player_attempts_vs_shots",
+        "message": "sum of player shot attempts differs from raw shot-feed attempts",
+        "match_id": 4514,
+        "team_id": 7,
+        "details": {
+          "player_attempts": 41,
+          "shot_feed_attempts": 42
+        }
+      },
+      {
+        "code": "player_sog_vs_shots",
+        "message": "sum of player SOG differs from raw shot-feed SOG",
+        "match_id": 4514,
+        "team_id": 7,
+        "details": {
+          "player_sog": 17,
+          "shot_feed_sog": 18
+        }
+      },
+      {
         "code": "player_faceoffs_vs_feed",
         "message": "player faceoff totals differ from raw faceoff feed",
         "match_id": 4486,
@@ -3698,7 +3857,7 @@
   },
   "pipeline": {
     "schedule_matches": 364,
-    "completed_matches": 123,
+    "completed_matches": 130,
     "failed_downloads": 0,
     "failed_imports": 3,
     "import_errors": [

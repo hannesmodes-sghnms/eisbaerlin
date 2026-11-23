@@ -1637,7 +1637,7 @@
     {
       "match_id": 4511,
       "start_date": "2026-11-22 14:00:00",
-      "status": "BEFORE_MATCH",
+      "status": "AFTER_MATCH",
       "home_team_id": 14,
       "home_team_name": "Nürnberg Ice Tigers",
       "away_team_id": 9,
@@ -1650,7 +1650,7 @@
     {
       "match_id": 4513,
       "start_date": "2026-11-22 14:00:00",
-      "status": "BEFORE_MATCH",
+      "status": "AFTER_MATCH",
       "home_team_id": 1,
       "home_team_name": "ERC Ingolstadt",
       "away_team_id": 12,
@@ -1663,7 +1663,7 @@
     {
       "match_id": 4515,
       "start_date": "2026-11-22 14:00:00",
-      "status": "BEFORE_MATCH",
+      "status": "AFTER_MATCH",
       "home_team_id": 6,
       "home_team_name": "Straubing Tigers",
       "away_team_id": 3,
@@ -1676,7 +1676,7 @@
     {
       "match_id": 4512,
       "start_date": "2026-11-22 16:30:00",
-      "status": "BEFORE_MATCH",
+      "status": "AFTER_MATCH",
       "home_team_id": 2,
       "home_team_name": "Adler Mannheim",
       "away_team_id": 11,
@@ -1689,7 +1689,7 @@
     {
       "match_id": 4516,
       "start_date": "2026-11-22 16:30:00",
-      "status": "BEFORE_MATCH",
+      "status": "AFTER_MATCH",
       "home_team_id": 15,
       "home_team_name": "Schwenninger Wild Wings",
       "away_team_id": 13,
@@ -1702,7 +1702,7 @@
     {
       "match_id": 4514,
       "start_date": "2026-11-22 18:00:00",
-      "status": "BEFORE_MATCH",
+      "status": "AFTER_MATCH",
       "home_team_id": 7,
       "home_team_name": "Iserlohn Roosters",
       "away_team_id": 44,
@@ -1715,7 +1715,7 @@
     {
       "match_id": 4517,
       "start_date": "2026-11-22 19:00:00",
-      "status": "BEFORE_MATCH",
+      "status": "AFTER_MATCH",
       "home_team_id": 5,
       "home_team_name": "Krefeld Pinguine",
       "away_team_id": 8,

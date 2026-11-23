@@ -1,36 +1,36 @@
 # DEL 2026/27 data quality
 
-Generated: 2026-11-22T11:44:35Z
+Generated: 2026-11-23T13:20:44Z
 
 ## Totals
 
-- Matches: 120
-- Shots: 12957
-- Shifts: 92184
-- Faceoffs: 7034
-- Events: 3029
-- Player game stats: 6270
-- Team game stats: 240
+- Matches: 127
+- Shots: 13716
+- Shifts: 97487
+- Faceoffs: 7427
+- Events: 3207
+- Player game stats: 6646
+- Team game stats: 254
 - Unclassified shot zones: 0
-- Reconstructed goal shots: 5
+- Reconstructed goal shots: 6
 
 ## On-ice quality
 
-- Exact: 12813
-- Boundary adjusted: 72
-- Low confidence: 69
+- Exact: 13566
+- Boundary adjusted: 76
+- Low confidence: 70
 
 ## D-zone faceoff sequences
 
-- D-zone faceoff -> shot <=10s: 121
-- Won D-zone faceoff -> shot <=10s: 92
+- D-zone faceoff -> shot <=10s: 129
+- Won D-zone faceoff -> shot <=10s: 98
 
 ## Cross-source integrity
 
 - Hard failures: 0
-- Warnings: 204
-- Goal events checked: 729
-- Goal shots checked: 718
+- Warnings: 211
+- Goal events checked: 782
+- Goal shots checked: 771
 
 ### Warnings
 
@@ -84,7 +84,7 @@ Generated: 2026-11-22T11:44:35Z
 - goal_balance_attendant_disagreement: match 4443 · EQ goal has 6v5 attendants; possible delayed penalty/extra attacker
 - goal_balance_attendant_disagreement: match 4444 · EQ goal has 6v5 attendants; possible delayed penalty/extra attacker
 - goal_balance_attendant_disagreement: match 4448 · EQ goal has 6v5 attendants; possible delayed penalty/extra attacker
-- … 154 more
+- … 161 more
 
 ## Per match
 
@@ -210,3 +210,10 @@ Generated: 2026-11-22T11:44:35Z
 | 4508 | 2026-11-20 | Pinguins Bremerhaven – Adler Mannheim | 107 | 69 | 758 | 1 | 0 |
 | 4509 | 2026-11-20 | EHC Red Bull München – Kölner Haie | 101 | 62 | 802 | 2 | 0 |
 | 4510 | 2026-11-20 | Grizzlys Wolfsburg – Iserlohn Roosters | 100 | 59 | 762 | 0 | 0 |
+| 4511 | 2026-11-22 | Nürnberg Ice Tigers – Pinguins Bremerhaven | 100 | 48 | 713 | 0 | 0 |
+| 4512 | 2026-11-22 | Adler Mannheim – Kölner Haie | 111 | 58 | 725 | 1 | 0 |
+| 4513 | 2026-11-22 | ERC Ingolstadt – EHC Red Bull München | 115 | 66 | 791 | 1 | 0 |
+| 4514 | 2026-11-22 | Iserlohn Roosters – Löwen Frankfurt | 88 | 43 | 768 | 0 | 0 |
+| 4515 | 2026-11-22 | Straubing Tigers – Eisbären Berlin | 119 | 58 | 768 | 1 | 0 |
+| 4516 | 2026-11-22 | Schwenninger Wild Wings – Augsburger Panther | 106 | 68 | 838 | 1 | 1 |
+| 4517 | 2026-11-22 | Krefeld Pinguine – Grizzlys Wolfsburg | 120 | 52 | 700 | 0 | 0 |
