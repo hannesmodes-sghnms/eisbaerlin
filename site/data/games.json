@@ -4,7 +4,7 @@
     "abbr": "EBB",
     "name": "Eisbären Berlin"
   },
-  "generated_at": "2026-11-23T13:20:58.817044+00:00",
+  "generated_at": "2026-11-24T14:02:09.681527+00:00",
   "completed_games": [
     {
       "match_id": 4515,
@@ -302,7 +302,7 @@
       ],
       "del_insight": {
         "available": true,
-        "snapshot_at": "2026-11-23T13:20:51Z",
+        "snapshot_at": "2026-11-24T14:02:03Z",
         "rows": [
           {
             "label": "Pässe",
@@ -743,7 +743,7 @@
       ],
       "del_insight": {
         "available": true,
-        "snapshot_at": "2026-11-23T13:20:51Z",
+        "snapshot_at": "2026-11-24T14:02:03Z",
         "rows": [
           {
             "label": "Pässe",
@@ -1189,7 +1189,7 @@
       ],
       "del_insight": {
         "available": true,
-        "snapshot_at": "2026-11-23T13:20:51Z",
+        "snapshot_at": "2026-11-24T14:02:03Z",
         "rows": [
           {
             "label": "Pässe",

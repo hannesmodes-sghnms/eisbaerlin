@@ -3793,6 +3793,19 @@
       ]
     },
     {
+      "match_id": 4679,
+      "start_date": "2027-02-02 19:00:00",
+      "status": "BEFORE_MATCH",
+      "home_team_id": 9,
+      "home_team_name": "Pinguins Bremerhaven",
+      "away_team_id": 12,
+      "away_team_name": "EHC Red Bull München",
+      "source_schedule_keys": [
+        "league-team-matches/2026/1/12.json",
+        "league-team-matches/2026/1/9.json"
+      ]
+    },
+    {
       "match_id": 4677,
       "start_date": "2027-02-02 19:30:00",
       "status": "BEFORE_MATCH",
@@ -3816,19 +3829,6 @@
       "source_schedule_keys": [
         "league-team-matches/2026/1/14.json",
         "league-team-matches/2026/1/2.json"
-      ]
-    },
-    {
-      "match_id": 4679,
-      "start_date": "2027-02-02 19:30:00",
-      "status": "BEFORE_MATCH",
-      "home_team_id": 9,
-      "home_team_name": "Pinguins Bremerhaven",
-      "away_team_id": 12,
-      "away_team_name": "EHC Red Bull München",
-      "source_schedule_keys": [
-        "league-team-matches/2026/1/12.json",
-        "league-team-matches/2026/1/9.json"
       ]
     },
     {

@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "game_type": 1,
-  "generated_at_utc": "2026-11-23T13:20:44Z",
+  "generated_at_utc": "2026-11-24T14:01:56Z",
   "totals": {
     "matches": 127,
     "player_match_rows": 5246,
@@ -1472,7 +1472,7 @@
       "goal_shots": 771,
       "player_game_rows": 6646,
       "hard_failures": 0,
-      "warnings": 211
+      "warnings": 212
     },
     "hard_failures": [],
     "warnings": [
@@ -2219,6 +2219,19 @@
         "team_id": 9,
         "details": {
           "time_s": 1288
+        }
+      },
+      {
+        "code": "goal_scorer_disagreement",
+        "message": "official scorer differs from shot-feed shooter",
+        "match_id": 4512,
+        "team_id": 11,
+        "details": {
+          "event_time_s": 820,
+          "shot_time_s": 819,
+          "official_scorer": 2172,
+          "shot_player": 2113,
+          "shot_id": 1662693
         }
       },
       {

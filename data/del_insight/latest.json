@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-11-23T13:20:51Z",
+  "generated_at_utc": "2026-11-24T14:02:03Z",
   "season": "2026-27",
   "phase": "hauptrunde",
   "source": "PENNY DEL / Wisehockey public player statistics",
@@ -3348,20 +3348,20 @@
       "jersey": 57,
       "player_name": "Brady Austin",
       "position": "V",
-      "passes_completed": 383,
-      "passes_attempted": 442,
-      "pass_pct": 86.65,
-      "total_pass_distance_m": 4856,
-      "forward_pass_distance_m": 2001,
+      "passes_completed": 384,
+      "passes_attempted": 443,
+      "pass_pct": 86.68,
+      "total_pass_distance_m": 4873,
+      "forward_pass_distance_m": 2016,
       "received_passes": 314,
       "pcw_won": 81,
       "pcw_total": 141,
       "pcw_pct": 57.45,
       "blocked_shots": 12,
-      "xg_sum": 1.34,
+      "xg_sum": 1.32,
       "xg_avg": 0.02,
-      "goals": 4,
-      "xg_diff": 2.66
+      "goals": 3,
+      "xg_diff": 1.68
     },
     {
       "player_id": 4243,
@@ -3799,15 +3799,15 @@
       "pass_pct": 81.82,
       "total_pass_distance_m": 869,
       "forward_pass_distance_m": 279,
-      "received_passes": 123,
+      "received_passes": 124,
       "pcw_won": 27,
       "pcw_total": 64,
       "pcw_pct": 42.19,
       "blocked_shots": 2,
-      "xg_sum": 2.1,
-      "xg_avg": 0.07,
-      "goals": 2,
-      "xg_diff": -0.1
+      "xg_sum": 2.14,
+      "xg_avg": 0.06,
+      "goals": 3,
+      "xg_diff": 0.86
     },
     {
       "player_id": 1491,
@@ -6706,19 +6706,19 @@
     },
     {
       "team_id": 11,
-      "passes_completed": 5830,
-      "passes_attempted": 7039,
-      "pass_pct": 82.82,
-      "total_pass_distance_m": 62891,
-      "forward_pass_distance_m": 21173,
-      "received_passes": 5916,
+      "passes_completed": 5831,
+      "passes_attempted": 7040,
+      "pass_pct": 82.83,
+      "total_pass_distance_m": 62908,
+      "forward_pass_distance_m": 21188,
+      "received_passes": 5917,
       "pcw_won": 1784,
       "pcw_total": 3352,
       "pcw_pct": 53.22,
       "blocked_shots": 148,
-      "xg_sum": 62.65,
+      "xg_sum": 62.67,
       "goals": 63,
-      "xg_diff": 0.35,
+      "xg_diff": 0.33,
       "players": 29,
       "xg_per_game": null
     },
@@ -6813,5 +6813,5 @@
       "xg_per_game": null
     }
   ],
-  "content_sha256": "a776649aad44639ec1b41b988d02e029d1aa03d0f6a9de17d354773561161803"
+  "content_sha256": "4ef5b5b8f3bcbb4e857f3b6e41facd28b07e0d245983a945c139e152b88c6a79"
 }
