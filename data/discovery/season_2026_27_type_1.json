@@ -1728,7 +1728,7 @@
     {
       "match_id": 4518,
       "start_date": "2026-11-24 19:30:00",
-      "status": "BEFORE_MATCH",
+      "status": "AFTER_MATCH",
       "home_team_id": 3,
       "home_team_name": "Eisbären Berlin",
       "away_team_id": 44,
@@ -1741,7 +1741,7 @@
     {
       "match_id": 4519,
       "start_date": "2026-11-24 19:30:00",
-      "status": "BEFORE_MATCH",
+      "status": "AFTER_MATCH",
       "home_team_id": 13,
       "home_team_name": "Augsburger Panther",
       "away_team_id": 5,
@@ -1754,7 +1754,7 @@
     {
       "match_id": 4520,
       "start_date": "2026-11-24 19:30:00",
-      "status": "BEFORE_MATCH",
+      "status": "AFTER_MATCH",
       "home_team_id": 1,
       "home_team_name": "ERC Ingolstadt",
       "away_team_id": 9,
@@ -1767,7 +1767,7 @@
     {
       "match_id": 4521,
       "start_date": "2026-11-24 19:30:00",
-      "status": "BEFORE_MATCH",
+      "status": "AFTER_MATCH",
       "home_team_id": 6,
       "home_team_name": "Straubing Tigers",
       "away_team_id": 2,
@@ -1780,7 +1780,7 @@
     {
       "match_id": 4522,
       "start_date": "2026-11-24 19:30:00",
-      "status": "BEFORE_MATCH",
+      "status": "AFTER_MATCH",
       "home_team_id": 11,
       "home_team_name": "Kölner Haie",
       "away_team_id": 14,

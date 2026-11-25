@@ -4,8 +4,20 @@
     "abbr": "EBB",
     "name": "Eisbären Berlin"
   },
-  "generated_at": "2026-11-24T14:02:09.681527+00:00",
+  "generated_at": "2026-11-25T13:15:53.805049+00:00",
   "completed_games": [
+    {
+      "match_id": 4518,
+      "date": "2026-11-24",
+      "home_team_name": "Eisbären Berlin",
+      "away_team_name": "Löwen Frankfurt",
+      "home_score": 7,
+      "away_score": 1,
+      "ebb_home": true,
+      "opponent_name": "Löwen Frankfurt",
+      "label": "2026-11-24 · Eisbären Berlin 7:1 Löwen Frankfurt",
+      "data_path": "data/games/4518.json"
+    },
     {
       "match_id": 4515,
       "date": "2026-11-22",
@@ -225,447 +237,6 @@
   ],
   "upcoming_games": [
     {
-      "match_id": 4518,
-      "start_date": "2026-11-24 19:30:00",
-      "home_team_id": 3,
-      "home_team_name": "Eisbären Berlin",
-      "away_team_id": 44,
-      "away_team_name": "Löwen Frankfurt",
-      "ebb_home": true,
-      "opponent_name": "Löwen Frankfurt",
-      "opponent_team_id": 44,
-      "opponent_abbr": "FRA",
-      "key_stats": [
-        {
-          "label": "Bilanz",
-          "key": "record",
-          "kind": "text",
-          "ebb": "13-5",
-          "opponent": "5-13"
-        },
-        {
-          "label": "Corsi 5v5 %",
-          "key": "corsi_5v5_pct",
-          "kind": "percent",
-          "ebb": 56.737,
-          "opponent": 44.777
-        },
-        {
-          "label": "Corsi / Spiel",
-          "key": "corsi_per_game",
-          "kind": "decimal",
-          "ebb": 59.44,
-          "opponent": 47.11
-        },
-        {
-          "label": "SOG / Spiel",
-          "key": "sog_per_game",
-          "kind": "decimal",
-          "ebb": 32.61,
-          "opponent": 25.11
-        },
-        {
-          "label": "Slot Attempts / Spiel",
-          "key": "slot_per_game",
-          "kind": "decimal",
-          "ebb": 16.5,
-          "opponent": 12.0
-        },
-        {
-          "label": "Tore / Spiel",
-          "key": "goals_per_game",
-          "kind": "decimal",
-          "ebb": 3.67,
-          "opponent": 2.22
-        },
-        {
-          "label": "Gegentore / Spiel",
-          "key": "goals_against_per_game",
-          "kind": "decimal",
-          "ebb": 2.17,
-          "opponent": 2.72
-        },
-        {
-          "label": "PDO 5v5",
-          "key": "pdo_5v5",
-          "kind": "decimal",
-          "ebb": 104.142,
-          "opponent": 98.261
-        },
-        {
-          "label": "Zeit in Führung / Spiel",
-          "key": "time_leading_per_game_s",
-          "kind": "time",
-          "ebb": 1686,
-          "opponent": 730
-        }
-      ],
-      "del_insight": {
-        "available": true,
-        "snapshot_at": "2026-11-24T14:02:03Z",
-        "rows": [
-          {
-            "label": "Pässe",
-            "ebb": "4797 / 5831",
-            "opponent": "4469 / 5337",
-            "kind": "text"
-          },
-          {
-            "label": "Passquote",
-            "ebb": 82.27,
-            "opponent": 83.74,
-            "kind": "percent"
-          },
-          {
-            "label": "Puck Contests",
-            "ebb": "2054 / 3828",
-            "opponent": "1990 / 3664",
-            "kind": "text"
-          },
-          {
-            "label": "PCW%",
-            "ebb": 53.66,
-            "opponent": 54.31,
-            "kind": "percent"
-          },
-          {
-            "label": "xG Summe",
-            "ebb": 60.23,
-            "opponent": 42.8,
-            "kind": "decimal2"
-          },
-          {
-            "label": "xG / Spiel",
-            "ebb": 3.35,
-            "opponent": 2.38,
-            "kind": "decimal2"
-          }
-        ]
-      },
-      "ebb_recent": [
-        {
-          "match_id": 4515,
-          "match_date": "2026-11-22",
-          "opponent_team_id": 6,
-          "opponent_shortcut": "STR",
-          "opponent_name": "Straubing Tigers",
-          "home_road": "visitor",
-          "goals_for": 6,
-          "goals_against": 4,
-          "corsi_5v5_pct": 59.341,
-          "slot_attempts_for": 19,
-          "pdo_5v5": 101.667,
-          "result": "6:4",
-          "outcome": "W"
-        },
-        {
-          "match_id": 4505,
-          "match_date": "2026-11-20",
-          "opponent_team_id": 1,
-          "opponent_shortcut": "ING",
-          "opponent_name": "ERC Ingolstadt",
-          "home_road": "home",
-          "goals_for": 5,
-          "goals_against": 3,
-          "corsi_5v5_pct": 67.416,
-          "slot_attempts_for": 20,
-          "pdo_5v5": 105.255,
-          "result": "5:3",
-          "outcome": "W"
-        },
-        {
-          "match_id": 4503,
-          "match_date": "2026-11-15",
-          "opponent_team_id": 15,
-          "opponent_shortcut": "SWW",
-          "opponent_name": "Schwenninger Wild Wings",
-          "home_road": "home",
-          "goals_for": 2,
-          "goals_against": 4,
-          "corsi_5v5_pct": 61.333,
-          "slot_attempts_for": 17,
-          "pdo_5v5": 86.639,
-          "result": "2:4",
-          "outcome": "L"
-        },
-        {
-          "match_id": 4491,
-          "match_date": "2026-11-13",
-          "opponent_team_id": 8,
-          "opponent_shortcut": "WOB",
-          "opponent_name": "Grizzlys Wolfsburg",
-          "home_road": "visitor",
-          "goals_for": 3,
-          "goals_against": 4,
-          "corsi_5v5_pct": 57.895,
-          "slot_attempts_for": 18,
-          "pdo_5v5": 100.571,
-          "result": "3:4",
-          "outcome": "L"
-        },
-        {
-          "match_id": 4484,
-          "match_date": "2026-11-01",
-          "opponent_team_id": 2,
-          "opponent_shortcut": "MAN",
-          "opponent_name": "Adler Mannheim",
-          "home_road": "home",
-          "goals_for": 1,
-          "goals_against": 3,
-          "corsi_5v5_pct": 60.204,
-          "slot_attempts_for": 11,
-          "pdo_5v5": 96.19,
-          "result": "1:3",
-          "outcome": "L"
-        }
-      ],
-      "opponent_recent": [
-        {
-          "match_id": 4514,
-          "match_date": "2026-11-22",
-          "opponent_team_id": 7,
-          "opponent_shortcut": "IEC",
-          "opponent_name": "Iserlohn Roosters",
-          "home_road": "visitor",
-          "goals_for": 3,
-          "goals_against": 5,
-          "corsi_5v5_pct": 54.688,
-          "slot_attempts_for": 10,
-          "pdo_5v5": 75.758,
-          "result": "3:5",
-          "outcome": "L"
-        },
-        {
-          "match_id": 4506,
-          "match_date": "2026-11-20",
-          "opponent_team_id": 15,
-          "opponent_shortcut": "SWW",
-          "opponent_name": "Schwenninger Wild Wings",
-          "home_road": "home",
-          "goals_for": 2,
-          "goals_against": 3,
-          "corsi_5v5_pct": 53.731,
-          "slot_attempts_for": 13,
-          "pdo_5v5": 94.524,
-          "result": "2:3",
-          "outcome": "L"
-        },
-        {
-          "match_id": 4502,
-          "match_date": "2026-11-15",
-          "opponent_team_id": 6,
-          "opponent_shortcut": "STR",
-          "opponent_name": "Straubing Tigers",
-          "home_road": "visitor",
-          "goals_for": 1,
-          "goals_against": 5,
-          "corsi_5v5_pct": 54.545,
-          "slot_attempts_for": 13,
-          "pdo_5v5": 96.429,
-          "result": "1:5",
-          "outcome": "L"
-        },
-        {
-          "match_id": 4493,
-          "match_date": "2026-11-13",
-          "opponent_team_id": 9,
-          "opponent_shortcut": "BHV",
-          "opponent_name": "Pinguins Bremerhaven",
-          "home_road": "home",
-          "goals_for": 2,
-          "goals_against": 3,
-          "corsi_5v5_pct": 39.394,
-          "slot_attempts_for": 18,
-          "pdo_5v5": 103.804,
-          "result": "2:3",
-          "outcome": "L"
-        },
-        {
-          "match_id": 4485,
-          "match_date": "2026-11-01",
-          "opponent_team_id": 1,
-          "opponent_shortcut": "ING",
-          "opponent_name": "ERC Ingolstadt",
-          "home_road": "home",
-          "goals_for": 5,
-          "goals_against": 2,
-          "corsi_5v5_pct": 40.476,
-          "slot_attempts_for": 11,
-          "pdo_5v5": 107.789,
-          "result": "5:2",
-          "outcome": "W"
-        }
-      ],
-      "head_to_head": [
-        {
-          "match_id": 4422,
-          "match_date": "2026-10-02",
-          "home_team_id": 44,
-          "home_team_name": "Löwen Frankfurt",
-          "away_team_id": 3,
-          "away_team_name": "Eisbären Berlin",
-          "home_score": 0,
-          "away_score": 2,
-          "ebb_corsi_5v5": 55,
-          "opponent_corsi_5v5": 35,
-          "ebb_slot": 20,
-          "opponent_slot": 5,
-          "ebb_result": "2:0"
-        }
-      ],
-      "opponent_top_scorers": [
-        {
-          "player_id": 2916,
-          "player_name": "Linus Fröberg",
-          "jersey": 71,
-          "position": "DE",
-          "games": 17,
-          "goals": 0,
-          "assists": 12,
-          "points": 12,
-          "shots_on_goal": 23,
-          "primary_assists": 9,
-          "secondary_assists": 3,
-          "primary_points": 9,
-          "points_per_game": 0.71,
-          "last5_games": 5,
-          "last5_goals": 0,
-          "last5_assists": 3,
-          "last5_points": 3,
-          "last5_primary_assists": 2
-        },
-        {
-          "player_id": 4339,
-          "player_name": "Anthony Romano",
-          "jersey": 29,
-          "position": "FO",
-          "games": 18,
-          "goals": 5,
-          "assists": 5,
-          "points": 10,
-          "shots_on_goal": 53,
-          "primary_assists": 1,
-          "secondary_assists": 4,
-          "primary_points": 6,
-          "points_per_game": 0.56,
-          "last5_games": 5,
-          "last5_goals": 3,
-          "last5_assists": 2,
-          "last5_points": 5,
-          "last5_primary_assists": 1
-        },
-        {
-          "player_id": 2463,
-          "player_name": "Cameron Brace",
-          "jersey": 86,
-          "position": "FO",
-          "games": 17,
-          "goals": 4,
-          "assists": 5,
-          "points": 9,
-          "shots_on_goal": 41,
-          "primary_assists": 2,
-          "secondary_assists": 3,
-          "primary_points": 6,
-          "points_per_game": 0.53,
-          "last5_games": 5,
-          "last5_goals": 1,
-          "last5_assists": 0,
-          "last5_points": 1,
-          "last5_primary_assists": 0
-        },
-        {
-          "player_id": 3582,
-          "player_name": "Michael Joyaux",
-          "jersey": 49,
-          "position": "DE",
-          "games": 18,
-          "goals": 2,
-          "assists": 6,
-          "points": 8,
-          "shots_on_goal": 42,
-          "primary_assists": 2,
-          "secondary_assists": 4,
-          "primary_points": 4,
-          "points_per_game": 0.44,
-          "last5_games": 5,
-          "last5_goals": 1,
-          "last5_assists": 3,
-          "last5_points": 4,
-          "last5_primary_assists": 1
-        },
-        {
-          "player_id": 3430,
-          "player_name": "Eric Jonathan Uba",
-          "jersey": 18,
-          "position": "FO",
-          "games": 18,
-          "goals": 7,
-          "assists": 0,
-          "points": 7,
-          "shots_on_goal": 37,
-          "primary_assists": 0,
-          "secondary_assists": 0,
-          "primary_points": 7,
-          "points_per_game": 0.39,
-          "last5_games": 5,
-          "last5_goals": 1,
-          "last5_assists": 0,
-          "last5_points": 1,
-          "last5_primary_assists": 0
-        }
-      ],
-      "opponent_goalies": [
-        {
-          "player_id": 4338,
-          "name": "Adam Scheel",
-          "jersey": 31,
-          "games": 15,
-          "wins": 4,
-          "losses": 11,
-          "toi_s": 54218,
-          "saves": 406,
-          "goals_against": 37,
-          "save_pct": 91.6,
-          "gaa": 2.46,
-          "sa_5v5": 313,
-          "ga_5v5": 27,
-          "save_pct_5v5": 91.4,
-          "gsaa_5v5": 2.82,
-          "slot_sa_5v5": 124,
-          "slot_save_pct_5v5": 81.5,
-          "last5_games": 5,
-          "last5_save_pct": 88.3
-        },
-        {
-          "player_id": 1825,
-          "name": "Nico Pertuch",
-          "jersey": 1,
-          "games": 2,
-          "wins": 1,
-          "losses": 1,
-          "toi_s": 7129,
-          "saves": 58,
-          "goals_against": 5,
-          "save_pct": 92.1,
-          "gaa": 2.52,
-          "sa_5v5": 46,
-          "ga_5v5": 5,
-          "save_pct_5v5": 89.1,
-          "gsaa_5v5": -0.62,
-          "slot_sa_5v5": 17,
-          "slot_save_pct_5v5": 76.5,
-          "last5_games": 2,
-          "last5_save_pct": 92.1
-        }
-      ],
-      "data_quality": {
-        "warning": false,
-        "codes": [],
-        "match_ids": []
-      }
-    },
-    {
       "match_id": 4527,
       "start_date": "2026-11-27 19:30:00",
       "home_team_id": 13,
@@ -681,109 +252,124 @@
           "label": "Bilanz",
           "key": "record",
           "kind": "text",
-          "ebb": "13-5",
-          "opponent": "8-9"
+          "ebb": "14-5",
+          "opponent": "9-9"
         },
         {
           "label": "Corsi 5v5 %",
           "key": "corsi_5v5_pct",
           "kind": "percent",
-          "ebb": 56.737,
-          "opponent": 47.696
+          "ebb": 56.729,
+          "opponent": 48.315
         },
         {
           "label": "Corsi / Spiel",
           "key": "corsi_per_game",
           "kind": "decimal",
-          "ebb": 59.44,
-          "opponent": 54.06
+          "ebb": 59.58,
+          "opponent": 55.06
         },
         {
           "label": "SOG / Spiel",
           "key": "sog_per_game",
           "kind": "decimal",
-          "ebb": 32.61,
-          "opponent": 30.59
+          "ebb": 32.79,
+          "opponent": 31.22
         },
         {
           "label": "Slot Attempts / Spiel",
           "key": "slot_per_game",
           "kind": "decimal",
-          "ebb": 16.5,
-          "opponent": 16.53
+          "ebb": 16.37,
+          "opponent": 16.83
         },
         {
           "label": "Tore / Spiel",
           "key": "goals_per_game",
           "kind": "decimal",
-          "ebb": 3.67,
-          "opponent": 3.24
+          "ebb": 3.84,
+          "opponent": 3.33
         },
         {
           "label": "Gegentore / Spiel",
           "key": "goals_against_per_game",
           "kind": "decimal",
-          "ebb": 2.17,
-          "opponent": 3.53
+          "ebb": 2.11,
+          "opponent": 3.39
         },
         {
           "label": "PDO 5v5",
           "key": "pdo_5v5",
           "kind": "decimal",
-          "ebb": 104.142,
-          "opponent": 99.948
+          "ebb": 104.731,
+          "opponent": 100.488
         },
         {
           "label": "Zeit in Führung / Spiel",
           "key": "time_leading_per_game_s",
           "kind": "time",
-          "ebb": 1686,
-          "opponent": 991
+          "ebb": 1763,
+          "opponent": 1046
         }
       ],
       "del_insight": {
         "available": true,
-        "snapshot_at": "2026-11-24T14:02:03Z",
+        "snapshot_at": "2026-11-25T13:15:41Z",
         "rows": [
           {
             "label": "Pässe",
-            "ebb": "4797 / 5831",
-            "opponent": "4352 / 5263",
+            "ebb": "5136 / 6230",
+            "opponent": "4702 / 5667",
             "kind": "text"
           },
           {
             "label": "Passquote",
-            "ebb": 82.27,
-            "opponent": 82.69,
+            "ebb": 82.44,
+            "opponent": 82.97,
             "kind": "percent"
           },
           {
             "label": "Puck Contests",
-            "ebb": "2054 / 3828",
-            "opponent": "1824 / 3617",
+            "ebb": "2164 / 4033",
+            "opponent": "1929 / 3802",
             "kind": "text"
           },
           {
             "label": "PCW%",
             "ebb": 53.66,
-            "opponent": 50.43,
+            "opponent": 50.74,
             "kind": "percent"
           },
           {
             "label": "xG Summe",
-            "ebb": 60.23,
-            "opponent": 58.6,
+            "ebb": 64.92,
+            "opponent": 63.1,
             "kind": "decimal2"
           },
           {
             "label": "xG / Spiel",
-            "ebb": 3.35,
-            "opponent": 3.45,
+            "ebb": 3.42,
+            "opponent": 3.51,
             "kind": "decimal2"
           }
         ]
       },
       "ebb_recent": [
+        {
+          "match_id": 4518,
+          "match_date": "2026-11-24",
+          "opponent_team_id": 44,
+          "opponent_shortcut": "FRA",
+          "opponent_name": "Löwen Frankfurt",
+          "home_road": "home",
+          "goals_for": 7,
+          "goals_against": 1,
+          "corsi_5v5_pct": 56.579,
+          "slot_attempts_for": 14,
+          "pdo_5v5": 116.0,
+          "result": "7:1",
+          "outcome": "W"
+        },
         {
           "match_id": 4515,
           "match_date": "2026-11-22",
@@ -843,24 +429,24 @@
           "pdo_5v5": 100.571,
           "result": "3:4",
           "outcome": "L"
-        },
-        {
-          "match_id": 4484,
-          "match_date": "2026-11-01",
-          "opponent_team_id": 2,
-          "opponent_shortcut": "MAN",
-          "opponent_name": "Adler Mannheim",
-          "home_road": "home",
-          "goals_for": 1,
-          "goals_against": 3,
-          "corsi_5v5_pct": 60.204,
-          "slot_attempts_for": 11,
-          "pdo_5v5": 96.19,
-          "result": "1:3",
-          "outcome": "L"
         }
       ],
       "opponent_recent": [
+        {
+          "match_id": 4519,
+          "match_date": "2026-11-24",
+          "opponent_team_id": 5,
+          "opponent_shortcut": "KEV",
+          "opponent_name": "Krefeld Pinguine",
+          "home_road": "home",
+          "goals_for": 5,
+          "goals_against": 1,
+          "corsi_5v5_pct": 59.259,
+          "slot_attempts_for": 22,
+          "pdo_5v5": 111.538,
+          "result": "5:1",
+          "outcome": "W"
+        },
         {
           "match_id": 4516,
           "match_date": "2026-11-22",
@@ -920,21 +506,6 @@
           "pdo_5v5": 100.65,
           "result": "4:5",
           "outcome": "L"
-        },
-        {
-          "match_id": 4476,
-          "match_date": "2026-10-29",
-          "opponent_team_id": 44,
-          "opponent_shortcut": "FRA",
-          "opponent_name": "Löwen Frankfurt",
-          "home_road": "home",
-          "goals_for": 3,
-          "goals_against": 2,
-          "corsi_5v5_pct": 60.274,
-          "slot_attempts_for": 36,
-          "pdo_5v5": 98.095,
-          "result": "3:2",
-          "outcome": "W"
         }
       ],
       "head_to_head": [
@@ -960,39 +531,39 @@
           "player_name": "Alexander Blank",
           "jersey": 26,
           "position": "FO",
-          "games": 17,
+          "games": 18,
           "goals": 9,
           "assists": 15,
           "points": 24,
-          "shots_on_goal": 43,
+          "shots_on_goal": 47,
           "primary_assists": 8,
           "secondary_assists": 7,
           "primary_points": 17,
-          "points_per_game": 1.41,
+          "points_per_game": 1.33,
           "last5_games": 5,
-          "last5_goals": 5,
-          "last5_assists": 7,
-          "last5_points": 12,
-          "last5_primary_assists": 4
+          "last5_goals": 4,
+          "last5_assists": 6,
+          "last5_points": 10,
+          "last5_primary_assists": 3
         },
         {
           "player_id": 1306,
           "player_name": "Tim Wohlgemuth",
           "jersey": 33,
           "position": "FO",
-          "games": 17,
+          "games": 18,
           "goals": 6,
           "assists": 10,
           "points": 16,
-          "shots_on_goal": 37,
+          "shots_on_goal": 38,
           "primary_assists": 4,
           "secondary_assists": 6,
           "primary_points": 10,
-          "points_per_game": 0.94,
+          "points_per_game": 0.89,
           "last5_games": 5,
-          "last5_goals": 5,
+          "last5_goals": 4,
           "last5_assists": 2,
-          "last5_points": 7,
+          "last5_points": 6,
           "last5_primary_assists": 1
         },
         {
@@ -1000,19 +571,19 @@
           "player_name": "Donald D.J. Busdeker",
           "jersey": 14,
           "position": "FO",
-          "games": 15,
-          "goals": 7,
+          "games": 16,
+          "goals": 8,
           "assists": 7,
-          "points": 14,
-          "shots_on_goal": 45,
+          "points": 15,
+          "shots_on_goal": 51,
           "primary_assists": 6,
           "secondary_assists": 1,
-          "primary_points": 13,
-          "points_per_game": 0.93,
-          "last5_games": 4,
-          "last5_goals": 2,
+          "primary_points": 14,
+          "points_per_game": 0.94,
+          "last5_games": 5,
+          "last5_goals": 3,
           "last5_assists": 3,
-          "last5_points": 5,
+          "last5_points": 6,
           "last5_primary_assists": 3
         },
         {
@@ -1020,40 +591,40 @@
           "player_name": "Kyle Mayhew",
           "jersey": 27,
           "position": "DE",
-          "games": 17,
+          "games": 18,
           "goals": 2,
-          "assists": 11,
-          "points": 13,
-          "shots_on_goal": 21,
-          "primary_assists": 5,
-          "secondary_assists": 6,
-          "primary_points": 7,
-          "points_per_game": 0.76,
+          "assists": 13,
+          "points": 15,
+          "shots_on_goal": 25,
+          "primary_assists": 6,
+          "secondary_assists": 7,
+          "primary_points": 8,
+          "points_per_game": 0.83,
           "last5_games": 5,
           "last5_goals": 0,
-          "last5_assists": 0,
-          "last5_points": 0,
-          "last5_primary_assists": 0
+          "last5_assists": 2,
+          "last5_points": 2,
+          "last5_primary_assists": 1
         },
         {
-          "player_id": 4322,
-          "player_name": "Cameron Wright",
-          "jersey": 16,
+          "player_id": 4324,
+          "player_name": "Luke Toporowski",
+          "jersey": 77,
           "position": "FO",
           "games": 13,
-          "goals": 2,
-          "assists": 10,
+          "goals": 6,
+          "assists": 6,
           "points": 12,
-          "shots_on_goal": 42,
-          "primary_assists": 4,
-          "secondary_assists": 6,
-          "primary_points": 6,
+          "shots_on_goal": 41,
+          "primary_assists": 3,
+          "secondary_assists": 3,
+          "primary_points": 9,
           "points_per_game": 0.92,
-          "last5_games": 5,
-          "last5_goals": 0,
-          "last5_assists": 5,
+          "last5_games": 4,
+          "last5_goals": 3,
+          "last5_assists": 2,
           "last5_points": 5,
-          "last5_primary_assists": 2
+          "last5_primary_assists": 1
         }
       ],
       "opponent_goalies": [
@@ -1061,22 +632,22 @@
           "player_id": 1211,
           "name": "Tobias Ancicka",
           "jersey": 45,
-          "games": 11,
-          "wins": 6,
+          "games": 12,
+          "wins": 7,
           "losses": 5,
-          "toi_s": 39744,
-          "saves": 324,
-          "goals_against": 31,
-          "save_pct": 91.3,
-          "gaa": 2.81,
-          "sa_5v5": 267,
+          "toi_s": 43344,
+          "saves": 346,
+          "goals_against": 32,
+          "save_pct": 91.5,
+          "gaa": 2.66,
+          "sa_5v5": 284,
           "ga_5v5": 19,
-          "save_pct_5v5": 92.9,
-          "gsaa_5v5": 6.44,
-          "slot_sa_5v5": 75,
-          "slot_save_pct_5v5": 85.3,
+          "save_pct_5v5": 93.3,
+          "gsaa_5v5": 7.99,
+          "slot_sa_5v5": 78,
+          "slot_save_pct_5v5": 85.9,
           "last5_games": 5,
-          "last5_save_pct": 89.0
+          "last5_save_pct": 89.4
         },
         {
           "player_id": 3593,
@@ -1093,7 +664,7 @@
           "sa_5v5": 126,
           "ga_5v5": 16,
           "save_pct_5v5": 87.3,
-          "gsaa_5v5": -4.0,
+          "gsaa_5v5": -4.03,
           "slot_sa_5v5": 36,
           "slot_save_pct_5v5": 66.7,
           "last5_games": 5,
@@ -1127,109 +698,124 @@
           "label": "Bilanz",
           "key": "record",
           "kind": "text",
-          "ebb": "13-5",
-          "opponent": "8-8"
+          "ebb": "14-5",
+          "opponent": "8-9"
         },
         {
           "label": "Corsi 5v5 %",
           "key": "corsi_5v5_pct",
           "kind": "percent",
-          "ebb": 56.737,
-          "opponent": 51.658
+          "ebb": 56.729,
+          "opponent": 51.806
         },
         {
           "label": "Corsi / Spiel",
           "key": "corsi_per_game",
           "kind": "decimal",
-          "ebb": 59.44,
-          "opponent": 55.56
+          "ebb": 59.58,
+          "opponent": 56.24
         },
         {
           "label": "SOG / Spiel",
           "key": "sog_per_game",
           "kind": "decimal",
-          "ebb": 32.61,
-          "opponent": 28.31
+          "ebb": 32.79,
+          "opponent": 28.53
         },
         {
           "label": "Slot Attempts / Spiel",
           "key": "slot_per_game",
           "kind": "decimal",
-          "ebb": 16.5,
-          "opponent": 12.81
+          "ebb": 16.37,
+          "opponent": 13.0
         },
         {
           "label": "Tore / Spiel",
           "key": "goals_per_game",
           "kind": "decimal",
-          "ebb": 3.67,
-          "opponent": 2.62
+          "ebb": 3.84,
+          "opponent": 2.65
         },
         {
           "label": "Gegentore / Spiel",
           "key": "goals_against_per_game",
           "kind": "decimal",
-          "ebb": 2.17,
-          "opponent": 2.56
+          "ebb": 2.11,
+          "opponent": 2.65
         },
         {
           "label": "PDO 5v5",
           "key": "pdo_5v5",
           "kind": "decimal",
-          "ebb": 104.142,
-          "opponent": 101.128
+          "ebb": 104.731,
+          "opponent": 100.533
         },
         {
           "label": "Zeit in Führung / Spiel",
           "key": "time_leading_per_game_s",
           "kind": "time",
-          "ebb": 1686,
-          "opponent": 1324
+          "ebb": 1763,
+          "opponent": 1334
         }
       ],
       "del_insight": {
         "available": true,
-        "snapshot_at": "2026-11-24T14:02:03Z",
+        "snapshot_at": "2026-11-25T13:15:41Z",
         "rows": [
           {
             "label": "Pässe",
-            "ebb": "4797 / 5831",
-            "opponent": "5029 / 5934",
+            "ebb": "5136 / 6230",
+            "opponent": "5359 / 6297",
             "kind": "text"
           },
           {
             "label": "Passquote",
-            "ebb": 82.27,
-            "opponent": 84.75,
+            "ebb": 82.44,
+            "opponent": 85.1,
             "kind": "percent"
           },
           {
             "label": "Puck Contests",
-            "ebb": "2054 / 3828",
-            "opponent": "1848 / 3588",
+            "ebb": "2164 / 4033",
+            "opponent": "1963 / 3783",
             "kind": "text"
           },
           {
             "label": "PCW%",
             "ebb": 53.66,
-            "opponent": 51.51,
+            "opponent": 51.89,
             "kind": "percent"
           },
           {
             "label": "xG Summe",
-            "ebb": 60.23,
-            "opponent": 45.19,
+            "ebb": 64.92,
+            "opponent": 48.33,
             "kind": "decimal2"
           },
           {
             "label": "xG / Spiel",
-            "ebb": 3.35,
-            "opponent": 2.82,
+            "ebb": 3.42,
+            "opponent": 2.84,
             "kind": "decimal2"
           }
         ]
       },
       "ebb_recent": [
+        {
+          "match_id": 4518,
+          "match_date": "2026-11-24",
+          "opponent_team_id": 44,
+          "opponent_shortcut": "FRA",
+          "opponent_name": "Löwen Frankfurt",
+          "home_road": "home",
+          "goals_for": 7,
+          "goals_against": 1,
+          "corsi_5v5_pct": 56.579,
+          "slot_attempts_for": 14,
+          "pdo_5v5": 116.0,
+          "result": "7:1",
+          "outcome": "W"
+        },
         {
           "match_id": 4515,
           "match_date": "2026-11-22",
@@ -1289,24 +875,24 @@
           "pdo_5v5": 100.571,
           "result": "3:4",
           "outcome": "L"
-        },
-        {
-          "match_id": 4484,
-          "match_date": "2026-11-01",
-          "opponent_team_id": 2,
-          "opponent_shortcut": "MAN",
-          "opponent_name": "Adler Mannheim",
-          "home_road": "home",
-          "goals_for": 1,
-          "goals_against": 3,
-          "corsi_5v5_pct": 60.204,
-          "slot_attempts_for": 11,
-          "pdo_5v5": 96.19,
-          "result": "1:3",
-          "outcome": "L"
         }
       ],
       "opponent_recent": [
+        {
+          "match_id": 4520,
+          "match_date": "2026-11-24",
+          "opponent_team_id": 1,
+          "opponent_shortcut": "ING",
+          "opponent_name": "ERC Ingolstadt",
+          "home_road": "visitor",
+          "goals_for": 3,
+          "goals_against": 4,
+          "corsi_5v5_pct": 53.684,
+          "slot_attempts_for": 16,
+          "pdo_5v5": 90.353,
+          "result": "3:4",
+          "outcome": "L"
+        },
         {
           "match_id": 4511,
           "match_date": "2026-11-22",
@@ -1366,21 +952,6 @@
           "pdo_5v5": 96.196,
           "result": "3:2",
           "outcome": "W"
-        },
-        {
-          "match_id": 4489,
-          "match_date": "2026-11-01",
-          "opponent_team_id": 6,
-          "opponent_shortcut": "STR",
-          "opponent_name": "Straubing Tigers",
-          "home_road": "home",
-          "goals_for": 5,
-          "goals_against": 2,
-          "corsi_5v5_pct": 46.377,
-          "slot_attempts_for": 12,
-          "pdo_5v5": 110.122,
-          "result": "5:2",
-          "outcome": "W"
         }
       ],
       "head_to_head": [
@@ -1406,35 +977,35 @@
           "player_name": "Phillip Bruggisser",
           "jersey": 72,
           "position": "DE",
-          "games": 16,
+          "games": 17,
           "goals": 9,
           "assists": 5,
           "points": 14,
-          "shots_on_goal": 70,
+          "shots_on_goal": 73,
           "primary_assists": 3,
           "secondary_assists": 2,
           "primary_points": 12,
-          "points_per_game": 0.88,
+          "points_per_game": 0.82,
           "last5_games": 5,
-          "last5_goals": 4,
-          "last5_assists": 4,
-          "last5_points": 8,
-          "last5_primary_assists": 3
+          "last5_goals": 3,
+          "last5_assists": 3,
+          "last5_points": 6,
+          "last5_primary_assists": 2
         },
         {
           "player_id": 2689,
           "player_name": "Andy Miele",
           "jersey": 51,
           "position": "FO",
-          "games": 16,
+          "games": 17,
           "goals": 2,
-          "assists": 10,
-          "points": 12,
+          "assists": 11,
+          "points": 13,
           "shots_on_goal": 34,
           "primary_assists": 5,
-          "secondary_assists": 5,
+          "secondary_assists": 6,
           "primary_points": 7,
-          "points_per_game": 0.75,
+          "points_per_game": 0.76,
           "last5_games": 5,
           "last5_goals": 1,
           "last5_assists": 5,
@@ -1442,63 +1013,63 @@
           "last5_primary_assists": 3
         },
         {
-          "player_id": 1795,
-          "player_name": "Christian Wejse",
-          "jersey": 65,
-          "position": "FO",
-          "games": 16,
-          "goals": 6,
-          "assists": 4,
-          "points": 10,
-          "shots_on_goal": 37,
-          "primary_assists": 4,
-          "secondary_assists": 0,
-          "primary_points": 10,
-          "points_per_game": 0.62,
-          "last5_games": 5,
-          "last5_goals": 4,
-          "last5_assists": 2,
-          "last5_points": 6,
-          "last5_primary_assists": 2
-        },
-        {
           "player_id": 1347,
           "player_name": "Miha Verlic",
           "jersey": 91,
           "position": "FO",
-          "games": 14,
-          "goals": 5,
+          "games": 15,
+          "goals": 6,
           "assists": 5,
-          "points": 10,
-          "shots_on_goal": 28,
+          "points": 11,
+          "shots_on_goal": 32,
           "primary_assists": 2,
           "secondary_assists": 3,
-          "primary_points": 7,
-          "points_per_game": 0.71,
+          "primary_points": 8,
+          "points_per_game": 0.73,
           "last5_games": 3,
-          "last5_goals": 2,
-          "last5_assists": 3,
-          "last5_points": 5,
-          "last5_primary_assists": 2
+          "last5_goals": 1,
+          "last5_assists": 0,
+          "last5_points": 1,
+          "last5_primary_assists": 0
         },
         {
           "player_id": 4308,
           "player_name": "Alexander Broadhurst",
           "jersey": 25,
           "position": "FO",
-          "games": 10,
-          "goals": 3,
-          "assists": 6,
-          "points": 9,
-          "shots_on_goal": 13,
-          "primary_assists": 2,
+          "games": 11,
+          "goals": 4,
+          "assists": 7,
+          "points": 11,
+          "shots_on_goal": 14,
+          "primary_assists": 3,
           "secondary_assists": 4,
-          "primary_points": 5,
-          "points_per_game": 0.9,
+          "primary_points": 7,
+          "points_per_game": 1.0,
           "last5_games": 5,
-          "last5_goals": 3,
-          "last5_assists": 4,
+          "last5_goals": 4,
+          "last5_assists": 3,
           "last5_points": 7,
+          "last5_primary_assists": 1
+        },
+        {
+          "player_id": 1795,
+          "player_name": "Christian Wejse",
+          "jersey": 65,
+          "position": "FO",
+          "games": 17,
+          "goals": 6,
+          "assists": 4,
+          "points": 10,
+          "shots_on_goal": 39,
+          "primary_assists": 4,
+          "secondary_assists": 0,
+          "primary_points": 10,
+          "points_per_game": 0.59,
+          "last5_games": 5,
+          "last5_goals": 4,
+          "last5_assists": 0,
+          "last5_points": 4,
           "last5_primary_assists": 0
         }
       ],
@@ -1518,7 +1089,7 @@
           "sa_5v5": 240,
           "ga_5v5": 18,
           "save_pct_5v5": 92.5,
-          "gsaa_5v5": 4.87,
+          "gsaa_5v5": 4.81,
           "slot_sa_5v5": 86,
           "slot_save_pct_5v5": 84.9,
           "last5_games": 5,
@@ -1528,22 +1099,22 @@
           "player_id": 1451,
           "name": "Leon Hungerecker",
           "jersey": 27,
-          "games": 3,
+          "games": 4,
           "wins": 1,
-          "losses": 2,
-          "toi_s": 10944,
-          "saves": 83,
-          "goals_against": 9,
-          "save_pct": 90.2,
-          "gaa": 2.96,
-          "sa_5v5": 60,
-          "ga_5v5": 5,
-          "save_pct_5v5": 91.7,
-          "gsaa_5v5": 0.72,
-          "slot_sa_5v5": 14,
-          "slot_save_pct_5v5": 85.7,
-          "last5_games": 3,
-          "last5_save_pct": 90.2
+          "losses": 3,
+          "toi_s": 14754,
+          "saves": 99,
+          "goals_against": 13,
+          "save_pct": 88.4,
+          "gaa": 3.17,
+          "sa_5v5": 77,
+          "ga_5v5": 8,
+          "save_pct_5v5": 89.6,
+          "gsaa_5v5": -0.68,
+          "slot_sa_5v5": 21,
+          "slot_save_pct_5v5": 76.2,
+          "last5_games": 4,
+          "last5_save_pct": 88.4
         }
       ],
       "data_quality": {
@@ -1553,6 +1124,452 @@
         ],
         "match_ids": [
           4424,
+          4451
+        ],
+        "message": "Einzelne Quelldaten können unvollständig oder widersprüchlich sein."
+      }
+    },
+    {
+      "match_id": 4540,
+      "start_date": "2026-12-04 19:30:00",
+      "home_team_id": 14,
+      "home_team_name": "Nürnberg Ice Tigers",
+      "away_team_id": 3,
+      "away_team_name": "Eisbären Berlin",
+      "ebb_home": false,
+      "opponent_name": "Nürnberg Ice Tigers",
+      "opponent_team_id": 14,
+      "opponent_abbr": "NIT",
+      "key_stats": [
+        {
+          "label": "Bilanz",
+          "key": "record",
+          "kind": "text",
+          "ebb": "14-5",
+          "opponent": "12-7"
+        },
+        {
+          "label": "Corsi 5v5 %",
+          "key": "corsi_5v5_pct",
+          "kind": "percent",
+          "ebb": 56.729,
+          "opponent": 47.454
+        },
+        {
+          "label": "Corsi / Spiel",
+          "key": "corsi_per_game",
+          "kind": "decimal",
+          "ebb": 59.58,
+          "opponent": 49.53
+        },
+        {
+          "label": "SOG / Spiel",
+          "key": "sog_per_game",
+          "kind": "decimal",
+          "ebb": 32.79,
+          "opponent": 27.32
+        },
+        {
+          "label": "Slot Attempts / Spiel",
+          "key": "slot_per_game",
+          "kind": "decimal",
+          "ebb": 16.37,
+          "opponent": 15.84
+        },
+        {
+          "label": "Tore / Spiel",
+          "key": "goals_per_game",
+          "kind": "decimal",
+          "ebb": 3.84,
+          "opponent": 3.74
+        },
+        {
+          "label": "Gegentore / Spiel",
+          "key": "goals_against_per_game",
+          "kind": "decimal",
+          "ebb": 2.11,
+          "opponent": 2.42
+        },
+        {
+          "label": "PDO 5v5",
+          "key": "pdo_5v5",
+          "kind": "decimal",
+          "ebb": 104.731,
+          "opponent": 104.733
+        },
+        {
+          "label": "Zeit in Führung / Spiel",
+          "key": "time_leading_per_game_s",
+          "kind": "time",
+          "ebb": 1763,
+          "opponent": 1576
+        }
+      ],
+      "del_insight": {
+        "available": true,
+        "snapshot_at": "2026-11-25T13:15:41Z",
+        "rows": [
+          {
+            "label": "Pässe",
+            "ebb": "5136 / 6230",
+            "opponent": "4836 / 5901",
+            "kind": "text"
+          },
+          {
+            "label": "Passquote",
+            "ebb": 82.44,
+            "opponent": 81.95,
+            "kind": "percent"
+          },
+          {
+            "label": "Puck Contests",
+            "ebb": "2164 / 4033",
+            "opponent": "2076 / 3890",
+            "kind": "text"
+          },
+          {
+            "label": "PCW%",
+            "ebb": 53.66,
+            "opponent": 53.37,
+            "kind": "percent"
+          },
+          {
+            "label": "xG Summe",
+            "ebb": 64.92,
+            "opponent": 65.0,
+            "kind": "decimal2"
+          },
+          {
+            "label": "xG / Spiel",
+            "ebb": 3.42,
+            "opponent": 3.42,
+            "kind": "decimal2"
+          }
+        ]
+      },
+      "ebb_recent": [
+        {
+          "match_id": 4518,
+          "match_date": "2026-11-24",
+          "opponent_team_id": 44,
+          "opponent_shortcut": "FRA",
+          "opponent_name": "Löwen Frankfurt",
+          "home_road": "home",
+          "goals_for": 7,
+          "goals_against": 1,
+          "corsi_5v5_pct": 56.579,
+          "slot_attempts_for": 14,
+          "pdo_5v5": 116.0,
+          "result": "7:1",
+          "outcome": "W"
+        },
+        {
+          "match_id": 4515,
+          "match_date": "2026-11-22",
+          "opponent_team_id": 6,
+          "opponent_shortcut": "STR",
+          "opponent_name": "Straubing Tigers",
+          "home_road": "visitor",
+          "goals_for": 6,
+          "goals_against": 4,
+          "corsi_5v5_pct": 59.341,
+          "slot_attempts_for": 19,
+          "pdo_5v5": 101.667,
+          "result": "6:4",
+          "outcome": "W"
+        },
+        {
+          "match_id": 4505,
+          "match_date": "2026-11-20",
+          "opponent_team_id": 1,
+          "opponent_shortcut": "ING",
+          "opponent_name": "ERC Ingolstadt",
+          "home_road": "home",
+          "goals_for": 5,
+          "goals_against": 3,
+          "corsi_5v5_pct": 67.416,
+          "slot_attempts_for": 20,
+          "pdo_5v5": 105.255,
+          "result": "5:3",
+          "outcome": "W"
+        },
+        {
+          "match_id": 4503,
+          "match_date": "2026-11-15",
+          "opponent_team_id": 15,
+          "opponent_shortcut": "SWW",
+          "opponent_name": "Schwenninger Wild Wings",
+          "home_road": "home",
+          "goals_for": 2,
+          "goals_against": 4,
+          "corsi_5v5_pct": 61.333,
+          "slot_attempts_for": 17,
+          "pdo_5v5": 86.639,
+          "result": "2:4",
+          "outcome": "L"
+        },
+        {
+          "match_id": 4491,
+          "match_date": "2026-11-13",
+          "opponent_team_id": 8,
+          "opponent_shortcut": "WOB",
+          "opponent_name": "Grizzlys Wolfsburg",
+          "home_road": "visitor",
+          "goals_for": 3,
+          "goals_against": 4,
+          "corsi_5v5_pct": 57.895,
+          "slot_attempts_for": 18,
+          "pdo_5v5": 100.571,
+          "result": "3:4",
+          "outcome": "L"
+        }
+      ],
+      "opponent_recent": [
+        {
+          "match_id": 4522,
+          "match_date": "2026-11-24",
+          "opponent_team_id": 11,
+          "opponent_shortcut": "KEC",
+          "opponent_name": "Kölner Haie",
+          "home_road": "visitor",
+          "goals_for": 3,
+          "goals_against": 4,
+          "corsi_5v5_pct": 47.5,
+          "slot_attempts_for": 20,
+          "pdo_5v5": 95.653,
+          "result": "3:4",
+          "outcome": "L"
+        },
+        {
+          "match_id": 4511,
+          "match_date": "2026-11-22",
+          "opponent_team_id": 9,
+          "opponent_shortcut": "BHV",
+          "opponent_name": "Pinguins Bremerhaven",
+          "home_road": "home",
+          "goals_for": 2,
+          "goals_against": 1,
+          "corsi_5v5_pct": 46.053,
+          "slot_attempts_for": 17,
+          "pdo_5v5": 101.88,
+          "result": "2:1",
+          "outcome": "W"
+        },
+        {
+          "match_id": 4507,
+          "match_date": "2026-11-20",
+          "opponent_team_id": 13,
+          "opponent_shortcut": "AEV",
+          "opponent_name": "Augsburger Panther",
+          "home_road": "visitor",
+          "goals_for": 4,
+          "goals_against": 5,
+          "corsi_5v5_pct": 51.19,
+          "slot_attempts_for": 24,
+          "pdo_5v5": 100.462,
+          "result": "4:5",
+          "outcome": "L"
+        },
+        {
+          "match_id": 4498,
+          "match_date": "2026-11-15",
+          "opponent_team_id": 7,
+          "opponent_shortcut": "IEC",
+          "opponent_name": "Iserlohn Roosters",
+          "home_road": "home",
+          "goals_for": 3,
+          "goals_against": 2,
+          "corsi_5v5_pct": 62.637,
+          "slot_attempts_for": 23,
+          "pdo_5v5": 97.689,
+          "result": "3:2",
+          "outcome": "W"
+        },
+        {
+          "match_id": 4492,
+          "match_date": "2026-11-13",
+          "opponent_team_id": 5,
+          "opponent_shortcut": "KEV",
+          "opponent_name": "Krefeld Pinguine",
+          "home_road": "visitor",
+          "goals_for": 4,
+          "goals_against": 2,
+          "corsi_5v5_pct": 45.161,
+          "slot_attempts_for": 20,
+          "pdo_5v5": 115.873,
+          "result": "4:2",
+          "outcome": "W"
+        }
+      ],
+      "head_to_head": [
+        {
+          "match_id": 4425,
+          "match_date": "2026-10-04",
+          "home_team_id": 3,
+          "home_team_name": "Eisbären Berlin",
+          "away_team_id": 14,
+          "away_team_name": "Nürnberg Ice Tigers",
+          "home_score": 4,
+          "away_score": 1,
+          "ebb_corsi_5v5": 34,
+          "opponent_corsi_5v5": 42,
+          "ebb_slot": 18,
+          "opponent_slot": 13,
+          "ebb_result": "4:1"
+        }
+      ],
+      "opponent_top_scorers": [
+        {
+          "player_id": 3442,
+          "player_name": "Samuel Dove-McFalls",
+          "jersey": 75,
+          "position": "FO",
+          "games": 19,
+          "goals": 10,
+          "assists": 9,
+          "points": 19,
+          "shots_on_goal": 50,
+          "primary_assists": 4,
+          "secondary_assists": 5,
+          "primary_points": 14,
+          "points_per_game": 1.0,
+          "last5_games": 5,
+          "last5_goals": 2,
+          "last5_assists": 2,
+          "last5_points": 4,
+          "last5_primary_assists": 0
+        },
+        {
+          "player_id": 1863,
+          "player_name": "Thomas Heigl",
+          "jersey": 49,
+          "position": "FO",
+          "games": 19,
+          "goals": 7,
+          "assists": 11,
+          "points": 18,
+          "shots_on_goal": 41,
+          "primary_assists": 6,
+          "secondary_assists": 5,
+          "primary_points": 13,
+          "points_per_game": 0.95,
+          "last5_games": 5,
+          "last5_goals": 0,
+          "last5_assists": 1,
+          "last5_points": 1,
+          "last5_primary_assists": 1
+        },
+        {
+          "player_id": 4350,
+          "player_name": "Jackson Cates",
+          "jersey": 26,
+          "position": "FO",
+          "games": 19,
+          "goals": 4,
+          "assists": 13,
+          "points": 17,
+          "shots_on_goal": 40,
+          "primary_assists": 6,
+          "secondary_assists": 7,
+          "primary_points": 10,
+          "points_per_game": 0.89,
+          "last5_games": 5,
+          "last5_goals": 0,
+          "last5_assists": 2,
+          "last5_points": 2,
+          "last5_primary_assists": 1
+        },
+        {
+          "player_id": 4349,
+          "player_name": "Austin Magera",
+          "jersey": 19,
+          "position": "FO",
+          "games": 18,
+          "goals": 8,
+          "assists": 8,
+          "points": 16,
+          "shots_on_goal": 39,
+          "primary_assists": 5,
+          "secondary_assists": 3,
+          "primary_points": 13,
+          "points_per_game": 0.89,
+          "last5_games": 5,
+          "last5_goals": 1,
+          "last5_assists": 3,
+          "last5_points": 4,
+          "last5_primary_assists": 2
+        },
+        {
+          "player_id": 2387,
+          "player_name": "Evan Barratt",
+          "jersey": 10,
+          "position": "FO",
+          "games": 19,
+          "goals": 7,
+          "assists": 8,
+          "points": 15,
+          "shots_on_goal": 39,
+          "primary_assists": 2,
+          "secondary_assists": 6,
+          "primary_points": 9,
+          "points_per_game": 0.79,
+          "last5_games": 5,
+          "last5_goals": 2,
+          "last5_assists": 3,
+          "last5_points": 5,
+          "last5_primary_assists": 0
+        }
+      ],
+      "opponent_goalies": [
+        {
+          "player_id": 599,
+          "name": "Niklas Treutle",
+          "jersey": 31,
+          "games": 17,
+          "wins": 10,
+          "losses": 7,
+          "toi_s": 61992,
+          "saves": 460,
+          "goals_against": 38,
+          "save_pct": 92.4,
+          "gaa": 2.21,
+          "sa_5v5": 351,
+          "ga_5v5": 29,
+          "save_pct_5v5": 91.7,
+          "gsaa_5v5": 4.35,
+          "slot_sa_5v5": 98,
+          "slot_save_pct_5v5": 81.6,
+          "last5_games": 5,
+          "last5_save_pct": 90.6
+        },
+        {
+          "player_id": 4347,
+          "name": "Luis Janett",
+          "jersey": 35,
+          "games": 2,
+          "wins": 2,
+          "losses": 0,
+          "toi_s": 7200,
+          "saves": 64,
+          "goals_against": 3,
+          "save_pct": 95.5,
+          "gaa": 1.5,
+          "sa_5v5": 43,
+          "ga_5v5": 2,
+          "save_pct_5v5": 95.3,
+          "gsaa_5v5": 2.09,
+          "slot_sa_5v5": 16,
+          "slot_save_pct_5v5": 87.5,
+          "last5_games": 2,
+          "last5_save_pct": 95.5
+        }
+      ],
+      "data_quality": {
+        "warning": true,
+        "codes": [
+          "raw_data_incomplete"
+        ],
+        "match_ids": [
           4451
         ],
         "message": "Einzelne Quelldaten können unvollständig oder widersprüchlich sein."

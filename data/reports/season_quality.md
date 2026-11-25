@@ -1,36 +1,36 @@
 # DEL 2026/27 data quality
 
-Generated: 2026-11-24T14:01:56Z
+Generated: 2026-11-25T13:15:34Z
 
 ## Totals
 
-- Matches: 127
-- Shots: 13716
-- Shifts: 97487
-- Faceoffs: 7427
-- Events: 3207
-- Player game stats: 6646
-- Team game stats: 254
+- Matches: 132
+- Shots: 14274
+- Shifts: 101405
+- Faceoffs: 7710
+- Events: 3331
+- Player game stats: 6913
+- Team game stats: 264
 - Unclassified shot zones: 0
 - Reconstructed goal shots: 6
 
 ## On-ice quality
 
-- Exact: 13566
-- Boundary adjusted: 76
-- Low confidence: 70
+- Exact: 14111
+- Boundary adjusted: 82
+- Low confidence: 77
 
 ## D-zone faceoff sequences
 
-- D-zone faceoff -> shot <=10s: 129
-- Won D-zone faceoff -> shot <=10s: 98
+- D-zone faceoff -> shot <=10s: 138
+- Won D-zone faceoff -> shot <=10s: 107
 
 ## Cross-source integrity
 
 - Hard failures: 0
-- Warnings: 212
-- Goal events checked: 782
-- Goal shots checked: 771
+- Warnings: 214
+- Goal events checked: 813
+- Goal shots checked: 801
 
 ### Warnings
 
@@ -84,7 +84,7 @@ Generated: 2026-11-24T14:01:56Z
 - goal_balance_attendant_disagreement: match 4443 · EQ goal has 6v5 attendants; possible delayed penalty/extra attacker
 - goal_balance_attendant_disagreement: match 4444 · EQ goal has 6v5 attendants; possible delayed penalty/extra attacker
 - goal_balance_attendant_disagreement: match 4448 · EQ goal has 6v5 attendants; possible delayed penalty/extra attacker
-- … 162 more
+- … 164 more
 
 ## Per match
 
@@ -217,3 +217,8 @@ Generated: 2026-11-24T14:01:56Z
 | 4515 | 2026-11-22 | Straubing Tigers – Eisbären Berlin | 119 | 58 | 768 | 1 | 0 |
 | 4516 | 2026-11-22 | Schwenninger Wild Wings – Augsburger Panther | 106 | 68 | 838 | 1 | 1 |
 | 4517 | 2026-11-22 | Krefeld Pinguine – Grizzlys Wolfsburg | 120 | 52 | 700 | 0 | 0 |
+| 4518 | 2026-11-24 | Eisbären Berlin – Löwen Frankfurt | 104 | 63 | 761 | 1 | 0 |
+| 4519 | 2026-11-24 | Augsburger Panther – Krefeld Pinguine | 120 | 51 | 707 | 1 | 0 |
+| 4520 | 2026-11-24 | ERC Ingolstadt – Pinguins Bremerhaven | 118 | 64 | 830 | 1 | 0 |
+| 4521 | 2026-11-24 | Straubing Tigers – Adler Mannheim | 107 | 54 | 829 | 3 | 7 |
+| 4522 | 2026-11-24 | Kölner Haie – Nürnberg Ice Tigers | 109 | 51 | 791 | 0 | 0 |
