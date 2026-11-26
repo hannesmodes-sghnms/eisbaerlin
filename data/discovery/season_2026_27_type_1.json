@@ -1793,7 +1793,7 @@
     {
       "match_id": 4523,
       "start_date": "2026-11-25 19:30:00",
-      "status": "BEFORE_MATCH",
+      "status": "AFTER_MATCH",
       "home_team_id": 12,
       "home_team_name": "EHC Red Bull München",
       "away_team_id": 8,
@@ -1806,7 +1806,7 @@
     {
       "match_id": 4524,
       "start_date": "2026-11-25 19:30:00",
-      "status": "BEFORE_MATCH",
+      "status": "AFTER_MATCH",
       "home_team_id": 15,
       "home_team_name": "Schwenninger Wild Wings",
       "away_team_id": 7,

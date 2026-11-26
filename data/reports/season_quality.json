@@ -1,37 +1,37 @@
 {
   "season": 2026,
   "game_type": 1,
-  "generated_at_utc": "2026-11-25T13:15:34Z",
+  "generated_at_utc": "2026-11-26T12:56:30Z",
   "totals": {
-    "matches": 132,
-    "player_match_rows": 5450,
-    "shifts": 101405,
-    "shots": 14274,
-    "faceoffs": 7710,
-    "events": 3331,
-    "player_game_stats": 6913,
-    "team_game_stats": 264,
+    "matches": 134,
+    "player_match_rows": 5534,
+    "shifts": 102879,
+    "shots": 14457,
+    "faceoffs": 7830,
+    "events": 3383,
+    "player_game_stats": 7022,
+    "team_game_stats": 268,
     "unclassified_shots": 0,
     "reconstructed_goal_shots": 6
   },
   "on_ice_quality": {
     "boundary_adjusted": 82,
     "event_special": 4,
-    "exact": 14111,
-    "low_confidence": 77
+    "exact": 14292,
+    "low_confidence": 79
   },
   "manpower": {
-    "5v5": 10424,
-    "5v4": 2277,
-    "4v5": 534,
-    "6v5": 343,
-    "4v4": 151,
+    "5v5": 10557,
+    "5v4": 2316,
+    "4v5": 539,
+    "6v5": 344,
+    "4v4": 152,
     "3v3": 122,
     "5v3": 96,
     "5v6": 86,
+    "6v4": 59,
     "4v3": 57,
-    "6v4": 57,
-    "0v0": 41,
+    "0v0": 43,
     "3v5": 24,
     "3v4": 11,
     "4v6": 5,
@@ -62,8 +62,8 @@
     "9v6": 1,
     "9v7": 1
   },
-  "dzone_faceoff_to_shot_10s": 138,
-  "dzone_faceoff_win_to_shot_10s": 107,
+  "dzone_faceoff_to_shot_10s": 140,
+  "dzone_faceoff_win_to_shot_10s": 109,
   "per_match": [
     {
       "match_id": 4389,
@@ -1516,18 +1516,40 @@
       "shifts": 791,
       "boundary_adjusted": 0,
       "low_confidence": 0
+    },
+    {
+      "match_id": 4523,
+      "match_date": "2026-11-25",
+      "home_team_name": "EHC Red Bull München",
+      "away_team_name": "Grizzlys Wolfsburg",
+      "shots": 101,
+      "faceoffs": 66,
+      "shifts": 733,
+      "boundary_adjusted": 0,
+      "low_confidence": 1
+    },
+    {
+      "match_id": 4524,
+      "match_date": "2026-11-25",
+      "home_team_name": "Schwenninger Wild Wings",
+      "away_team_name": "Iserlohn Roosters",
+      "shots": 82,
+      "faceoffs": 54,
+      "shifts": 741,
+      "boundary_adjusted": 0,
+      "low_confidence": 1
     }
   ],
   "integrity": {
     "checks": {
-      "team_game_matches": 132,
-      "matches": 132,
-      "team_game_rows": 264,
-      "goal_events": 813,
-      "goal_shots": 801,
-      "player_game_rows": 6913,
+      "team_game_matches": 134,
+      "matches": 134,
+      "team_game_rows": 268,
+      "goal_events": 826,
+      "goal_shots": 814,
+      "player_game_rows": 7022,
       "hard_failures": 0,
-      "warnings": 214
+      "warnings": 216
     },
     "hard_failures": [],
     "warnings": [
@@ -3837,6 +3859,38 @@
         }
       },
       {
+        "code": "implausible_manpower",
+        "message": "1 shot(s) have incomplete/overlapping shift context",
+        "match_id": 4523,
+        "details": {
+          "shots": 1,
+          "for_range": [
+            0,
+            0
+          ],
+          "against_range": [
+            0,
+            0
+          ]
+        }
+      },
+      {
+        "code": "implausible_manpower",
+        "message": "1 shot(s) have incomplete/overlapping shift context",
+        "match_id": 4524,
+        "details": {
+          "shots": 1,
+          "for_range": [
+            0,
+            0
+          ],
+          "against_range": [
+            0,
+            0
+          ]
+        }
+      },
+      {
         "code": "player_attempts_vs_shots",
         "message": "sum of player shot attempts differs from raw shot-feed attempts",
         "match_id": 4433,
@@ -3952,7 +4006,7 @@
   },
   "pipeline": {
     "schedule_matches": 364,
-    "completed_matches": 135,
+    "completed_matches": 137,
     "failed_downloads": 0,
     "failed_imports": 3,
     "import_errors": [
