@@ -4,7 +4,7 @@
     "abbr": "EBB",
     "name": "Eisbären Berlin"
   },
-  "generated_at": "2026-11-26T12:56:44.207802+00:00",
+  "generated_at": "2026-11-27T12:52:09.272289+00:00",
   "completed_games": [
     {
       "match_id": 4518,
@@ -314,7 +314,7 @@
       ],
       "del_insight": {
         "available": true,
-        "snapshot_at": "2026-11-26T12:56:36Z",
+        "snapshot_at": "2026-11-27T12:51:59Z",
         "rows": [
           {
             "label": "Pässe",
@@ -643,7 +643,7 @@
           "sa_5v5": 284,
           "ga_5v5": 19,
           "save_pct_5v5": 93.3,
-          "gsaa_5v5": 8.15,
+          "gsaa_5v5": 8.0,
           "slot_sa_5v5": 78,
           "slot_save_pct_5v5": 85.9,
           "last5_games": 5,
@@ -664,7 +664,7 @@
           "sa_5v5": 126,
           "ga_5v5": 16,
           "save_pct_5v5": 87.3,
-          "gsaa_5v5": -3.96,
+          "gsaa_5v5": -4.02,
           "slot_sa_5v5": 36,
           "slot_save_pct_5v5": 66.7,
           "last5_games": 5,
@@ -760,7 +760,7 @@
       ],
       "del_insight": {
         "available": true,
-        "snapshot_at": "2026-11-26T12:56:36Z",
+        "snapshot_at": "2026-11-27T12:51:59Z",
         "rows": [
           {
             "label": "Pässe",
@@ -1089,7 +1089,7 @@
           "sa_5v5": 240,
           "ga_5v5": 18,
           "save_pct_5v5": 92.5,
-          "gsaa_5v5": 4.94,
+          "gsaa_5v5": 4.81,
           "slot_sa_5v5": 86,
           "slot_save_pct_5v5": 84.9,
           "last5_games": 5,
@@ -1110,7 +1110,7 @@
           "sa_5v5": 77,
           "ga_5v5": 8,
           "save_pct_5v5": 89.6,
-          "gsaa_5v5": -0.64,
+          "gsaa_5v5": -0.68,
           "slot_sa_5v5": 21,
           "slot_save_pct_5v5": 76.2,
           "last5_games": 4,
@@ -1207,7 +1207,7 @@
       ],
       "del_insight": {
         "available": true,
-        "snapshot_at": "2026-11-26T12:56:36Z",
+        "snapshot_at": "2026-11-27T12:51:59Z",
         "rows": [
           {
             "label": "Pässe",
@@ -1536,7 +1536,7 @@
           "sa_5v5": 351,
           "ga_5v5": 29,
           "save_pct_5v5": 91.7,
-          "gsaa_5v5": 4.55,
+          "gsaa_5v5": 4.36,
           "slot_sa_5v5": 98,
           "slot_save_pct_5v5": 81.6,
           "last5_games": 5,
@@ -1557,7 +1557,7 @@
           "sa_5v5": 43,
           "ga_5v5": 2,
           "save_pct_5v5": 95.3,
-          "gsaa_5v5": 2.11,
+          "gsaa_5v5": 2.09,
           "slot_sa_5v5": 16,
           "slot_save_pct_5v5": 87.5,
           "last5_games": 2,

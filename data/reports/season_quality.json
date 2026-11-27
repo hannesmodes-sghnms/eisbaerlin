@@ -1,40 +1,40 @@
 {
   "season": 2026,
   "game_type": 1,
-  "generated_at_utc": "2026-11-26T12:56:30Z",
+  "generated_at_utc": "2026-11-27T12:51:52Z",
   "totals": {
-    "matches": 134,
-    "player_match_rows": 5534,
-    "shifts": 102879,
-    "shots": 14457,
-    "faceoffs": 7830,
-    "events": 3383,
-    "player_game_stats": 7022,
-    "team_game_stats": 268,
+    "matches": 135,
+    "player_match_rows": 5576,
+    "shifts": 103614,
+    "shots": 14562,
+    "faceoffs": 7889,
+    "events": 3407,
+    "player_game_stats": 7074,
+    "team_game_stats": 270,
     "unclassified_shots": 0,
     "reconstructed_goal_shots": 6
   },
   "on_ice_quality": {
-    "boundary_adjusted": 82,
+    "boundary_adjusted": 83,
     "event_special": 4,
-    "exact": 14292,
-    "low_confidence": 79
+    "exact": 14394,
+    "low_confidence": 81
   },
   "manpower": {
-    "5v5": 10557,
-    "5v4": 2316,
-    "4v5": 539,
+    "5v5": 10633,
+    "5v4": 2339,
+    "4v5": 541,
     "6v5": 344,
     "4v4": 152,
     "3v3": 122,
-    "5v3": 96,
+    "5v3": 97,
     "5v6": 86,
     "6v4": 59,
     "4v3": 57,
-    "0v0": 43,
+    "0v0": 45,
     "3v5": 24,
     "3v4": 11,
-    "4v6": 5,
+    "4v6": 6,
     "7v5": 5,
     "5v2": 4,
     "PS": 4,
@@ -1538,18 +1538,29 @@
       "shifts": 741,
       "boundary_adjusted": 0,
       "low_confidence": 1
+    },
+    {
+      "match_id": 4525,
+      "match_date": "2026-11-26",
+      "home_team_name": "Löwen Frankfurt",
+      "away_team_name": "Adler Mannheim",
+      "shots": 105,
+      "faceoffs": 59,
+      "shifts": 735,
+      "boundary_adjusted": 1,
+      "low_confidence": 2
     }
   ],
   "integrity": {
     "checks": {
-      "team_game_matches": 134,
-      "matches": 134,
-      "team_game_rows": 268,
-      "goal_events": 826,
-      "goal_shots": 814,
-      "player_game_rows": 7022,
+      "team_game_matches": 135,
+      "matches": 135,
+      "team_game_rows": 270,
+      "goal_events": 830,
+      "goal_shots": 818,
+      "player_game_rows": 7074,
       "hard_failures": 0,
-      "warnings": 216
+      "warnings": 217
     },
     "hard_failures": [],
     "warnings": [
@@ -3556,6 +3567,22 @@
       },
       {
         "code": "implausible_manpower",
+        "message": "2 shot(s) have incomplete/overlapping shift context",
+        "match_id": 4525,
+        "details": {
+          "shots": 2,
+          "for_range": [
+            0,
+            0
+          ],
+          "against_range": [
+            0,
+            0
+          ]
+        }
+      },
+      {
+        "code": "implausible_manpower",
         "message": "1 shot(s) have incomplete/overlapping shift context",
         "match_id": 4394,
         "details": {
@@ -4006,7 +4033,7 @@
   },
   "pipeline": {
     "schedule_matches": 364,
-    "completed_matches": 137,
+    "completed_matches": 138,
     "failed_downloads": 0,
     "failed_imports": 3,
     "import_errors": [

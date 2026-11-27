@@ -1,24 +1,24 @@
 # DEL 2026/27 data quality
 
-Generated: 2026-11-26T12:56:30Z
+Generated: 2026-11-27T12:51:52Z
 
 ## Totals
 
-- Matches: 134
-- Shots: 14457
-- Shifts: 102879
-- Faceoffs: 7830
-- Events: 3383
-- Player game stats: 7022
-- Team game stats: 268
+- Matches: 135
+- Shots: 14562
+- Shifts: 103614
+- Faceoffs: 7889
+- Events: 3407
+- Player game stats: 7074
+- Team game stats: 270
 - Unclassified shot zones: 0
 - Reconstructed goal shots: 6
 
 ## On-ice quality
 
-- Exact: 14292
-- Boundary adjusted: 82
-- Low confidence: 79
+- Exact: 14394
+- Boundary adjusted: 83
+- Low confidence: 81
 
 ## D-zone faceoff sequences
 
@@ -28,9 +28,9 @@ Generated: 2026-11-26T12:56:30Z
 ## Cross-source integrity
 
 - Hard failures: 0
-- Warnings: 216
-- Goal events checked: 826
-- Goal shots checked: 814
+- Warnings: 217
+- Goal events checked: 830
+- Goal shots checked: 818
 
 ### Warnings
 
@@ -84,7 +84,7 @@ Generated: 2026-11-26T12:56:30Z
 - goal_balance_attendant_disagreement: match 4443 · EQ goal has 6v5 attendants; possible delayed penalty/extra attacker
 - goal_balance_attendant_disagreement: match 4444 · EQ goal has 6v5 attendants; possible delayed penalty/extra attacker
 - goal_balance_attendant_disagreement: match 4448 · EQ goal has 6v5 attendants; possible delayed penalty/extra attacker
-- … 166 more
+- … 167 more
 
 ## Per match
 
@@ -224,3 +224,4 @@ Generated: 2026-11-26T12:56:30Z
 | 4522 | 2026-11-24 | Kölner Haie – Nürnberg Ice Tigers | 109 | 51 | 791 | 0 | 0 |
 | 4523 | 2026-11-25 | EHC Red Bull München – Grizzlys Wolfsburg | 101 | 66 | 733 | 0 | 1 |
 | 4524 | 2026-11-25 | Schwenninger Wild Wings – Iserlohn Roosters | 82 | 54 | 741 | 0 | 1 |
+| 4525 | 2026-11-26 | Löwen Frankfurt – Adler Mannheim | 105 | 59 | 735 | 1 | 2 |
