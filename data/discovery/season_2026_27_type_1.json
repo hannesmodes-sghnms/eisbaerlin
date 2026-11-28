@@ -1832,7 +1832,7 @@
     {
       "match_id": 4526,
       "start_date": "2026-11-27 19:30:00",
-      "status": "BEFORE_MATCH",
+      "status": "AFTER_MATCH",
       "home_team_id": 11,
       "home_team_name": "Kölner Haie",
       "away_team_id": 6,
@@ -1845,7 +1845,7 @@
     {
       "match_id": 4527,
       "start_date": "2026-11-27 19:30:00",
-      "status": "BEFORE_MATCH",
+      "status": "AFTER_MATCH",
       "home_team_id": 13,
       "home_team_name": "Augsburger Panther",
       "away_team_id": 3,
@@ -1858,7 +1858,7 @@
     {
       "match_id": 4528,
       "start_date": "2026-11-27 19:30:00",
-      "status": "BEFORE_MATCH",
+      "status": "AFTER_MATCH",
       "home_team_id": 9,
       "home_team_name": "Pinguins Bremerhaven",
       "away_team_id": 15,
@@ -1871,7 +1871,7 @@
     {
       "match_id": 4529,
       "start_date": "2026-11-27 19:30:00",
-      "status": "BEFORE_MATCH",
+      "status": "AFTER_MATCH",
       "home_team_id": 1,
       "home_team_name": "ERC Ingolstadt",
       "away_team_id": 5,
@@ -1884,7 +1884,7 @@
     {
       "match_id": 4530,
       "start_date": "2026-11-27 19:30:00",
-      "status": "BEFORE_MATCH",
+      "status": "AFTER_MATCH",
       "home_team_id": 7,
       "home_team_name": "Iserlohn Roosters",
       "away_team_id": 12,
@@ -1897,7 +1897,7 @@
     {
       "match_id": 4531,
       "start_date": "2026-11-27 19:30:00",
-      "status": "BEFORE_MATCH",
+      "status": "AFTER_MATCH",
       "home_team_id": 8,
       "home_team_name": "Grizzlys Wolfsburg",
       "away_team_id": 14,

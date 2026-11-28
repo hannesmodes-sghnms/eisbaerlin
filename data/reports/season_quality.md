@@ -1,36 +1,36 @@
 # DEL 2026/27 data quality
 
-Generated: 2026-11-27T12:51:52Z
+Generated: 2026-11-28T12:03:42Z
 
 ## Totals
 
-- Matches: 135
-- Shots: 14562
-- Shifts: 103614
-- Faceoffs: 7889
-- Events: 3407
-- Player game stats: 7074
-- Team game stats: 270
+- Matches: 141
+- Shots: 15193
+- Shifts: 108185
+- Faceoffs: 8206
+- Events: 3555
+- Player game stats: 7397
+- Team game stats: 282
 - Unclassified shot zones: 0
 - Reconstructed goal shots: 6
 
 ## On-ice quality
 
-- Exact: 14394
-- Boundary adjusted: 83
-- Low confidence: 81
+- Exact: 15021
+- Boundary adjusted: 84
+- Low confidence: 84
 
 ## D-zone faceoff sequences
 
-- D-zone faceoff -> shot <=10s: 140
-- Won D-zone faceoff -> shot <=10s: 109
+- D-zone faceoff -> shot <=10s: 151
+- Won D-zone faceoff -> shot <=10s: 116
 
 ## Cross-source integrity
 
 - Hard failures: 0
-- Warnings: 217
-- Goal events checked: 830
-- Goal shots checked: 818
+- Warnings: 221
+- Goal events checked: 860
+- Goal shots checked: 847
 
 ### Warnings
 
@@ -84,7 +84,7 @@ Generated: 2026-11-27T12:51:52Z
 - goal_balance_attendant_disagreement: match 4443 · EQ goal has 6v5 attendants; possible delayed penalty/extra attacker
 - goal_balance_attendant_disagreement: match 4444 · EQ goal has 6v5 attendants; possible delayed penalty/extra attacker
 - goal_balance_attendant_disagreement: match 4448 · EQ goal has 6v5 attendants; possible delayed penalty/extra attacker
-- … 167 more
+- … 171 more
 
 ## Per match
 
@@ -225,3 +225,9 @@ Generated: 2026-11-27T12:51:52Z
 | 4523 | 2026-11-25 | EHC Red Bull München – Grizzlys Wolfsburg | 101 | 66 | 733 | 0 | 1 |
 | 4524 | 2026-11-25 | Schwenninger Wild Wings – Iserlohn Roosters | 82 | 54 | 741 | 0 | 1 |
 | 4525 | 2026-11-26 | Löwen Frankfurt – Adler Mannheim | 105 | 59 | 735 | 1 | 2 |
+| 4526 | 2026-11-27 | Kölner Haie – Straubing Tigers | 121 | 55 | 807 | 0 | 0 |
+| 4527 | 2026-11-27 | Augsburger Panther – Eisbären Berlin | 98 | 67 | 780 | 0 | 2 |
+| 4528 | 2026-11-27 | Pinguins Bremerhaven – Schwenninger Wild Wings | 104 | 54 | 724 | 0 | 0 |
+| 4529 | 2026-11-27 | ERC Ingolstadt – Krefeld Pinguine | 121 | 54 | 751 | 0 | 1 |
+| 4530 | 2026-11-27 | Iserlohn Roosters – EHC Red Bull München | 93 | 28 | 769 | 0 | 0 |
+| 4531 | 2026-11-27 | Grizzlys Wolfsburg – Nürnberg Ice Tigers | 94 | 59 | 740 | 1 | 0 |
