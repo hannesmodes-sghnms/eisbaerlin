@@ -1,15 +1,15 @@
 {
   "season": 2026,
   "game_type": 1,
-  "generated_at_utc": "2026-11-28T12:03:42Z",
+  "generated_at_utc": "2026-11-29T12:17:02Z",
   "schedule_matches": 364,
   "completed_matches": 144,
-  "refreshed_matches": 1,
-  "downloaded_matches": 9,
-  "skipped_matches": 134,
+  "refreshed_matches": 6,
+  "downloaded_matches": 3,
+  "skipped_matches": 135,
   "failed_downloads": 0,
   "imported_matches": 141,
-  "rebuilt_matches": 7,
+  "rebuilt_matches": 6,
   "failed_imports": 3,
   "db_path": "data/del_2026_27.duckdb",
   "quality_report_path": "data/reports/season_quality.json",
@@ -1389,9 +1389,9 @@
       "start_date": "2026-11-26 19:30:00",
       "home_team_name": "Löwen Frankfurt",
       "away_team_name": "Adler Mannheim",
-      "action": "refreshed",
-      "refresh": true,
-      "downloaded_resources": 10,
+      "action": "skipped",
+      "refresh": false,
+      "downloaded_resources": 0,
       "error": null
     },
     {
@@ -1399,7 +1399,7 @@
       "start_date": "2026-11-27 19:30:00",
       "home_team_name": "Kölner Haie",
       "away_team_name": "Straubing Tigers",
-      "action": "downloaded",
+      "action": "refreshed",
       "refresh": true,
       "downloaded_resources": 10,
       "error": null
@@ -1409,7 +1409,7 @@
       "start_date": "2026-11-27 19:30:00",
       "home_team_name": "Augsburger Panther",
       "away_team_name": "Eisbären Berlin",
-      "action": "downloaded",
+      "action": "refreshed",
       "refresh": true,
       "downloaded_resources": 10,
       "error": null
@@ -1419,7 +1419,7 @@
       "start_date": "2026-11-27 19:30:00",
       "home_team_name": "Pinguins Bremerhaven",
       "away_team_name": "Schwenninger Wild Wings",
-      "action": "downloaded",
+      "action": "refreshed",
       "refresh": true,
       "downloaded_resources": 10,
       "error": null
@@ -1429,7 +1429,7 @@
       "start_date": "2026-11-27 19:30:00",
       "home_team_name": "ERC Ingolstadt",
       "away_team_name": "Krefeld Pinguine",
-      "action": "downloaded",
+      "action": "refreshed",
       "refresh": true,
       "downloaded_resources": 10,
       "error": null
@@ -1439,7 +1439,7 @@
       "start_date": "2026-11-27 19:30:00",
       "home_team_name": "Iserlohn Roosters",
       "away_team_name": "EHC Red Bull München",
-      "action": "downloaded",
+      "action": "refreshed",
       "refresh": true,
       "downloaded_resources": 10,
       "error": null
@@ -1449,7 +1449,7 @@
       "start_date": "2026-11-27 19:30:00",
       "home_team_name": "Grizzlys Wolfsburg",
       "away_team_name": "Nürnberg Ice Tigers",
-      "action": "downloaded",
+      "action": "refreshed",
       "refresh": true,
       "downloaded_resources": 10,
       "error": null
