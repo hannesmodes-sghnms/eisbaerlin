@@ -73,3 +73,34 @@ def test_data_quality_flags_only_affected_teams(tmp_path):
     assert 15 not in result
     assert result[8]["codes"] == ["raw_data_incomplete"]
     assert result[13]["codes"] == ["raw_data_incomplete"]
+
+
+def test_goal_source_mismatch_flags_affected_opponent_only(tmp_path):
+    discovery = {
+        "matches": [
+            {"match_id": 4535, "home_team_id": 2, "away_team_id": 13},
+        ]
+    }
+    quality = {
+        "integrity": {
+            "warnings": [{
+                "code": "five_on_five_vs_eq",
+                "match_id": 4535,
+                "team_id": 13,
+                "details": {"goals5": 3, "eq": 2},
+            }],
+            "hard_failures": [],
+        },
+        "pipeline": {"import_errors": []},
+    }
+    discovery_path = tmp_path / "discovery.json"
+    quality_path = tmp_path / "quality.json"
+    discovery_path.write_text(json.dumps(discovery), encoding="utf-8")
+    quality_path.write_text(json.dumps(quality), encoding="utf-8")
+
+    result = _data_quality_by_team(quality_path, discovery_path)
+
+    assert result[13]["warning"] is True
+    assert result[13]["codes"] == ["five_on_five_vs_eq"]
+    assert result[13]["match_ids"] == [4535]
+    assert 2 not in result
