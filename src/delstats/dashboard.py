@@ -29,6 +29,7 @@ SOURCE_QUALITY_CODES = {
     "shift_player_reference",
     "on_ice_player_reference",
     "faceoff_player_reference",
+    "five_on_five_vs_eq",
 }
 
 
