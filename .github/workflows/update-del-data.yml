@@ -19,6 +19,7 @@ on:
       timezone: "Europe/Berlin"
 
 permissions:
+  actions: read
   contents: write
   pages: write
   id-token: write
