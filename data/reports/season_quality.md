@@ -1,39 +1,40 @@
 # DEL 2026/27 data quality
 
-Generated: 2026-11-29T12:17:02Z
+Generated: 2026-12-07T17:58:40Z
 
 ## Totals
 
-- Matches: 141
-- Shots: 15193
-- Shifts: 108185
-- Faceoffs: 8206
-- Events: 3555
-- Player game stats: 7397
-- Team game stats: 282
+- Matches: 162
+- Shots: 17447
+- Shifts: 124140
+- Faceoffs: 9373
+- Events: 4070
+- Player game stats: 8523
+- Team game stats: 324
 - Unclassified shot zones: 0
 - Reconstructed goal shots: 6
 
 ## On-ice quality
 
-- Exact: 15021
-- Boundary adjusted: 84
-- Low confidence: 84
+- Exact: 17259
+- Boundary adjusted: 93
+- Low confidence: 91
 
 ## D-zone faceoff sequences
 
-- D-zone faceoff -> shot <=10s: 151
-- Won D-zone faceoff -> shot <=10s: 116
+- D-zone faceoff -> shot <=10s: 179
+- Won D-zone faceoff -> shot <=10s: 138
 
 ## Cross-source integrity
 
 - Hard failures: 0
-- Warnings: 221
-- Goal events checked: 860
-- Goal shots checked: 847
+- Warnings: 232
+- Goal events checked: 963
+- Goal shots checked: 948
 
 ### Warnings
 
+- five_on_five_vs_eq: match 4535 · shift-derived 5v5 goals exceed official event-feed EQ goals
 - shift_player_reference: match 4486 · shift references player outside match roster/team
 - shift_player_reference: match 4486 · shift references player outside match roster/team
 - shift_player_reference: match 4486 · shift references player outside match roster/team
@@ -83,8 +84,7 @@ Generated: 2026-11-29T12:17:02Z
 - reconstructed_goal_shot: match 4438 · official goal event was missing from the DEL shot feed and was reconstructed without coordinates
 - goal_balance_attendant_disagreement: match 4443 · EQ goal has 6v5 attendants; possible delayed penalty/extra attacker
 - goal_balance_attendant_disagreement: match 4444 · EQ goal has 6v5 attendants; possible delayed penalty/extra attacker
-- goal_balance_attendant_disagreement: match 4448 · EQ goal has 6v5 attendants; possible delayed penalty/extra attacker
-- … 171 more
+- … 182 more
 
 ## Per match
 
@@ -231,3 +231,24 @@ Generated: 2026-11-29T12:17:02Z
 | 4529 | 2026-11-27 | ERC Ingolstadt – Krefeld Pinguine | 121 | 54 | 751 | 0 | 1 |
 | 4530 | 2026-11-27 | Iserlohn Roosters – EHC Red Bull München | 93 | 28 | 769 | 0 | 0 |
 | 4531 | 2026-11-27 | Grizzlys Wolfsburg – Nürnberg Ice Tigers | 94 | 59 | 740 | 1 | 0 |
+| 4532 | 2026-11-29 | Kölner Haie – ERC Ingolstadt | 82 | 49 | 784 | 1 | 0 |
+| 4533 | 2026-11-29 | Eisbären Berlin – Pinguins Bremerhaven | 109 | 55 | 810 | 1 | 0 |
+| 4534 | 2026-11-29 | Nürnberg Ice Tigers – Löwen Frankfurt | 106 | 45 | 719 | 0 | 1 |
+| 4535 | 2026-11-29 | Adler Mannheim – Augsburger Panther | 126 | 53 | 767 | 0 | 0 |
+| 4536 | 2026-11-29 | EHC Red Bull München – Straubing Tigers | 118 | 52 | 720 | 0 | 0 |
+| 4537 | 2026-11-29 | Schwenninger Wild Wings – Grizzlys Wolfsburg | 95 | 61 | 710 | 2 | 2 |
+| 4538 | 2026-11-29 | Krefeld Pinguine – Iserlohn Roosters | 98 | 60 | 727 | 0 | 1 |
+| 4539 | 2026-12-03 | Straubing Tigers – Augsburger Panther | 113 | 63 | 820 | 0 | 0 |
+| 4540 | 2026-12-04 | Nürnberg Ice Tigers – Eisbären Berlin | 120 | 51 | 752 | 2 | 0 |
+| 4541 | 2026-12-04 | Löwen Frankfurt – Kölner Haie | 95 | 49 | 696 | 0 | 0 |
+| 4542 | 2026-12-04 | Adler Mannheim – Grizzlys Wolfsburg | 116 | 61 | 765 | 0 | 1 |
+| 4543 | 2026-12-04 | Pinguins Bremerhaven – Krefeld Pinguine | 115 | 62 | 765 | 0 | 0 |
+| 4544 | 2026-12-04 | ERC Ingolstadt – Iserlohn Roosters | 118 | 52 | 811 | 0 | 0 |
+| 4545 | 2026-12-04 | EHC Red Bull München – Schwenninger Wild Wings | 107 | 67 | 788 | 1 | 0 |
+| 4546 | 2026-12-06 | Eisbären Berlin – Kölner Haie | 102 | 55 | 758 | 0 | 0 |
+| 4547 | 2026-12-06 | Krefeld Pinguine – Adler Mannheim | 114 | 64 | 730 | 1 | 0 |
+| 4548 | 2026-12-06 | Augsburger Panther – ERC Ingolstadt | 125 | 60 | 796 | 0 | 0 |
+| 4549 | 2026-12-06 | Iserlohn Roosters – Straubing Tigers | 86 | 43 | 756 | 0 | 0 |
+| 4550 | 2026-12-06 | Schwenninger Wild Wings – Nürnberg Ice Tigers | 107 | 62 | 745 | 0 | 2 |
+| 4551 | 2026-12-06 | Grizzlys Wolfsburg – Löwen Frankfurt | 108 | 50 | 760 | 1 | 0 |
+| 4552 | 2026-12-06 | EHC Red Bull München – Pinguins Bremerhaven | 94 | 53 | 776 | 0 | 0 |
