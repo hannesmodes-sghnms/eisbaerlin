@@ -19,6 +19,7 @@ on:
       timezone: "Europe/Berlin"
 
 permissions:
+  actions: read
   contents: write
   pages: write
   id-token: write
@@ -189,6 +190,27 @@ jobs:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
+      - name: Wait for Pages artifact visibility
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          # GitHub's artifact upload can complete before the Pages deployment
+          # API can discover the artifact. Poll rather than racing that index.
+          for attempt in {1..20}; do
+            found="$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/artifacts?per_page=100" \
+              --jq '.artifacts | any(.name == "github-pages" and (.expired | not))')" || found=false
+            if [ "$found" = "true" ]; then
+              echo "Pages artifact visible (attempt $attempt)."
+              # Give Pages its own artifact metadata index time to catch up.
+              sleep 5
+              exit 0
+            fi
+            echo "Pages artifact not visible yet ($attempt/20)."
+            sleep 3
+          done
+          echo "::error::Pages artifact upload did not become visible in this run."
+          exit 1
+
       - name: Deploy EBB dashboard
         id: deployment
         uses: actions/deploy-pages@v4
@@ -265,6 +287,27 @@ jobs:
         uses: actions/upload-pages-artifact@v3
         with:
           path: site
+
+      - name: Wait for Pages artifact visibility
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          # GitHub's artifact upload can complete before the Pages deployment
+          # API can discover the artifact. Poll rather than racing that index.
+          for attempt in {1..20}; do
+            found="$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/artifacts?per_page=100" \
+              --jq '.artifacts | any(.name == "github-pages" and (.expired | not))')" || found=false
+            if [ "$found" = "true" ]; then
+              echo "Pages artifact visible (attempt $attempt)."
+              # Give Pages its own artifact metadata index time to catch up.
+              sleep 5
+              exit 0
+            fi
+            echo "Pages artifact not visible yet ($attempt/20)."
+            sleep 3
+          done
+          echo "::error::Pages artifact upload did not become visible in this run."
+          exit 1
 
       - name: Deploy rebuilt dashboard
         id: deployment
