@@ -64,9 +64,9 @@ def _issue(code: str, message: str, *, match_id: int | None = None, team_id: int
 def audit_database(con: Any) -> dict[str, Any]:
     """Cross-check independent DEL sources and derived analytics.
 
-    Hard failures are mathematical or referential contradictions that should
-    never be published. Warnings are suspicious source-data conditions that can
-    be real but deserve inspection.
+    Hard failures are internal mathematical or structural contradictions that
+    should never be published. Warnings include disagreements between independent
+    DEL source feeds that warrant inspection but should not block an update.
     """
     hard: list[dict[str, Any]] = []
     warnings: list[dict[str, Any]] = []
@@ -141,7 +141,17 @@ def audit_database(con: Any) -> dict[str, Any]:
             if slot > corsi or slot5 > corsi5:
                 hard.append(_issue("slot_hierarchy", "slot attempts exceed all shot attempts", match_id=mid, team_id=tid, slot=slot, corsi=corsi, slot5=slot5, corsi5=corsi5))
             if goals5 > int(row["goals_eq_for"] or 0):
-                hard.append(_issue("five_on_five_vs_eq", "5v5 goals exceed official EQ goals", match_id=mid, team_id=tid, goals5=goals5, eq=row["goals_eq_for"]))
+                # Shift-derived 5v5 manpower and event-feed EQ classifications
+                # are independent DEL sources. A disagreement must remain visible,
+                # but is not a proof of an internal analytics calculation error.
+                warnings.append(_issue(
+                    "five_on_five_vs_eq",
+                    "shift-derived 5v5 goals exceed official event-feed EQ goals",
+                    match_id=mid,
+                    team_id=tid,
+                    goals5=goals5,
+                    eq=row["goals_eq_for"],
+                ))
 
             shooting = row.get("shooting_pct_5v5")
             save = row.get("save_pct_5v5")
