@@ -4,7 +4,7 @@
     "abbr": "EBB",
     "name": "Eisbären Berlin"
   },
-  "generated_at": "2026-12-08T14:44:09.912817+00:00",
+  "generated_at": "2026-12-09T17:07:13.286194+00:00",
   "completed_games": [
     {
       "match_id": 4546,
@@ -362,7 +362,7 @@
       ],
       "del_insight": {
         "available": true,
-        "snapshot_at": "2026-12-07T17:58:47Z",
+        "snapshot_at": "2026-12-09T17:07:02Z",
         "rows": [
           {
             "label": "Pässe",
@@ -691,7 +691,7 @@
           "sa_5v5": 254,
           "ga_5v5": 21,
           "save_pct_5v5": 91.7,
-          "gsaa_5v5": 2.41,
+          "gsaa_5v5": 2.38,
           "slot_sa_5v5": 74,
           "slot_save_pct_5v5": 82.4,
           "last5_games": 5,
@@ -712,7 +712,7 @@
           "sa_5v5": 210,
           "ga_5v5": 27,
           "save_pct_5v5": 87.1,
-          "gsaa_5v5": -7.64,
+          "gsaa_5v5": -7.67,
           "slot_sa_5v5": 66,
           "slot_save_pct_5v5": 68.2,
           "last5_games": 5,
@@ -803,7 +803,7 @@
       ],
       "del_insight": {
         "available": true,
-        "snapshot_at": "2026-12-07T17:58:47Z",
+        "snapshot_at": "2026-12-09T17:07:02Z",
         "rows": [
           {
             "label": "Pässe",
@@ -1132,7 +1132,7 @@
           "sa_5v5": 287,
           "ga_5v5": 23,
           "save_pct_5v5": 92.0,
-          "gsaa_5v5": 3.45,
+          "gsaa_5v5": 3.42,
           "slot_sa_5v5": 91,
           "slot_save_pct_5v5": 81.3,
           "last5_games": 5,
@@ -1153,7 +1153,7 @@
           "sa_5v5": 156,
           "ga_5v5": 14,
           "save_pct_5v5": 91.0,
-          "gsaa_5v5": 0.38,
+          "gsaa_5v5": 0.36,
           "slot_sa_5v5": 43,
           "slot_save_pct_5v5": 74.4,
           "last5_games": 5,
@@ -1183,68 +1183,68 @@
           "key": "record",
           "kind": "text",
           "ebb": "16-7",
-          "opponent": "8-16"
+          "opponent": "9-16"
         },
         {
           "label": "Corsi 5v5 %",
           "key": "corsi_5v5_pct",
           "kind": "percent",
           "ebb": 56.842,
-          "opponent": 46.851
+          "opponent": 46.42
         },
         {
           "label": "Corsi / Spiel",
           "key": "corsi_per_game",
           "kind": "decimal",
           "ebb": 60.09,
-          "opponent": 52.21
+          "opponent": 51.44
         },
         {
           "label": "SOG / Spiel",
           "key": "sog_per_game",
           "kind": "decimal",
           "ebb": 33.26,
-          "opponent": 28.17
+          "opponent": 27.76
         },
         {
           "label": "Slot Attempts / Spiel",
           "key": "slot_per_game",
           "kind": "decimal",
           "ebb": 16.87,
-          "opponent": 14.38
+          "opponent": 14.08
         },
         {
           "label": "Tore / Spiel",
           "key": "goals_per_game",
           "kind": "decimal",
           "ebb": 3.65,
-          "opponent": 2.54
+          "opponent": 2.6
         },
         {
           "label": "Gegentore / Spiel",
           "key": "goals_against_per_game",
           "kind": "decimal",
           "ebb": 2.17,
-          "opponent": 3.12
+          "opponent": 3.04
         },
         {
           "label": "PDO 5v5",
           "key": "pdo_5v5",
           "kind": "decimal",
           "ebb": 103.86,
-          "opponent": 99.762
+          "opponent": 100.37
         },
         {
           "label": "Zeit in Führung / Spiel",
           "key": "time_leading_per_game_s",
           "kind": "time",
           "ebb": 1679,
-          "opponent": 776
+          "opponent": 879
         }
       ],
       "del_insight": {
         "available": true,
-        "snapshot_at": "2026-12-07T17:58:47Z",
+        "snapshot_at": "2026-12-09T17:07:02Z",
         "rows": [
           {
             "label": "Pässe",
@@ -1363,6 +1363,21 @@
       ],
       "opponent_recent": [
         {
+          "match_id": 4553,
+          "match_date": "2026-12-08",
+          "opponent_team_id": 11,
+          "opponent_shortcut": "KEC",
+          "opponent_name": "Kölner Haie",
+          "home_road": "visitor",
+          "goals_for": 4,
+          "goals_against": 1,
+          "corsi_5v5_pct": 35.526,
+          "slot_attempts_for": 7,
+          "pdo_5v5": 116.552,
+          "result": "4:1",
+          "outcome": "W"
+        },
+        {
           "match_id": 4547,
           "match_date": "2026-12-06",
           "opponent_team_id": 2,
@@ -1421,21 +1436,6 @@
           "pdo_5v5": 105.882,
           "result": "2:3",
           "outcome": "L"
-        },
-        {
-          "match_id": 4519,
-          "match_date": "2026-11-24",
-          "opponent_team_id": 13,
-          "opponent_shortcut": "AEV",
-          "opponent_name": "Augsburger Panther",
-          "home_road": "visitor",
-          "goals_for": 1,
-          "goals_against": 5,
-          "corsi_5v5_pct": 40.741,
-          "slot_attempts_for": 15,
-          "pdo_5v5": 88.462,
-          "result": "1:5",
-          "outcome": "L"
         }
       ],
       "head_to_head": [
@@ -1461,19 +1461,19 @@
           "player_name": "Mathew Santos",
           "jersey": 95,
           "position": "FO",
-          "games": 23,
-          "goals": 14,
+          "games": 24,
+          "goals": 16,
           "assists": 14,
-          "points": 28,
-          "shots_on_goal": 74,
+          "points": 30,
+          "shots_on_goal": 78,
           "primary_assists": 9,
           "secondary_assists": 5,
-          "primary_points": 23,
-          "points_per_game": 1.22,
+          "primary_points": 25,
+          "points_per_game": 1.25,
           "last5_games": 5,
-          "last5_goals": 3,
+          "last5_goals": 5,
           "last5_assists": 2,
-          "last5_points": 5,
+          "last5_points": 7,
           "last5_primary_assists": 1
         },
         {
@@ -1481,7 +1481,7 @@
           "player_name": "Max Newton",
           "jersey": 37,
           "position": "FO",
-          "games": 23,
+          "games": 24,
           "goals": 7,
           "assists": 18,
           "points": 25,
@@ -1489,11 +1489,11 @@
           "primary_assists": 10,
           "secondary_assists": 8,
           "primary_points": 17,
-          "points_per_game": 1.09,
+          "points_per_game": 1.04,
           "last5_games": 5,
           "last5_goals": 0,
-          "last5_assists": 4,
-          "last5_points": 4,
+          "last5_assists": 3,
+          "last5_points": 3,
           "last5_primary_assists": 0
         },
         {
@@ -1501,60 +1501,60 @@
           "player_name": "Philip Gogulla",
           "jersey": 87,
           "position": "FO",
-          "games": 23,
+          "games": 24,
           "goals": 4,
-          "assists": 12,
-          "points": 16,
-          "shots_on_goal": 53,
-          "primary_assists": 4,
+          "assists": 13,
+          "points": 17,
+          "shots_on_goal": 54,
+          "primary_assists": 5,
           "secondary_assists": 8,
-          "primary_points": 8,
-          "points_per_game": 0.7,
+          "primary_points": 9,
+          "points_per_game": 0.71,
           "last5_games": 5,
           "last5_goals": 1,
-          "last5_assists": 3,
-          "last5_points": 4,
-          "last5_primary_assists": 3
+          "last5_assists": 4,
+          "last5_points": 5,
+          "last5_primary_assists": 4
         },
         {
           "player_id": 1987,
           "player_name": "Davis Vandane",
           "jersey": 55,
           "position": "DE",
-          "games": 24,
-          "goals": 2,
+          "games": 25,
+          "goals": 3,
           "assists": 14,
-          "points": 16,
-          "shots_on_goal": 81,
+          "points": 17,
+          "shots_on_goal": 82,
           "primary_assists": 6,
           "secondary_assists": 8,
-          "primary_points": 8,
-          "points_per_game": 0.67,
+          "primary_points": 9,
+          "points_per_game": 0.68,
           "last5_games": 5,
-          "last5_goals": 1,
-          "last5_assists": 3,
+          "last5_goals": 2,
+          "last5_assists": 2,
           "last5_points": 4,
-          "last5_primary_assists": 2
+          "last5_primary_assists": 1
         },
         {
-          "player_id": 1350,
-          "player_name": "Adam Payerl",
-          "jersey": 90,
-          "position": "FO",
+          "player_id": 4343,
+          "player_name": "Stuart Percy",
+          "jersey": 93,
+          "position": "DE",
           "games": 24,
-          "goals": 9,
-          "assists": 4,
-          "points": 13,
-          "shots_on_goal": 39,
-          "primary_assists": 0,
-          "secondary_assists": 4,
+          "goals": 1,
+          "assists": 13,
+          "points": 14,
+          "shots_on_goal": 24,
+          "primary_assists": 8,
+          "secondary_assists": 5,
           "primary_points": 9,
-          "points_per_game": 0.54,
+          "points_per_game": 0.58,
           "last5_games": 5,
-          "last5_goals": 1,
-          "last5_assists": 2,
+          "last5_goals": 0,
+          "last5_assists": 3,
           "last5_points": 3,
-          "last5_primary_assists": 0
+          "last5_primary_assists": 1
         }
       ],
       "opponent_goalies": [
@@ -1573,7 +1573,7 @@
           "sa_5v5": 348,
           "ga_5v5": 30,
           "save_pct_5v5": 91.4,
-          "gsaa_5v5": 2.08,
+          "gsaa_5v5": 2.04,
           "slot_sa_5v5": 116,
           "slot_save_pct_5v5": 81.0,
           "last5_games": 5,
@@ -1583,22 +1583,22 @@
           "player_id": 102,
           "name": "Felix Bick",
           "jersey": 31,
-          "games": 9,
-          "wins": 5,
+          "games": 10,
+          "wins": 6,
           "losses": 3,
-          "toi_s": 29983,
-          "saves": 265,
-          "goals_against": 25,
-          "save_pct": 91.4,
-          "gaa": 3.0,
-          "sa_5v5": 193,
-          "ga_5v5": 18,
-          "save_pct_5v5": 90.7,
-          "gsaa_5v5": -0.21,
-          "slot_sa_5v5": 52,
-          "slot_save_pct_5v5": 76.9,
+          "toi_s": 33583,
+          "saves": 301,
+          "goals_against": 26,
+          "save_pct": 92.0,
+          "gaa": 2.79,
+          "sa_5v5": 222,
+          "ga_5v5": 19,
+          "save_pct_5v5": 91.4,
+          "gsaa_5v5": 1.44,
+          "slot_sa_5v5": 62,
+          "slot_save_pct_5v5": 79.0,
           "last5_games": 5,
-          "last5_save_pct": 92.2
+          "last5_save_pct": 93.3
         }
       ],
       "data_quality": {

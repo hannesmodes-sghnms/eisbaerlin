@@ -1,36 +1,36 @@
 # DEL 2026/27 data quality
 
-Generated: 2026-12-08T14:43:48Z
+Generated: 2026-12-09T17:06:53Z
 
 ## Totals
 
-- Matches: 162
-- Shots: 17447
-- Shifts: 124140
-- Faceoffs: 9373
-- Events: 4070
-- Player game stats: 8523
-- Team game stats: 324
+- Matches: 166
+- Shots: 17840
+- Shifts: 127134
+- Faceoffs: 9594
+- Events: 4168
+- Player game stats: 8739
+- Team game stats: 332
 - Unclassified shot zones: 0
 - Reconstructed goal shots: 6
 
 ## On-ice quality
 
-- Exact: 17259
-- Boundary adjusted: 93
-- Low confidence: 91
+- Exact: 17649
+- Boundary adjusted: 95
+- Low confidence: 92
 
 ## D-zone faceoff sequences
 
-- D-zone faceoff -> shot <=10s: 179
-- Won D-zone faceoff -> shot <=10s: 138
+- D-zone faceoff -> shot <=10s: 184
+- Won D-zone faceoff -> shot <=10s: 142
 
 ## Cross-source integrity
 
 - Hard failures: 0
-- Warnings: 232
-- Goal events checked: 963
-- Goal shots checked: 948
+- Warnings: 233
+- Goal events checked: 984
+- Goal shots checked: 968
 
 ### Warnings
 
@@ -84,7 +84,7 @@ Generated: 2026-12-08T14:43:48Z
 - reconstructed_goal_shot: match 4438 · official goal event was missing from the DEL shot feed and was reconstructed without coordinates
 - goal_balance_attendant_disagreement: match 4443 · EQ goal has 6v5 attendants; possible delayed penalty/extra attacker
 - goal_balance_attendant_disagreement: match 4444 · EQ goal has 6v5 attendants; possible delayed penalty/extra attacker
-- … 182 more
+- … 183 more
 
 ## Per match
 
@@ -252,3 +252,7 @@ Generated: 2026-12-08T14:43:48Z
 | 4550 | 2026-12-06 | Schwenninger Wild Wings – Nürnberg Ice Tigers | 107 | 62 | 745 | 0 | 2 |
 | 4551 | 2026-12-06 | Grizzlys Wolfsburg – Löwen Frankfurt | 108 | 50 | 760 | 1 | 0 |
 | 4552 | 2026-12-06 | EHC Red Bull München – Pinguins Bremerhaven | 94 | 53 | 776 | 0 | 0 |
+| 4553 | 2026-12-08 | Kölner Haie – Krefeld Pinguine | 99 | 48 | 727 | 0 | 0 |
+| 4554 | 2026-12-08 | Pinguins Bremerhaven – Grizzlys Wolfsburg | 103 | 56 | 788 | 1 | 0 |
+| 4555 | 2026-12-08 | ERC Ingolstadt – Schwenninger Wild Wings | 91 | 63 | 747 | 0 | 1 |
+| 4556 | 2026-12-08 | Straubing Tigers – Nürnberg Ice Tigers | 100 | 54 | 732 | 1 | 0 |

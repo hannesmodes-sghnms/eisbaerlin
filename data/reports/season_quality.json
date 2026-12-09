@@ -1,37 +1,37 @@
 {
   "season": 2026,
   "game_type": 1,
-  "generated_at_utc": "2026-12-08T14:43:48Z",
+  "generated_at_utc": "2026-12-09T17:06:53Z",
   "totals": {
-    "matches": 162,
-    "player_match_rows": 6691,
-    "shifts": 124140,
-    "shots": 17447,
-    "faceoffs": 9373,
-    "events": 4070,
-    "player_game_stats": 8523,
-    "team_game_stats": 324,
+    "matches": 166,
+    "player_match_rows": 6853,
+    "shifts": 127134,
+    "shots": 17840,
+    "faceoffs": 9594,
+    "events": 4168,
+    "player_game_stats": 8739,
+    "team_game_stats": 332,
     "unclassified_shots": 0,
     "reconstructed_goal_shots": 6
   },
   "on_ice_quality": {
-    "boundary_adjusted": 93,
+    "boundary_adjusted": 95,
     "event_special": 4,
-    "exact": 17259,
-    "low_confidence": 91
+    "exact": 17649,
+    "low_confidence": 92
   },
   "manpower": {
-    "5v5": 12772,
-    "5v4": 2768,
-    "4v5": 655,
-    "6v5": 419,
-    "4v4": 173,
-    "3v3": 154,
-    "5v3": 120,
-    "5v6": 95,
+    "5v5": 13055,
+    "5v4": 2834,
+    "4v5": 668,
+    "6v5": 426,
+    "4v4": 179,
+    "3v3": 165,
+    "5v3": 122,
+    "5v6": 98,
     "6v4": 72,
-    "4v3": 66,
-    "0v0": 52,
+    "4v3": 67,
+    "0v0": 53,
     "3v5": 32,
     "3v4": 13,
     "4v6": 7,
@@ -65,8 +65,8 @@
     "9v6": 1,
     "9v7": 1
   },
-  "dzone_faceoff_to_shot_10s": 179,
-  "dzone_faceoff_win_to_shot_10s": 138,
+  "dzone_faceoff_to_shot_10s": 184,
+  "dzone_faceoff_win_to_shot_10s": 142,
   "per_match": [
     {
       "match_id": 4389,
@@ -1849,18 +1849,62 @@
       "shifts": 776,
       "boundary_adjusted": 0,
       "low_confidence": 0
+    },
+    {
+      "match_id": 4553,
+      "match_date": "2026-12-08",
+      "home_team_name": "Kölner Haie",
+      "away_team_name": "Krefeld Pinguine",
+      "shots": 99,
+      "faceoffs": 48,
+      "shifts": 727,
+      "boundary_adjusted": 0,
+      "low_confidence": 0
+    },
+    {
+      "match_id": 4554,
+      "match_date": "2026-12-08",
+      "home_team_name": "Pinguins Bremerhaven",
+      "away_team_name": "Grizzlys Wolfsburg",
+      "shots": 103,
+      "faceoffs": 56,
+      "shifts": 788,
+      "boundary_adjusted": 1,
+      "low_confidence": 0
+    },
+    {
+      "match_id": 4555,
+      "match_date": "2026-12-08",
+      "home_team_name": "ERC Ingolstadt",
+      "away_team_name": "Schwenninger Wild Wings",
+      "shots": 91,
+      "faceoffs": 63,
+      "shifts": 747,
+      "boundary_adjusted": 0,
+      "low_confidence": 1
+    },
+    {
+      "match_id": 4556,
+      "match_date": "2026-12-08",
+      "home_team_name": "Straubing Tigers",
+      "away_team_name": "Nürnberg Ice Tigers",
+      "shots": 100,
+      "faceoffs": 54,
+      "shifts": 732,
+      "boundary_adjusted": 1,
+      "low_confidence": 0
     }
   ],
   "integrity": {
     "checks": {
-      "team_game_matches": 162,
-      "matches": 162,
-      "team_game_rows": 324,
-      "goal_events": 963,
-      "goal_shots": 948,
-      "player_game_rows": 8523,
+      "team_game_matches": 166,
+      "matches": 166,
+      "team_game_rows": 332,
+      "goal_events": 984,
+      "goal_shots": 968,
+      "player_game_rows": 8739,
       "hard_failures": 0,
-      "warnings": 232
+      "warnings": 233
     },
     "hard_failures": [],
     "warnings": [
@@ -4417,6 +4461,22 @@
         }
       },
       {
+        "code": "implausible_manpower",
+        "message": "1 shot(s) have incomplete/overlapping shift context",
+        "match_id": 4555,
+        "details": {
+          "shots": 1,
+          "for_range": [
+            0,
+            0
+          ],
+          "against_range": [
+            0,
+            0
+          ]
+        }
+      },
+      {
         "code": "player_attempts_vs_shots",
         "message": "sum of player shot attempts differs from raw shot-feed attempts",
         "match_id": 4433,
@@ -4532,7 +4592,7 @@
   },
   "pipeline": {
     "schedule_matches": 364,
-    "completed_matches": 165,
+    "completed_matches": 169,
     "failed_downloads": 0,
     "failed_imports": 3,
     "import_errors": [
