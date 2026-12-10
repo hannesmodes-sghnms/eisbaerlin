@@ -2235,7 +2235,7 @@
     {
       "match_id": 4557,
       "start_date": "2026-12-09 19:30:00",
-      "status": "BEFORE_MATCH",
+      "status": "AFTER_MATCH",
       "home_team_id": 44,
       "home_team_name": "Löwen Frankfurt",
       "away_team_id": 13,
@@ -2248,7 +2248,7 @@
     {
       "match_id": 4558,
       "start_date": "2026-12-09 19:30:00",
-      "status": "BEFORE_MATCH",
+      "status": "AFTER_MATCH",
       "home_team_id": 3,
       "home_team_name": "Eisbären Berlin",
       "away_team_id": 7,
@@ -2261,7 +2261,7 @@
     {
       "match_id": 4559,
       "start_date": "2026-12-09 19:30:00",
-      "status": "BEFORE_MATCH",
+      "status": "AFTER_MATCH",
       "home_team_id": 2,
       "home_team_name": "Adler Mannheim",
       "away_team_id": 12,
@@ -2274,7 +2274,7 @@
     {
       "match_id": 4560,
       "start_date": "2026-12-10 19:30:00",
-      "status": "BEFORE_MATCH",
+      "status": "LIVE",
       "home_team_id": 14,
       "home_team_name": "Nürnberg Ice Tigers",
       "away_team_id": 1,

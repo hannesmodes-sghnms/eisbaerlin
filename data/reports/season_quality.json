@@ -1,39 +1,39 @@
 {
   "season": 2026,
   "game_type": 1,
-  "generated_at_utc": "2026-12-09T17:06:53Z",
+  "generated_at_utc": "2026-12-10T18:39:05Z",
   "totals": {
-    "matches": 166,
-    "player_match_rows": 6853,
-    "shifts": 127134,
-    "shots": 17840,
-    "faceoffs": 9594,
-    "events": 4168,
-    "player_game_stats": 8739,
-    "team_game_stats": 332,
+    "matches": 169,
+    "player_match_rows": 6975,
+    "shifts": 129530,
+    "shots": 18191,
+    "faceoffs": 9773,
+    "events": 4250,
+    "player_game_stats": 8903,
+    "team_game_stats": 338,
     "unclassified_shots": 0,
     "reconstructed_goal_shots": 6
   },
   "on_ice_quality": {
-    "boundary_adjusted": 95,
+    "boundary_adjusted": 99,
     "event_special": 4,
-    "exact": 17649,
+    "exact": 17996,
     "low_confidence": 92
   },
   "manpower": {
-    "5v5": 13055,
-    "5v4": 2834,
-    "4v5": 668,
-    "6v5": 426,
-    "4v4": 179,
-    "3v3": 165,
-    "5v3": 122,
-    "5v6": 98,
+    "5v5": 13304,
+    "5v4": 2887,
+    "4v5": 682,
+    "6v5": 443,
+    "4v4": 181,
+    "3v3": 170,
+    "5v3": 125,
+    "5v6": 100,
     "6v4": 72,
-    "4v3": 67,
+    "4v3": 71,
     "0v0": 53,
-    "3v5": 32,
-    "3v4": 13,
+    "3v5": 33,
+    "3v4": 14,
     "4v6": 7,
     "7v5": 5,
     "5v2": 4,
@@ -65,8 +65,8 @@
     "9v6": 1,
     "9v7": 1
   },
-  "dzone_faceoff_to_shot_10s": 184,
-  "dzone_faceoff_win_to_shot_10s": 142,
+  "dzone_faceoff_to_shot_10s": 186,
+  "dzone_faceoff_win_to_shot_10s": 144,
   "per_match": [
     {
       "match_id": 4389,
@@ -1893,18 +1893,51 @@
       "shifts": 732,
       "boundary_adjusted": 1,
       "low_confidence": 0
+    },
+    {
+      "match_id": 4557,
+      "match_date": "2026-12-09",
+      "home_team_name": "Löwen Frankfurt",
+      "away_team_name": "Augsburger Panther",
+      "shots": 117,
+      "faceoffs": 71,
+      "shifts": 814,
+      "boundary_adjusted": 3,
+      "low_confidence": 0
+    },
+    {
+      "match_id": 4558,
+      "match_date": "2026-12-09",
+      "home_team_name": "Eisbären Berlin",
+      "away_team_name": "Iserlohn Roosters",
+      "shots": 112,
+      "faceoffs": 60,
+      "shifts": 807,
+      "boundary_adjusted": 0,
+      "low_confidence": 0
+    },
+    {
+      "match_id": 4559,
+      "match_date": "2026-12-09",
+      "home_team_name": "Adler Mannheim",
+      "away_team_name": "EHC Red Bull München",
+      "shots": 122,
+      "faceoffs": 48,
+      "shifts": 775,
+      "boundary_adjusted": 1,
+      "low_confidence": 0
     }
   ],
   "integrity": {
     "checks": {
-      "team_game_matches": 166,
-      "matches": 166,
-      "team_game_rows": 332,
-      "goal_events": 984,
-      "goal_shots": 968,
-      "player_game_rows": 8739,
+      "team_game_matches": 169,
+      "matches": 169,
+      "team_game_rows": 338,
+      "goal_events": 1005,
+      "goal_shots": 989,
+      "player_game_rows": 8903,
       "hard_failures": 0,
-      "warnings": 233
+      "warnings": 235
     },
     "hard_failures": [],
     "warnings": [
@@ -2792,6 +2825,24 @@
           "official_scorer": 1846,
           "shot_player": 2834,
           "shot_id": 1666855
+        }
+      },
+      {
+        "code": "goal_balance_attendant_disagreement",
+        "message": "EQ goal has 6v5 attendants; possible delayed penalty/extra attacker",
+        "match_id": 4557,
+        "team_id": 13,
+        "details": {
+          "time_s": 3594
+        }
+      },
+      {
+        "code": "goal_balance_attendant_disagreement",
+        "message": "EQ goal has 6v5 attendants; possible delayed penalty/extra attacker",
+        "match_id": 4559,
+        "team_id": 2,
+        "details": {
+          "time_s": 3481
         }
       },
       {
@@ -4592,7 +4643,7 @@
   },
   "pipeline": {
     "schedule_matches": 364,
-    "completed_matches": 169,
+    "completed_matches": 172,
     "failed_downloads": 0,
     "failed_imports": 3,
     "import_errors": [

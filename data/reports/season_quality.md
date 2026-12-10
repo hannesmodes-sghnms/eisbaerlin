@@ -1,36 +1,36 @@
 # DEL 2026/27 data quality
 
-Generated: 2026-12-09T17:06:53Z
+Generated: 2026-12-10T18:39:05Z
 
 ## Totals
 
-- Matches: 166
-- Shots: 17840
-- Shifts: 127134
-- Faceoffs: 9594
-- Events: 4168
-- Player game stats: 8739
-- Team game stats: 332
+- Matches: 169
+- Shots: 18191
+- Shifts: 129530
+- Faceoffs: 9773
+- Events: 4250
+- Player game stats: 8903
+- Team game stats: 338
 - Unclassified shot zones: 0
 - Reconstructed goal shots: 6
 
 ## On-ice quality
 
-- Exact: 17649
-- Boundary adjusted: 95
+- Exact: 17996
+- Boundary adjusted: 99
 - Low confidence: 92
 
 ## D-zone faceoff sequences
 
-- D-zone faceoff -> shot <=10s: 184
-- Won D-zone faceoff -> shot <=10s: 142
+- D-zone faceoff -> shot <=10s: 186
+- Won D-zone faceoff -> shot <=10s: 144
 
 ## Cross-source integrity
 
 - Hard failures: 0
-- Warnings: 233
-- Goal events checked: 984
-- Goal shots checked: 968
+- Warnings: 235
+- Goal events checked: 1005
+- Goal shots checked: 989
 
 ### Warnings
 
@@ -84,7 +84,7 @@ Generated: 2026-12-09T17:06:53Z
 - reconstructed_goal_shot: match 4438 · official goal event was missing from the DEL shot feed and was reconstructed without coordinates
 - goal_balance_attendant_disagreement: match 4443 · EQ goal has 6v5 attendants; possible delayed penalty/extra attacker
 - goal_balance_attendant_disagreement: match 4444 · EQ goal has 6v5 attendants; possible delayed penalty/extra attacker
-- … 183 more
+- … 185 more
 
 ## Per match
 
@@ -256,3 +256,6 @@ Generated: 2026-12-09T17:06:53Z
 | 4554 | 2026-12-08 | Pinguins Bremerhaven – Grizzlys Wolfsburg | 103 | 56 | 788 | 1 | 0 |
 | 4555 | 2026-12-08 | ERC Ingolstadt – Schwenninger Wild Wings | 91 | 63 | 747 | 0 | 1 |
 | 4556 | 2026-12-08 | Straubing Tigers – Nürnberg Ice Tigers | 100 | 54 | 732 | 1 | 0 |
+| 4557 | 2026-12-09 | Löwen Frankfurt – Augsburger Panther | 117 | 71 | 814 | 3 | 0 |
+| 4558 | 2026-12-09 | Eisbären Berlin – Iserlohn Roosters | 112 | 60 | 807 | 0 | 0 |
+| 4559 | 2026-12-09 | Adler Mannheim – EHC Red Bull München | 122 | 48 | 775 | 1 | 0 |
