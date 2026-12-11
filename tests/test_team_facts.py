@@ -100,3 +100,69 @@ def test_percentages_and_per_game_rates_do_not_mix_units():
     assert pct["value"] == 57.0
     assert leading["kind"] == "time"
     assert leading["value"] == 1200
+
+
+def test_every_opponent_flag_has_eisbaeren_value_and_rank():
+    rows = _season_rows()
+    result = build_league_team_facts(rows, comparison_team_id=3)
+    # EBB is third in scoring and concessions for this synthetic season.
+    assert result["by_team"][1]
+    for team_flags in result["by_team"].values():
+        for flag in team_flags:
+            assert flag["comparison_value"] is not None
+            assert flag["comparison_rank"] is not None
+            assert flag["league_size"] == 8
+
+    leaders = _flag(result["by_team"][1], "goals_for_per_game")
+    assert leaders["value"] == 4.0
+    assert leaders["rank"] == 1
+    assert leaders["comparison_value"] == 3.0
+    assert leaders["comparison_rank"] == 3
+
+
+def test_opponent_flag_is_not_emitted_without_eisbaeren_metric():
+    rows = _season_rows()
+    rows[2]["goals_for"] = None  # EBB has no valid scoring source.
+    result = build_league_team_facts(rows, comparison_team_id=3)
+    assert all(
+        flag["key"] != "goals_for_per_game"
+        for flags in result["by_team"].values() for flag in flags
+    )
+    assert _flag(result["by_team"][1], "goals_against_per_game") is not None
+
+
+def test_comparison_respects_low_is_good_and_shared_ranks():
+    rows = _season_rows(goals_against=[10, 20, 20, 30, 40, 50, 60, 70])
+    result = build_league_team_facts(rows, comparison_team_id=3)
+    fact = _flag(result["by_team"][1], "goals_against_per_game")
+    assert fact["rank"] == 1
+    assert fact["comparison_value"] == 1.0
+    assert fact["comparison_rank"] == 2
+    assert fact["comparison_shared_rank"] is True
+
+
+def test_new_extended_metric_ranks_when_source_is_present():
+    rows = _season_rows()
+    for i, row in enumerate(rows):
+        row.update({
+            "pp_pct_reconstructed": 40.0 - i * 4,
+            "pk_pct_reconstructed": 90.0 - i * 3,
+            "two_min_penalties": 15 + i * 4,
+            "slot_sog_5v5_for": 200 - i * 15,
+            "pdo_all": 107.0 - i * 2,
+            "defense_points": 80 - i * 8,
+            "primary_points": 180 - i * 11,
+            "secondary_points": 90 - i * 9,
+            "secondary_points_share": 40.0 - i * 3,
+        })
+    result = build_league_team_facts(rows, comparison_team_id=3)
+    for metric in (
+        "pp_pct", "pk_pct", "two_min_penalties_per_game",
+        "slot_sog_5v5_for_per_game", "pdo_all",
+        "defense_points_per_game", "primary_points_per_game",
+        "secondary_points_per_game", "secondary_points_share",
+    ):
+        flag = _flag(result["by_team"][1], metric)
+        assert flag is not None, metric
+        assert flag["comparison_value"] is not None, metric
+        assert flag["comparison_rank"] is not None, metric

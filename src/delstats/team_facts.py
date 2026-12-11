@@ -59,6 +59,49 @@ TEAM_FACT_SPECS: tuple[TeamFactSpec, ...] = (
                  "längste Führungszeit pro Spiel", "kürzeste Führungszeit pro Spiel", kind="time"),
     TeamFactSpec("time_trailing_per_game_s", "Rückstandszeit / Spiel", "Spielverlauf", "time_trailing_s", False,
                  "kürzeste Rückstandszeit pro Spiel", "längste Rückstandszeit pro Spiel", kind="time"),
+    # PP%/PK% require real opportunity denominators, not just PP goals.
+    # Opportunity counts are reconstructed from the DEL penalty event intervals.
+    TeamFactSpec("pp_pct", "PP% (rekonstr.)", "Special Teams", "pp_pct_reconstructed", True,
+                 "höchste Powerplay-Erfolgsquote", "niedrigste Powerplay-Erfolgsquote",
+                 kind="percent", per_game=False),
+    TeamFactSpec("pk_pct", "PK% (rekonstr.)", "Special Teams", "pk_pct_reconstructed", True,
+                 "höchste Unterzahl-Erfolgsquote", "niedrigste Unterzahl-Erfolgsquote",
+                 kind="percent", per_game=False),
+    TeamFactSpec("pp_situations_per_game", "Überzahlsituationen / Spiel", "Special Teams", "pp_situations", True,
+                 "meiste rekonstruierte Überzahlsituationen", "wenigste rekonstruierte Überzahlsituationen"),
+    TeamFactSpec("pk_situations_per_game", "Unterzahlsituationen / Spiel", "Special Teams", "pk_situations", False,
+                 "wenigste rekonstruierte Unterzahlsituationen", "meiste rekonstruierte Unterzahlsituationen"),
+    TeamFactSpec("two_min_penalties_per_game", "2-Min.-Strafen / Spiel", "Disziplin", "two_min_penalties", False,
+                 "wenigste Zwei-Minuten-Strafen", "meiste Zwei-Minuten-Strafen"),
+    TeamFactSpec("pdo_all", "PDO alle Situationen", "Effizienz", "pdo_all", True,
+                 "höchster PDO über alle Spielsituationen", "niedrigster PDO über alle Spielsituationen",
+                 per_game=False),
+    TeamFactSpec("slot_sog_for_per_game", "Slot Shots / Spiel", "Slot Shots", "slot_sog_for", True,
+                 "meiste Schüsse aufs Tor aus dem Slot", "wenigste Schüsse aufs Tor aus dem Slot"),
+    TeamFactSpec("slot_sog_against_per_game", "Gegner-Slot Shots / Spiel", "Slot Shots", "slot_sog_against", False,
+                 "wenigste zugelassene Slot Shots", "meiste zugelassene Slot Shots"),
+    TeamFactSpec("slot_sog_5v5_for_per_game", "Slot Shots 5v5 / Spiel", "Slot Shots", "slot_sog_5v5_for", True,
+                 "meiste Slot Shots bei 5v5", "wenigste Slot Shots bei 5v5"),
+    TeamFactSpec("slot_sog_5v5_against_per_game", "Gegner-Slot Shots 5v5 / Spiel", "Slot Shots", "slot_sog_5v5_against", False,
+                 "wenigste zugelassene 5v5-Slot Shots", "meiste zugelassene 5v5-Slot Shots"),
+    TeamFactSpec("forward_goals_per_game", "Stürmer-Tore / Spiel", "Scoring", "forward_goals", True,
+                 "meiste Tore durch Stürmer", "wenigste Tore durch Stürmer"),
+    TeamFactSpec("defense_goals_per_game", "Verteidiger-Tore / Spiel", "Scoring", "defense_goals", True,
+                 "meiste Tore durch Verteidiger", "wenigste Tore durch Verteidiger"),
+    TeamFactSpec("forward_points_per_game", "Stürmer-Punkte / Spiel", "Scoring", "forward_points", True,
+                 "meiste Scorerpunkte durch Stürmer", "wenigste Scorerpunkte durch Stürmer"),
+    TeamFactSpec("defense_points_per_game", "Verteidiger-Punkte / Spiel", "Scoring", "defense_points", True,
+                 "meiste Scorerpunkte durch Verteidiger", "wenigste Scorerpunkte durch Verteidiger"),
+    TeamFactSpec("defense_points_share", "Verteidiger-Anteil Punkte", "Scoring", "defense_points_share", True,
+                 "größter Verteidigeranteil am Scoring", "geringster Verteidigeranteil am Scoring",
+                 kind="percent", per_game=False),
+    TeamFactSpec("primary_points_per_game", "Primary Scoring (Top 6) / Spiel", "Scoring", "primary_points", True,
+                 "höchstes Scoring der sechs punktbesten Spieler", "niedrigstes Scoring der sechs punktbesten Spieler"),
+    TeamFactSpec("secondary_points_per_game", "Secondary Scoring (Rest) / Spiel", "Scoring", "secondary_points", True,
+                 "meiste Scorerpunkte außerhalb der Top 6", "wenigste Scorerpunkte außerhalb der Top 6"),
+    TeamFactSpec("secondary_points_share", "Secondary-Scoring-Anteil", "Scoring", "secondary_points_share", True,
+                 "größter Scoringanteil jenseits der Top 6", "geringster Scoringanteil jenseits der Top 6",
+                 kind="percent", per_game=False),
 )
 
 
@@ -82,12 +125,16 @@ def _stat_value(row: dict[str, Any], spec: TeamFactSpec) -> float | None:
 
 def build_league_team_facts(
     season_rows: list[dict[str, Any]],
+    *,
+    comparison_team_id: int | None = None,
 ) -> dict[str, Any]:
     """Return all qualifying top/bottom-three flags, without picking any opponent.
 
     A team must have >=5 games and >=70% of the most-played team's games.
     For a meaningful league comparison at least seven teams and six distinct
     values per metric are required. Shared ranks at the cut-off are retained.
+    When a comparison team is supplied, only flags with a valid baseline
+    for that team are emitted, so every displayed flag has a direct comparator.
     """
     eligible_rows = [row for row in season_rows if int(row.get("games_played") or 0) > 0]
     max_games = max((int(row["games_played"]) for row in eligible_rows), default=0)
@@ -122,6 +169,8 @@ def build_league_team_facts(
             # Excessively tied values (e.g. everyone has zero SH goals)
             # should not generate artificial "top-three" stories.
             continue
+
+        ranks: dict[int, dict[str, Any]] = {}
         for team_id, value in measurements:
             # Rank #1 always means the statistically preferable direction:
             # many goals scored, but few goals conceded, for example.
@@ -131,25 +180,42 @@ def build_league_team_facts(
             else:
                 better = sum(other < value for other in values)
                 worse = sum(other > value for other in values)
-            top_rank, bottom_rank = 1 + better, 1 + worse
-            if top_rank <= 3:
+            ranks[team_id] = {
+                "value": round(value, 3),
+                "rank": 1 + better,
+                "bottom_rank": 1 + worse,
+                "shared_rank": sum(
+                    isclose(other, value, rel_tol=0.0, abs_tol=1e-10)
+                    for other in values
+                ) > 1,
+            }
+
+        comparison = ranks.get(comparison_team_id) if comparison_team_id is not None else None
+        if comparison_team_id is not None and comparison is None:
+            # No misleading opponent-only flag if EBB has no usable value.
+            continue
+        for team_id, value in measurements:
+            team_rank = ranks[team_id]
+            if team_rank["rank"] <= 3:
                 tier, context = "top3", spec.top_context
-            elif bottom_rank <= 3:
+            elif team_rank["bottom_rank"] <= 3:
                 tier, context = "bottom3", spec.bottom_context
             else:
                 continue
-            tied = sum(1 for other in values if isclose(other, value, rel_tol=0.0, abs_tol=1e-10)) > 1
             by_team[team_id].append({
                 "key": spec.key,
                 "label": spec.label,
                 "category": spec.category,
                 "tier": tier,
-                "rank": top_rank,
+                "rank": team_rank["rank"],
                 "league_size": len(measurements),
                 "kind": spec.kind,
-                "value": round(value, 3),
+                "value": team_rank["value"],
                 "context": context,
-                "shared_rank": tied,
+                "shared_rank": team_rank["shared_rank"],
+                "comparison_value": comparison["value"] if comparison else None,
+                "comparison_rank": comparison["rank"] if comparison else None,
+                "comparison_shared_rank": comparison["shared_rank"] if comparison else False,
             })
     for flags in by_team.values():
         flags.sort(key=lambda flag: (flag["tier"] != "top3", flag["rank"], flag["key"]))

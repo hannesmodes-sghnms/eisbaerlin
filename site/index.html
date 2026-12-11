@@ -294,12 +294,13 @@ details.preview[open] summary {
   border-left-color: var(--opp);
 }
 
-.team-fact-main {
-  display: grid;
-  grid-template-columns: auto minmax(0, 1fr) auto;
+.team-fact-head {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px 10px;
   align-items: baseline;
-  gap: 6px 9px;
-  font-size: .81rem;
+  margin-bottom: 6px;
+  font-size: .82rem;
 }
 
 .team-fact-tier {
@@ -318,27 +319,56 @@ details.preview[open] summary {
   min-width: 0;
 }
 
-.team-fact-value {
+.team-fact-values {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.team-fact-side {
+  min-width: 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 2px 6px;
+  align-items: baseline;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 5px 7px;
+}
+
+.team-fact-side.is-ebb {
+  border-color: color-mix(in srgb, var(--ebb) 32%, var(--line));
+}
+
+.team-fact-side-label {
+  color: var(--muted);
+  font-size: .75rem;
+  overflow-wrap: anywhere;
+}
+
+.team-fact-side.is-ebb .team-fact-side-label {
+  color: var(--ebb);
+}
+
+.team-fact-number {
   color: var(--text);
-  font-weight: 700;
+  font-weight: 750;
   font-variant-numeric: tabular-nums;
   white-space: nowrap;
+  font-size: .81rem;
+}
+
+.team-fact-rank {
+  color: var(--muted);
+  grid-column: 1 / -1;
+  font-size: .72rem;
 }
 
 .team-fact-detail {
   font-size: .74rem;
   color: var(--muted);
-  margin-top: 3px;
+  margin-top: 6px;
   line-height: 1.35;
-}
-
-@media (max-width: 480px) {
-  .team-fact-main {
-    grid-template-columns: auto minmax(0, 1fr);
-  }
-  .team-fact-value {
-    grid-column: 2;
-  }
 }
 
 .preview-table,
@@ -1254,18 +1284,19 @@ tr:last-child td {
   const pairText=(a,b)=>a==null&&b==null?'–':`${Number(a||0).toLocaleString('de-DE')} / ${Number(b||0).toLocaleString('de-DE')}`;
   const insightPreviewHtml=(g,opp)=>{const ins=g.del_insight||{};if(!ins.available||!(ins.rows||[]).length)return'';return `<div><h3>DEL Insight · Saison</h3><div class="scroll"><table class="preview-table"><thead><tr><th>Stat</th><th>EBB</th><th>${esc(opp)}</th></tr></thead><tbody>${ins.rows.map(x=>`<tr><td>${esc(x.label)}</td><td class="ebb">${esc(fmtVal(x.ebb,x.kind))}</td><td class="opp">${esc(fmtVal(x.opponent,x.kind))}</td></tr>`).join('')}</tbody></table></div><div class="note">Quelle: PENNY DEL / Wisehockey · Snapshot ${ins.snapshot_at?esc(new Date(ins.snapshot_at).toLocaleString('de-DE')):'–'}</div></div>`};
 
-  const teamFactsHtml=g=>{
+  const teamFactsHtml=(g,opp)=>{
     const d=g.opponent_team_facts||{},flags=d.flags||[],n=Number(d.league_size)||0;
     if(!n)return '<div class="team-facts-section"><h3>Team Facts · Liga-Vergleich</h3><div class="muted">Noch kein belastbarer Liga-Vergleich verfügbar.</div></div>';
     if(d.qualified===false)return `<div class="team-facts-section"><h3>Team Facts · Liga-Vergleich</h3><div class="muted">Für dieses Team sind noch nicht ausreichend Spiele für eine vergleichbare Liga-Einordnung erfasst (mindestens ${esc(d.min_games)}).</div></div>`;
-    const list=flags.length?'<div class="team-fact-list">'+flags.map(f=>`<div class="team-fact ${f.tier==='top3'?'is-top':'is-bottom'}"><div class="team-fact-main"><span class="team-fact-tier">${f.tier==='top3'?'Top 3':'Bottom 3'}</span><span class="team-fact-name">${esc(f.label)}</span><span class="team-fact-value">${esc(fmtVal(f.value,f.kind))}</span></div><div class="team-fact-detail">Platz ${esc(f.rank)}/${esc(f.league_size)}${f.shared_rank?' (geteilt)':''} · ${esc(f.context)}</div></div>`).join('')+'</div>':'<div class="muted">Keine Top-/Bottom-3-Ausschläge bei vergleichbaren Teamwerten.</div>';
-    return `<div class="team-facts-section"><h3>Team Facts · Liga-Vergleich</h3><div class="team-fact-note">Saison-Ränge für ${n} Teams mit mindestens ${esc(d.min_games)} absolvierten Spielen. Top 3 = statistisch günstigeres Extrem, Bottom 3 = Gegenpol. Geteilte Plätze sind möglich.</div>${list}<div class="note">Basis: gesamte DEL-Saison, Quoten und Werte pro Spiel. PDO zeigt Schuss- plus Fangquote, nicht die Spielstärke; PP-Tore/Spiel sind keine Powerplay-Erfolgsquote.</div></div>`;
+    const rank=(value,total,shared)=>value==null?'Rang nicht verfügbar':`Platz ${esc(value)}/${esc(total)}${shared?' (geteilt)':''}`;
+    const list=flags.length?'<div class="team-fact-list">'+flags.map(f=>`<div class="team-fact ${f.tier==='top3'?'is-top':'is-bottom'}"><div class="team-fact-head"><span class="team-fact-tier">${f.tier==='top3'?'Top 3':'Bottom 3'}</span><span class="team-fact-name">${esc(f.label)}</span></div><div class="team-fact-values"><div class="team-fact-side"><span class="team-fact-side-label">${esc(opp)}</span><span class="team-fact-number">${esc(fmtVal(f.value,f.kind))}</span><span class="team-fact-rank">${rank(f.rank,f.league_size,f.shared_rank)}</span></div><div class="team-fact-side is-ebb"><span class="team-fact-side-label">Eisbären Berlin</span><span class="team-fact-number">${esc(fmtVal(f.comparison_value,f.kind))}</span><span class="team-fact-rank">${rank(f.comparison_rank,f.league_size,f.comparison_shared_rank)}</span></div></div><div class="team-fact-detail">${esc(f.context)}</div></div>`).join('')+'</div>':'<div class="muted">Keine Top-/Bottom-3-Ausschläge bei vergleichbaren Teamwerten.</div>';
+    return `<div class="team-facts-section"><h3>Team Facts · Liga-Vergleich</h3><div class="team-fact-note">Gegner und Eisbären im direkten Liga-Vergleich: ${n} Teams mit mindestens ${esc(d.min_games)} absolvierten Spielen. Platz 1 ist der statistisch günstigere Wert; geteilte Ränge werden ausgewiesen.</div>${list}<div class="note">Saisonwerte pro Spiel, sofern nicht als Quote markiert. PP%/PK% und Über-/Unterzahlsituationen aus DEL-Strafereignissen rekonstruiert (nicht offizielle Quote). Primary = Top 6 nach Scorerpunkten, Secondary = alle übrigen Spieler. PDO = Schussquote + Fangquote.</div></div>`;
   };
   async function loadIndex(){const r=await fetch('data/games.json',{cache:'no-store'});if(!r.ok)throw new Error(`games.json: ${r.status}`);state.index=await r.json();renderIndex();const games=state.index.completed_games||[];if(games.length)await loadGame(games[0])}
   function renderIndex(){const idx=state.index;$('#updated').textContent=idx.generated_at?`Datenstand: ${new Date(idx.generated_at).toLocaleString('de-DE')}`:'';const up=idx.upcoming_games||[];
     $('#upcoming').innerHTML=up.length?up.map(g=>{const opp=g.opponent_abbr||g.opponent_name,h2h=g.head_to_head||[],sc=g.opponent_top_scorers||[],goalies=g.opponent_goalies||[],dq=g.data_quality||{};return `<article class="upcoming-card"><div class="upcoming-date">${esc(fmtDateTime(g.start_date))}</div><div class="upcoming-match">${esc(g.home_team_name)} – ${esc(g.away_team_name)}</div><div class="upcoming-place">${g.ebb_home?'Heimspiel':'Auswärtsspiel'} · Gegner: ${esc(opp)}</div><div class="form-strip"><span class="muted">EBB:</span>${formHtml(g.ebb_recent||[])}<span class="muted" style="margin-left:6px">${esc(opp)}:</span>${formHtml(g.opponent_recent||[])}</div><details class="preview"><summary>Matchup-Vorschau</summary><div class="preview-body">
       ${dq.warning?`<div class="quality-warning"><strong>Datenhinweis:</strong> Für ${esc(opp)} liegen Quellen-/Roster-Warnungen oder unvollständige Spieldaten vor. Einzelne Saison-, Spieler- oder Matchup-Werte können daher unvollständig sein.</div>`:''}
-      ${teamFactsHtml(g)}
+      ${teamFactsHtml(g,opp)}
       <div><h3>Key Stats</h3><div class="scroll"><table class="preview-table"><thead><tr><th>Stat</th><th>EBB</th><th>${esc(opp)}</th></tr></thead><tbody>${(g.key_stats||[]).map(x=>`<tr><td>${esc(x.label)}</td><td class="ebb">${esc(fmtVal(x.ebb,x.kind))}</td><td class="opp">${esc(fmtVal(x.opponent,x.kind))}</td></tr>`).join('')}</tbody></table></div></div>
       ${insightPreviewHtml(g,opp)}
       <div class="watch-grid"><div class="watch-box"><h3>${esc(opp)} · Topscorer</h3><div class="scroll"><table class="preview-table"><thead><tr><th>Spieler</th><th>G</th><th>A</th><th>P</th><th>A1</th><th>Prim.P</th><th>P/GP</th><th>letzte 5</th></tr></thead><tbody>${sc.length?sc.map(p=>`<tr><td>${esc(p.player_name)}</td><td>${p.goals}</td><td>${p.assists}</td><td><b>${p.points}</b></td><td>${p.primary_assists}</td><td>${p.primary_points}</td><td>${p.points_per_game==null?'–':Number(p.points_per_game).toFixed(2)}</td><td>${p.last5_goals}-${p.last5_assists}-${p.last5_points}</td></tr>`).join(''):'<tr><td colspan="8">Noch keine Spielerdaten.</td></tr>'}</tbody></table></div></div>
