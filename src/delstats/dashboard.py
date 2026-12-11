@@ -299,6 +299,7 @@ def enrich_upcoming_games(
                 "opponent_team_facts": {
                     "flags": league_team_facts["by_team"].get(opponent_team_id, []),
                     "league_size": league_team_facts["league_size"],
+                    "qualified": opponent_team_id in league_team_facts["by_team"],
                     "min_games": league_team_facts["min_games"],
                     "metrics_analyzed": league_team_facts["metrics_analyzed"],
                 },
