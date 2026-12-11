@@ -125,12 +125,16 @@ def _stat_value(row: dict[str, Any], spec: TeamFactSpec) -> float | None:
 
 def build_league_team_facts(
     season_rows: list[dict[str, Any]],
+    *,
+    comparison_team_id: int | None = None,
 ) -> dict[str, Any]:
     """Return all qualifying top/bottom-three flags, without picking any opponent.
 
     A team must have >=5 games and >=70% of the most-played team's games.
     For a meaningful league comparison at least seven teams and six distinct
     values per metric are required. Shared ranks at the cut-off are retained.
+    When a comparison team is supplied, only flags with a valid baseline
+    for that team are emitted, so every displayed flag has a direct comparator.
     """
     eligible_rows = [row for row in season_rows if int(row.get("games_played") or 0) > 0]
     max_games = max((int(row["games_played"]) for row in eligible_rows), default=0)
@@ -165,6 +169,8 @@ def build_league_team_facts(
             # Excessively tied values (e.g. everyone has zero SH goals)
             # should not generate artificial "top-three" stories.
             continue
+
+        ranks: dict[int, dict[str, Any]] = {}
         for team_id, value in measurements:
             # Rank #1 always means the statistically preferable direction:
             # many goals scored, but few goals conceded, for example.
@@ -174,25 +180,42 @@ def build_league_team_facts(
             else:
                 better = sum(other < value for other in values)
                 worse = sum(other > value for other in values)
-            top_rank, bottom_rank = 1 + better, 1 + worse
-            if top_rank <= 3:
+            ranks[team_id] = {
+                "value": round(value, 3),
+                "rank": 1 + better,
+                "bottom_rank": 1 + worse,
+                "shared_rank": sum(
+                    isclose(other, value, rel_tol=0.0, abs_tol=1e-10)
+                    for other in values
+                ) > 1,
+            }
+
+        comparison = ranks.get(comparison_team_id) if comparison_team_id is not None else None
+        if comparison_team_id is not None and comparison is None:
+            # No misleading opponent-only flag if EBB has no usable value.
+            continue
+        for team_id, value in measurements:
+            team_rank = ranks[team_id]
+            if team_rank["rank"] <= 3:
                 tier, context = "top3", spec.top_context
-            elif bottom_rank <= 3:
+            elif team_rank["bottom_rank"] <= 3:
                 tier, context = "bottom3", spec.bottom_context
             else:
                 continue
-            tied = sum(1 for other in values if isclose(other, value, rel_tol=0.0, abs_tol=1e-10)) > 1
             by_team[team_id].append({
                 "key": spec.key,
                 "label": spec.label,
                 "category": spec.category,
                 "tier": tier,
-                "rank": top_rank,
+                "rank": team_rank["rank"],
                 "league_size": len(measurements),
                 "kind": spec.kind,
-                "value": round(value, 3),
+                "value": team_rank["value"],
                 "context": context,
-                "shared_rank": tied,
+                "shared_rank": team_rank["shared_rank"],
+                "comparison_value": comparison["value"] if comparison else None,
+                "comparison_rank": comparison["rank"] if comparison else None,
+                "comparison_shared_rank": comparison["shared_rank"] if comparison else False,
             })
     for flags in by_team.values():
         flags.sort(key=lambda flag: (flag["tier"] != "top3", flag["rank"], flag["key"]))
