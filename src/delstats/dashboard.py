@@ -19,6 +19,7 @@ from .lineups import analyze_5v5_lineups
 from .game_flow import build_game_flow
 from .del_insight import load_game_insight, load_latest_snapshot, team_season_summary
 from .story_facts import build_story_facts, previous_game_lineup_diff, scoring_streaks
+from .team_facts import build_league_team_facts
 
 FOCUS_TEAM_ID = 3
 FOCUS_TEAM_ABBR = "EBB"
@@ -276,6 +277,11 @@ def enrich_upcoming_games(
 ) -> list[dict[str, Any]]:
     ebb_stats = _season_key_stats(con, FOCUS_TEAM_ID)
     ebb_recent = _recent_games(con, FOCUS_TEAM_ID, limit=5)
+    # Calculate league ranks once for all upcoming opponents, using the same
+    # completed-match season aggregates as the other matchup key stats.
+    league_team_facts = build_league_team_facts(
+        _all(con, "SELECT * FROM team_season_stats WHERE games_played > 0")
+    )
     insight_snapshot = load_latest_snapshot(insight_dir)
     ebb_insight = team_season_summary(insight_snapshot, FOCUS_TEAM_ID, games_played=int(ebb_stats.get("games_played") or 0))
     result = []
@@ -290,6 +296,13 @@ def enrich_upcoming_games(
                 "opponent_team_id": opponent_team_id,
                 "opponent_abbr": opponent_abbr,
                 "key_stats": _key_stat_rows(ebb_stats, opponent_stats),
+                "opponent_team_facts": {
+                    "flags": league_team_facts["by_team"].get(opponent_team_id, []),
+                    "league_size": league_team_facts["league_size"],
+                    "qualified": opponent_team_id in league_team_facts["by_team"],
+                    "min_games": league_team_facts["min_games"],
+                    "metrics_analyzed": league_team_facts["metrics_analyzed"],
+                },
                 "del_insight": {
                     "available": bool(ebb_insight or opponent_insight),
                     "snapshot_at": (insight_snapshot or {}).get("generated_at_utc"),
