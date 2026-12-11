@@ -20,6 +20,7 @@ from .game_flow import build_game_flow
 from .del_insight import load_game_insight, load_latest_snapshot, team_season_summary
 from .story_facts import build_story_facts, previous_game_lineup_diff, scoring_streaks
 from .team_facts import build_league_team_facts
+from .team_fact_sources import enrich_team_fact_rows
 
 FOCUS_TEAM_ID = 3
 FOCUS_TEAM_ABBR = "EBB"
@@ -280,7 +281,10 @@ def enrich_upcoming_games(
     # Calculate league ranks once for all upcoming opponents, using the same
     # completed-match season aggregates as the other matchup key stats.
     league_team_facts = build_league_team_facts(
-        _all(con, "SELECT * FROM team_season_stats WHERE games_played > 0")
+        enrich_team_fact_rows(
+            con, _all(con, "SELECT * FROM team_season_stats WHERE games_played > 0")
+        ),
+        comparison_team_id=FOCUS_TEAM_ID,
     )
     insight_snapshot = load_latest_snapshot(insight_dir)
     ebb_insight = team_season_summary(insight_snapshot, FOCUS_TEAM_ID, games_played=int(ebb_stats.get("games_played") or 0))
