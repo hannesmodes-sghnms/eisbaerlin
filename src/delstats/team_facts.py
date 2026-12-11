@@ -123,14 +123,14 @@ def build_league_team_facts(
             # should not generate artificial "top-three" stories.
             continue
         for team_id, value in measurements:
-            better = sum(
-                1 for other in values
-                if other > value if spec.higher_is_better
-            ) if spec.higher_is_better else sum(1 for other in values if other < value)
-            worse = sum(
-                1 for other in values
-                if other < value if spec.higher_is_better
-            ) if spec.higher_is_better else sum(1 for other in values if other > value)
+            # Rank #1 always means the statistically preferable direction:
+            # many goals scored, but few goals conceded, for example.
+            if spec.higher_is_better:
+                better = sum(other > value for other in values)
+                worse = sum(other < value for other in values)
+            else:
+                better = sum(other < value for other in values)
+                worse = sum(other > value for other in values)
             top_rank, bottom_rank = 1 + better, 1 + worse
             if top_rank <= 3:
                 tier, context = "top3", spec.top_context
