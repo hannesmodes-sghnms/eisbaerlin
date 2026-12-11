@@ -139,7 +139,9 @@ def enrich_team_fact_rows(con: Any, season_rows: list[dict[str, Any]]) -> list[d
                     AND s.result IN ('on_goal', 'goal')) AS slot_sog,
                   count(*) FILTER (WHERE s.shot_zone='SLOT'
                     AND s.result IN ('on_goal', 'goal')
-                    AND c.manpower='5v5') AS slot_sog_5v5
+                    AND c.manpower='5v5') AS slot_sog_5v5,
+                  count(*) FILTER (WHERE s.result='goal') AS goals_from_shots,
+                  count(*) FILTER (WHERE s.result IN ('on_goal', 'goal')) AS sog_from_shots
            FROM shots s
            LEFT JOIN shot_context c USING (match_id, shot_id)
            GROUP BY s.match_id, s.team_id""",
@@ -161,6 +163,10 @@ def enrich_team_fact_rows(con: Any, season_rows: list[dict[str, Any]]) -> list[d
             ("slot_sog_against", opp.get("slot_sog")),
             ("slot_sog_5v5_for", own.get("slot_sog_5v5")),
             ("slot_sog_5v5_against", opp.get("slot_sog_5v5")),
+            ("goals_from_shots_for", own.get("goals_from_shots")),
+            ("goals_from_shots_against", opp.get("goals_from_shots")),
+            ("sog_from_shots_for", own.get("sog_from_shots")),
+            ("sog_from_shots_against", opp.get("sog_from_shots")),
         ):
             row[dest] = int(row.get(dest) or 0) + int(source or 0)
 
@@ -240,10 +246,12 @@ def enrich_team_fact_rows(con: Any, season_rows: list[dict[str, Any]]) -> list[d
             (1 - pp_against / pk_chances) * 100.0
             if pk_chances >= 10 and pp_against <= pk_chances else None
         )
-        sog_for = int(row.get("shots_on_goal_for") or 0)
-        sog_against = int(row.get("shots_on_goal_against") or 0)
-        gf = int(row.get("goals_for") or 0)
-        ga = int(row.get("goals_against") or 0)
+        # Use the same shot feed for shooting and save percentages. Official
+        # event goals can include shootout winners, which should not enter PDO.
+        sog_for = int(row.get("sog_from_shots_for") or 0)
+        sog_against = int(row.get("sog_from_shots_against") or 0)
+        gf = int(row.get("goals_from_shots_for") or 0)
+        ga = int(row.get("goals_from_shots_against") or 0)
         row["pdo_all"] = (
             gf * 100.0 / sog_for + (1 - ga / sog_against) * 100.0
             if sog_for > 0 and sog_against > 0 and gf <= sog_for and ga <= sog_against
