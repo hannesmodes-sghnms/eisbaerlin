@@ -1,36 +1,36 @@
 # DEL 2026/27 data quality
 
-Generated: 2026-12-10T18:39:05Z
+Generated: 2026-12-11T19:54:41Z
 
 ## Totals
 
-- Matches: 169
-- Shots: 18191
-- Shifts: 129530
-- Faceoffs: 9773
-- Events: 4250
-- Player game stats: 8903
-- Team game stats: 338
+- Matches: 170
+- Shots: 18302
+- Shifts: 130246
+- Faceoffs: 9822
+- Events: 4269
+- Player game stats: 8955
+- Team game stats: 340
 - Unclassified shot zones: 0
 - Reconstructed goal shots: 6
 
 ## On-ice quality
 
-- Exact: 17996
+- Exact: 18107
 - Boundary adjusted: 99
 - Low confidence: 92
 
 ## D-zone faceoff sequences
 
-- D-zone faceoff -> shot <=10s: 186
-- Won D-zone faceoff -> shot <=10s: 144
+- D-zone faceoff -> shot <=10s: 187
+- Won D-zone faceoff -> shot <=10s: 145
 
 ## Cross-source integrity
 
 - Hard failures: 0
 - Warnings: 235
-- Goal events checked: 1005
-- Goal shots checked: 989
+- Goal events checked: 1009
+- Goal shots checked: 993
 
 ### Warnings
 
@@ -259,3 +259,4 @@ Generated: 2026-12-10T18:39:05Z
 | 4557 | 2026-12-09 | Löwen Frankfurt – Augsburger Panther | 117 | 71 | 814 | 3 | 0 |
 | 4558 | 2026-12-09 | Eisbären Berlin – Iserlohn Roosters | 112 | 60 | 807 | 0 | 0 |
 | 4559 | 2026-12-09 | Adler Mannheim – EHC Red Bull München | 122 | 48 | 775 | 1 | 0 |
+| 4560 | 2026-12-10 | Nürnberg Ice Tigers – ERC Ingolstadt | 111 | 49 | 716 | 0 | 0 |

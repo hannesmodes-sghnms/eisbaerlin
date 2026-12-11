@@ -1,30 +1,30 @@
 {
   "season": 2026,
   "game_type": 1,
-  "generated_at_utc": "2026-12-10T18:39:05Z",
+  "generated_at_utc": "2026-12-11T19:54:41Z",
   "totals": {
-    "matches": 169,
-    "player_match_rows": 6975,
-    "shifts": 129530,
-    "shots": 18191,
-    "faceoffs": 9773,
-    "events": 4250,
-    "player_game_stats": 8903,
-    "team_game_stats": 338,
+    "matches": 170,
+    "player_match_rows": 7016,
+    "shifts": 130246,
+    "shots": 18302,
+    "faceoffs": 9822,
+    "events": 4269,
+    "player_game_stats": 8955,
+    "team_game_stats": 340,
     "unclassified_shots": 0,
     "reconstructed_goal_shots": 6
   },
   "on_ice_quality": {
     "boundary_adjusted": 99,
     "event_special": 4,
-    "exact": 17996,
+    "exact": 18107,
     "low_confidence": 92
   },
   "manpower": {
-    "5v5": 13304,
-    "5v4": 2887,
-    "4v5": 682,
-    "6v5": 443,
+    "5v5": 13396,
+    "5v4": 2898,
+    "4v5": 687,
+    "6v5": 445,
     "4v4": 181,
     "3v3": 170,
     "5v3": 125,
@@ -34,7 +34,7 @@
     "0v0": 53,
     "3v5": 33,
     "3v4": 14,
-    "4v6": 7,
+    "4v6": 8,
     "7v5": 5,
     "5v2": 4,
     "PS": 4,
@@ -65,8 +65,8 @@
     "9v6": 1,
     "9v7": 1
   },
-  "dzone_faceoff_to_shot_10s": 186,
-  "dzone_faceoff_win_to_shot_10s": 144,
+  "dzone_faceoff_to_shot_10s": 187,
+  "dzone_faceoff_win_to_shot_10s": 145,
   "per_match": [
     {
       "match_id": 4389,
@@ -1926,16 +1926,27 @@
       "shifts": 775,
       "boundary_adjusted": 1,
       "low_confidence": 0
+    },
+    {
+      "match_id": 4560,
+      "match_date": "2026-12-10",
+      "home_team_name": "Nürnberg Ice Tigers",
+      "away_team_name": "ERC Ingolstadt",
+      "shots": 111,
+      "faceoffs": 49,
+      "shifts": 716,
+      "boundary_adjusted": 0,
+      "low_confidence": 0
     }
   ],
   "integrity": {
     "checks": {
-      "team_game_matches": 169,
-      "matches": 169,
-      "team_game_rows": 338,
-      "goal_events": 1005,
-      "goal_shots": 989,
-      "player_game_rows": 8903,
+      "team_game_matches": 170,
+      "matches": 170,
+      "team_game_rows": 340,
+      "goal_events": 1009,
+      "goal_shots": 993,
+      "player_game_rows": 8955,
       "hard_failures": 0,
       "warnings": 235
     },
@@ -4643,7 +4654,7 @@
   },
   "pipeline": {
     "schedule_matches": 364,
-    "completed_matches": 172,
+    "completed_matches": 173,
     "failed_downloads": 0,
     "failed_imports": 3,
     "import_errors": [
