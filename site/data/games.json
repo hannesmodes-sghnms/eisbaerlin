@@ -4,8 +4,20 @@
     "abbr": "EBB",
     "name": "Eisbären Berlin"
   },
-  "generated_at": "2026-12-11T19:54:58.991454+00:00",
+  "generated_at": "2026-12-12T18:39:32.821174+00:00",
   "completed_games": [
+    {
+      "match_id": 4564,
+      "date": "2026-12-11",
+      "home_team_name": "EHC Red Bull München",
+      "away_team_name": "Eisbären Berlin",
+      "home_score": 5,
+      "away_score": 2,
+      "ebb_home": false,
+      "opponent_name": "EHC Red Bull München",
+      "label": "2026-12-11 · EHC Red Bull München 5:2 Eisbären Berlin",
+      "data_path": "data/games/4564.json"
+    },
     {
       "match_id": 4558,
       "date": "2026-12-09",
@@ -312,64 +324,64 @@
           "label": "Bilanz",
           "key": "record",
           "kind": "text",
-          "ebb": "17-7",
-          "opponent": "9-16"
+          "ebb": "17-8",
+          "opponent": "10-16"
         },
         {
           "label": "Corsi 5v5 %",
           "key": "corsi_5v5_pct",
           "kind": "percent",
-          "ebb": 57.217,
-          "opponent": 46.42
+          "ebb": 56.719,
+          "opponent": 47.224
         },
         {
           "label": "Corsi / Spiel",
           "key": "corsi_per_game",
           "kind": "decimal",
-          "ebb": 60.62,
-          "opponent": 51.44
+          "ebb": 60.28,
+          "opponent": 52.0
         },
         {
           "label": "SOG / Spiel",
           "key": "sog_per_game",
           "kind": "decimal",
-          "ebb": 33.46,
-          "opponent": 27.76
+          "ebb": 33.24,
+          "opponent": 27.88
         },
         {
           "label": "Slot Attempts / Spiel",
           "key": "slot_per_game",
           "kind": "decimal",
-          "ebb": 17.04,
-          "opponent": 14.08
+          "ebb": 16.76,
+          "opponent": 14.42
         },
         {
           "label": "Tore / Spiel",
           "key": "goals_per_game",
           "kind": "decimal",
-          "ebb": 3.62,
-          "opponent": 2.6
+          "ebb": 3.56,
+          "opponent": 2.62
         },
         {
           "label": "Gegentore / Spiel",
           "key": "goals_against_per_game",
           "kind": "decimal",
-          "ebb": 2.17,
-          "opponent": 3.04
+          "ebb": 2.28,
+          "opponent": 3.0
         },
         {
           "label": "PDO 5v5",
           "key": "pdo_5v5",
           "kind": "decimal",
-          "ebb": 103.553,
-          "opponent": 100.37
+          "ebb": 103.271,
+          "opponent": 100.189
         },
         {
           "label": "Zeit in Führung / Spiel",
           "key": "time_leading_per_game_s",
           "kind": "time",
-          "ebb": 1656,
-          "opponent": 879
+          "ebb": 1590,
+          "opponent": 845
         }
       ],
       "opponent_team_facts": {
@@ -382,11 +394,11 @@
             "rank": 2,
             "league_size": 14,
             "kind": "decimal",
-            "value": 3.48,
+            "value": 3.462,
             "context": "meiste rekonstruierte Überzahlsituationen",
             "shared_rank": false,
-            "comparison_value": 2.958,
-            "comparison_rank": 11,
+            "comparison_value": 2.92,
+            "comparison_rank": 12,
             "comparison_shared_rank": false
           },
           {
@@ -397,11 +409,11 @@
             "rank": 12,
             "league_size": 14,
             "kind": "percent",
-            "value": 24.859,
+            "value": 24.324,
             "context": "geringster Verteidigeranteil am Scoring",
             "shared_rank": false,
-            "comparison_value": 25.957,
-            "comparison_rank": 9,
+            "comparison_value": 25.726,
+            "comparison_rank": 10,
             "comparison_shared_rank": false
           },
           {
@@ -412,11 +424,41 @@
             "rank": 12,
             "league_size": 14,
             "kind": "decimal",
-            "value": 3.44,
+            "value": 3.385,
             "context": "meiste rekonstruierte Unterzahlsituationen",
             "shared_rank": false,
-            "comparison_value": 2.958,
+            "comparison_value": 3.0,
             "comparison_rank": 3,
+            "comparison_shared_rank": true
+          },
+          {
+            "key": "shots_on_goal_against_per_game",
+            "label": "Gegner-SOG / Spiel",
+            "category": "Defensive",
+            "tier": "bottom3",
+            "rank": 12,
+            "league_size": 14,
+            "kind": "decimal",
+            "value": 31.462,
+            "context": "meiste zugelassene Schüsse aufs Tor",
+            "shared_rank": false,
+            "comparison_value": 26.04,
+            "comparison_rank": 2,
+            "comparison_shared_rank": false
+          },
+          {
+            "key": "slot_sog_against_per_game",
+            "label": "Gegner-Slot Shots / Spiel",
+            "category": "Slot Shots",
+            "tier": "bottom3",
+            "rank": 12,
+            "league_size": 14,
+            "kind": "decimal",
+            "value": 10.346,
+            "context": "meiste zugelassene Slot Shots",
+            "shared_rank": false,
+            "comparison_value": 9.56,
+            "comparison_rank": 8,
             "comparison_shared_rank": false
           },
           {
@@ -427,26 +469,11 @@
             "rank": 12,
             "league_size": 14,
             "kind": "time",
-            "value": 1539.96,
+            "value": 1587.923,
             "context": "längste Rückstandszeit pro Spiel",
             "shared_rank": false,
-            "comparison_value": 527.208,
-            "comparison_rank": 1,
-            "comparison_shared_rank": false
-          },
-          {
-            "key": "two_min_penalties_per_game",
-            "label": "2-Min.-Strafen / Spiel",
-            "category": "Disziplin",
-            "tier": "bottom3",
-            "rank": 12,
-            "league_size": 14,
-            "kind": "decimal",
-            "value": 4.08,
-            "context": "meiste Zwei-Minuten-Strafen",
-            "shared_rank": false,
-            "comparison_value": 3.875,
-            "comparison_rank": 9,
+            "comparison_value": 627.56,
+            "comparison_rank": 2,
             "comparison_shared_rank": false
           },
           {
@@ -457,42 +484,12 @@
             "rank": 13,
             "league_size": 14,
             "kind": "decimal",
-            "value": 1.76,
+            "value": 1.731,
             "context": "wenigste Scorerpunkte durch Verteidiger",
             "shared_rank": false,
-            "comparison_value": 2.542,
+            "comparison_value": 2.48,
             "comparison_rank": 3,
-            "comparison_shared_rank": false
-          },
-          {
-            "key": "shots_on_goal_against_per_game",
-            "label": "Gegner-SOG / Spiel",
-            "category": "Defensive",
-            "tier": "bottom3",
-            "rank": 13,
-            "league_size": 14,
-            "kind": "decimal",
-            "value": 32.12,
-            "context": "meiste zugelassene Schüsse aufs Tor",
-            "shared_rank": false,
-            "comparison_value": 25.625,
-            "comparison_rank": 2,
-            "comparison_shared_rank": false
-          },
-          {
-            "key": "slot_sog_against_per_game",
-            "label": "Gegner-Slot Shots / Spiel",
-            "category": "Slot Shots",
-            "tier": "bottom3",
-            "rank": 13,
-            "league_size": 14,
-            "kind": "decimal",
-            "value": 10.56,
-            "context": "meiste zugelassene Slot Shots",
-            "shared_rank": false,
-            "comparison_value": 9.333,
-            "comparison_rank": 4,
-            "comparison_shared_rank": false
+            "comparison_shared_rank": true
           },
           {
             "key": "time_leading_per_game_s",
@@ -502,10 +499,10 @@
             "rank": 13,
             "league_size": 14,
             "kind": "time",
-            "value": 878.88,
+            "value": 845.077,
             "context": "kürzeste Führungszeit pro Spiel",
             "shared_rank": false,
-            "comparison_value": 1656.375,
+            "comparison_value": 1590.12,
             "comparison_rank": 2,
             "comparison_shared_rank": false
           },
@@ -517,11 +514,11 @@
             "rank": 14,
             "league_size": 14,
             "kind": "decimal",
-            "value": 0.28,
+            "value": 0.269,
             "context": "wenigste Tore durch Verteidiger",
             "shared_rank": false,
-            "comparison_value": 0.375,
-            "comparison_rank": 8,
+            "comparison_value": 0.36,
+            "comparison_rank": 9,
             "comparison_shared_rank": true
           },
           {
@@ -532,12 +529,12 @@
             "rank": 14,
             "league_size": 14,
             "kind": "decimal",
-            "value": 2.44,
+            "value": 2.577,
             "context": "wenigste Scorerpunkte außerhalb der Top 6",
             "shared_rank": false,
-            "comparison_value": 4.625,
+            "comparison_value": 4.6,
             "comparison_rank": 2,
-            "comparison_shared_rank": false
+            "comparison_shared_rank": true
           },
           {
             "key": "secondary_points_share",
@@ -547,11 +544,11 @@
             "rank": 14,
             "league_size": 14,
             "kind": "percent",
-            "value": 34.463,
+            "value": 36.216,
             "context": "geringster Scoringanteil jenseits der Top 6",
             "shared_rank": false,
-            "comparison_value": 46.835,
-            "comparison_rank": 8,
+            "comparison_value": 47.325,
+            "comparison_rank": 7,
             "comparison_shared_rank": false
           }
         ],
@@ -562,47 +559,62 @@
       },
       "del_insight": {
         "available": true,
-        "snapshot_at": "2026-12-11T19:54:50Z",
+        "snapshot_at": "2026-12-12T18:39:23Z",
         "rows": [
           {
             "label": "Pässe",
-            "ebb": "6611 / 7992",
+            "ebb": "6810 / 8236",
             "opponent": null,
             "kind": "text"
           },
           {
             "label": "Passquote",
-            "ebb": 82.72,
+            "ebb": 82.69,
             "opponent": null,
             "kind": "percent"
           },
           {
             "label": "Puck Contests",
-            "ebb": "2682 / 5007",
+            "ebb": "2787 / 5222",
             "opponent": null,
             "kind": "text"
           },
           {
             "label": "PCW%",
-            "ebb": 53.57,
+            "ebb": 53.37,
             "opponent": null,
             "kind": "percent"
           },
           {
             "label": "xG Summe",
-            "ebb": 84.03,
+            "ebb": 86.84,
             "opponent": null,
             "kind": "decimal2"
           },
           {
             "label": "xG / Spiel",
-            "ebb": 3.5,
+            "ebb": 3.47,
             "opponent": null,
             "kind": "decimal2"
           }
         ]
       },
       "ebb_recent": [
+        {
+          "match_id": 4564,
+          "match_date": "2026-12-11",
+          "opponent_team_id": 12,
+          "opponent_shortcut": "RBM",
+          "opponent_name": "EHC Red Bull München",
+          "home_road": "visitor",
+          "goals_for": 2,
+          "goals_against": 5,
+          "corsi_5v5_pct": 46.939,
+          "slot_attempts_for": 10,
+          "pdo_5v5": 97.98,
+          "result": "2:5",
+          "outcome": "L"
+        },
         {
           "match_id": 4558,
           "match_date": "2026-12-09",
@@ -662,24 +674,24 @@
           "pdo_5v5": 97.037,
           "result": "2:1",
           "outcome": "W"
-        },
-        {
-          "match_id": 4527,
-          "match_date": "2026-11-27",
-          "opponent_team_id": 13,
-          "opponent_shortcut": "AEV",
-          "opponent_name": "Augsburger Panther",
-          "home_road": "visitor",
-          "goals_for": 6,
-          "goals_against": 2,
-          "corsi_5v5_pct": 54.286,
-          "slot_attempts_for": 14,
-          "pdo_5v5": 106.731,
-          "result": "6:2",
-          "outcome": "W"
         }
       ],
       "opponent_recent": [
+        {
+          "match_id": 4562,
+          "match_date": "2026-12-11",
+          "opponent_team_id": 44,
+          "opponent_shortcut": "FRA",
+          "opponent_name": "Löwen Frankfurt",
+          "home_road": "home",
+          "goals_for": 3,
+          "goals_against": 2,
+          "corsi_5v5_pct": 68.919,
+          "slot_attempts_for": 23,
+          "pdo_5v5": 93.714,
+          "result": "3:2",
+          "outcome": "W"
+        },
         {
           "match_id": 4553,
           "match_date": "2026-12-08",
@@ -739,21 +751,6 @@
           "pdo_5v5": 92.857,
           "result": "2:3",
           "outcome": "L"
-        },
-        {
-          "match_id": 4529,
-          "match_date": "2026-11-27",
-          "opponent_team_id": 1,
-          "opponent_shortcut": "ING",
-          "opponent_name": "ERC Ingolstadt",
-          "home_road": "visitor",
-          "goals_for": 2,
-          "goals_against": 3,
-          "corsi_5v5_pct": 47.436,
-          "slot_attempts_for": 25,
-          "pdo_5v5": 105.882,
-          "result": "2:3",
-          "outcome": "L"
         }
       ],
       "head_to_head": [
@@ -779,39 +776,39 @@
           "player_name": "Mathew Santos",
           "jersey": 95,
           "position": "FO",
-          "games": 24,
+          "games": 25,
           "goals": 16,
-          "assists": 14,
-          "points": 30,
-          "shots_on_goal": 78,
-          "primary_assists": 9,
+          "assists": 15,
+          "points": 31,
+          "shots_on_goal": 80,
+          "primary_assists": 10,
           "secondary_assists": 5,
-          "primary_points": 25,
-          "points_per_game": 1.25,
+          "primary_points": 26,
+          "points_per_game": 1.24,
           "last5_games": 5,
-          "last5_goals": 5,
-          "last5_assists": 2,
+          "last5_goals": 4,
+          "last5_assists": 3,
           "last5_points": 7,
-          "last5_primary_assists": 1
+          "last5_primary_assists": 2
         },
         {
           "player_id": 2935,
           "player_name": "Max Newton",
           "jersey": 37,
           "position": "FO",
-          "games": 24,
+          "games": 25,
           "goals": 7,
           "assists": 18,
           "points": 25,
-          "shots_on_goal": 66,
+          "shots_on_goal": 67,
           "primary_assists": 10,
           "secondary_assists": 8,
           "primary_points": 17,
-          "points_per_game": 1.04,
+          "points_per_game": 1.0,
           "last5_games": 5,
           "last5_goals": 0,
-          "last5_assists": 3,
-          "last5_points": 3,
+          "last5_assists": 2,
+          "last5_points": 2,
           "last5_primary_assists": 0
         },
         {
@@ -819,7 +816,7 @@
           "player_name": "Philip Gogulla",
           "jersey": 87,
           "position": "FO",
-          "games": 24,
+          "games": 25,
           "goals": 4,
           "assists": 13,
           "points": 17,
@@ -827,7 +824,7 @@
           "primary_assists": 5,
           "secondary_assists": 8,
           "primary_points": 9,
-          "points_per_game": 0.71,
+          "points_per_game": 0.68,
           "last5_games": 5,
           "last5_goals": 1,
           "last5_assists": 4,
@@ -839,40 +836,40 @@
           "player_name": "Davis Vandane",
           "jersey": 55,
           "position": "DE",
-          "games": 25,
+          "games": 26,
           "goals": 3,
           "assists": 14,
           "points": 17,
-          "shots_on_goal": 82,
+          "shots_on_goal": 84,
           "primary_assists": 6,
           "secondary_assists": 8,
           "primary_points": 9,
-          "points_per_game": 0.68,
+          "points_per_game": 0.65,
           "last5_games": 5,
           "last5_goals": 2,
-          "last5_assists": 2,
-          "last5_points": 4,
-          "last5_primary_assists": 1
+          "last5_assists": 1,
+          "last5_points": 3,
+          "last5_primary_assists": 0
         },
         {
-          "player_id": 4343,
-          "player_name": "Stuart Percy",
-          "jersey": 93,
-          "position": "DE",
-          "games": 24,
-          "goals": 1,
-          "assists": 13,
+          "player_id": 1350,
+          "player_name": "Adam Payerl",
+          "jersey": 90,
+          "position": "FO",
+          "games": 26,
+          "goals": 9,
+          "assists": 5,
           "points": 14,
-          "shots_on_goal": 24,
-          "primary_assists": 8,
+          "shots_on_goal": 47,
+          "primary_assists": 0,
           "secondary_assists": 5,
           "primary_points": 9,
-          "points_per_game": 0.58,
+          "points_per_game": 0.54,
           "last5_games": 5,
           "last5_goals": 0,
           "last5_assists": 3,
           "last5_points": 3,
-          "last5_primary_assists": 1
+          "last5_primary_assists": 0
         }
       ],
       "opponent_goalies": [
@@ -891,7 +888,7 @@
           "sa_5v5": 348,
           "ga_5v5": 30,
           "save_pct_5v5": 91.4,
-          "gsaa_5v5": 1.8,
+          "gsaa_5v5": 1.88,
           "slot_sa_5v5": 116,
           "slot_save_pct_5v5": 81.0,
           "last5_games": 5,
@@ -901,22 +898,22 @@
           "player_id": 102,
           "name": "Felix Bick",
           "jersey": 31,
-          "games": 10,
-          "wins": 6,
+          "games": 11,
+          "wins": 7,
           "losses": 3,
-          "toi_s": 33583,
-          "saves": 301,
-          "goals_against": 26,
-          "save_pct": 92.0,
-          "gaa": 2.79,
-          "sa_5v5": 222,
-          "ga_5v5": 19,
-          "save_pct_5v5": 91.4,
-          "gsaa_5v5": 1.29,
-          "slot_sa_5v5": 62,
-          "slot_save_pct_5v5": 79.0,
+          "toi_s": 37250,
+          "saves": 314,
+          "goals_against": 28,
+          "save_pct": 91.8,
+          "gaa": 2.71,
+          "sa_5v5": 236,
+          "ga_5v5": 21,
+          "save_pct_5v5": 91.1,
+          "gsaa_5v5": 0.62,
+          "slot_sa_5v5": 67,
+          "slot_save_pct_5v5": 79.1,
           "last5_games": 5,
-          "last5_save_pct": 93.3
+          "last5_save_pct": 92.6
         }
       ],
       "data_quality": {
@@ -949,68 +946,83 @@
           "label": "Bilanz",
           "key": "record",
           "kind": "text",
-          "ebb": "17-7",
+          "ebb": "17-8",
           "opponent": "15-10"
         },
         {
           "label": "Corsi 5v5 %",
           "key": "corsi_5v5_pct",
           "kind": "percent",
-          "ebb": 57.217,
+          "ebb": 56.719,
           "opponent": 48.019
         },
         {
           "label": "Corsi / Spiel",
           "key": "corsi_per_game",
           "kind": "decimal",
-          "ebb": 60.62,
+          "ebb": 60.28,
           "opponent": 50.72
         },
         {
           "label": "SOG / Spiel",
           "key": "sog_per_game",
           "kind": "decimal",
-          "ebb": 33.46,
+          "ebb": 33.24,
           "opponent": 28.24
         },
         {
           "label": "Slot Attempts / Spiel",
           "key": "slot_per_game",
           "kind": "decimal",
-          "ebb": 17.04,
+          "ebb": 16.76,
           "opponent": 15.48
         },
         {
           "label": "Tore / Spiel",
           "key": "goals_per_game",
           "kind": "decimal",
-          "ebb": 3.62,
+          "ebb": 3.56,
           "opponent": 3.44
         },
         {
           "label": "Gegentore / Spiel",
           "key": "goals_against_per_game",
           "kind": "decimal",
-          "ebb": 2.17,
+          "ebb": 2.28,
           "opponent": 2.44
         },
         {
           "label": "PDO 5v5",
           "key": "pdo_5v5",
           "kind": "decimal",
-          "ebb": 103.553,
+          "ebb": 103.271,
           "opponent": 102.858
         },
         {
           "label": "Zeit in Führung / Spiel",
           "key": "time_leading_per_game_s",
           "kind": "time",
-          "ebb": 1656,
+          "ebb": 1590,
           "opponent": 1510
         }
       ],
       "opponent_team_facts": {
         "flags": [
+          {
+            "key": "forward_points_per_game",
+            "label": "Stürmer-Punkte / Spiel",
+            "category": "Scoring",
+            "tier": "top3",
+            "rank": 1,
+            "league_size": 14,
+            "kind": "decimal",
+            "value": 7.2,
+            "context": "meiste Scorerpunkte durch Stürmer",
+            "shared_rank": false,
+            "comparison_value": 7.16,
+            "comparison_rank": 2,
+            "comparison_shared_rank": false
+          },
           {
             "key": "pdo_all",
             "label": "PDO alle Situationen",
@@ -1022,9 +1034,24 @@
             "value": 103.946,
             "context": "höchster PDO über alle Spielsituationen",
             "shared_rank": false,
-            "comparison_value": 102.293,
-            "comparison_rank": 2,
+            "comparison_value": 101.867,
+            "comparison_rank": 3,
             "comparison_shared_rank": false
+          },
+          {
+            "key": "pp_goals_against_per_game",
+            "label": "PP-Gegentore / Spiel",
+            "category": "Special Teams",
+            "tier": "top3",
+            "rank": 1,
+            "league_size": 14,
+            "kind": "decimal",
+            "value": 0.44,
+            "context": "wenigste Gegentore im gegnerischen Powerplay",
+            "shared_rank": true,
+            "comparison_value": 0.52,
+            "comparison_rank": 7,
+            "comparison_shared_rank": true
           },
           {
             "key": "shooting_pct_5v5",
@@ -1037,23 +1064,8 @@
             "value": 11.306,
             "context": "höchste Schussquote bei 5v5",
             "shared_rank": false,
-            "comparison_value": 10.57,
-            "comparison_rank": 3,
-            "comparison_shared_rank": false
-          },
-          {
-            "key": "slot_sog_5v5_against_per_game",
-            "label": "Gegner-Slot Shots 5v5 / Spiel",
-            "category": "Slot Shots",
-            "tier": "top3",
-            "rank": 1,
-            "league_size": 14,
-            "kind": "decimal",
-            "value": 5.88,
-            "context": "wenigste zugelassene 5v5-Slot Shots",
-            "shared_rank": false,
-            "comparison_value": 6.375,
-            "comparison_rank": 5,
+            "comparison_value": 10.518,
+            "comparison_rank": 2,
             "comparison_shared_rank": false
           },
           {
@@ -1067,22 +1079,7 @@
             "value": 3.0,
             "context": "meiste Tore durch Stürmer",
             "shared_rank": false,
-            "comparison_value": 3.25,
-            "comparison_rank": 1,
-            "comparison_shared_rank": false
-          },
-          {
-            "key": "forward_points_per_game",
-            "label": "Stürmer-Punkte / Spiel",
-            "category": "Scoring",
-            "tier": "top3",
-            "rank": 2,
-            "league_size": 14,
-            "kind": "decimal",
-            "value": 7.2,
-            "context": "meiste Scorerpunkte durch Stürmer",
-            "shared_rank": false,
-            "comparison_value": 7.25,
+            "comparison_value": 3.2,
             "comparison_rank": 1,
             "comparison_shared_rank": false
           },
@@ -1097,7 +1094,7 @@
             "value": 1.0,
             "context": "beste Tordifferenz pro Spiel",
             "shared_rank": false,
-            "comparison_value": 1.458,
+            "comparison_value": 1.28,
             "comparison_rank": 1,
             "comparison_shared_rank": false
           },
@@ -1112,7 +1109,7 @@
             "value": 2.44,
             "context": "wenigste Gegentore pro Spiel",
             "shared_rank": false,
-            "comparison_value": 2.167,
+            "comparison_value": 2.28,
             "comparison_rank": 1,
             "comparison_shared_rank": false
           },
@@ -1127,7 +1124,7 @@
             "value": 102.858,
             "context": "höchster 5v5-PDO",
             "shared_rank": false,
-            "comparison_value": 103.553,
+            "comparison_value": 103.271,
             "comparison_rank": 1,
             "comparison_shared_rank": false
           },
@@ -1142,23 +1139,23 @@
             "value": 86.25,
             "context": "höchste Unterzahl-Erfolgsquote",
             "shared_rank": false,
-            "comparison_value": 84.507,
-            "comparison_rank": 5,
-            "comparison_shared_rank": false
+            "comparison_value": 82.667,
+            "comparison_rank": 8,
+            "comparison_shared_rank": true
           },
           {
-            "key": "pp_goals_against_per_game",
-            "label": "PP-Gegentore / Spiel",
-            "category": "Special Teams",
+            "key": "slot_sog_5v5_against_per_game",
+            "label": "Gegner-Slot Shots 5v5 / Spiel",
+            "category": "Slot Shots",
             "tier": "top3",
             "rank": 2,
             "league_size": 14,
             "kind": "decimal",
-            "value": 0.44,
-            "context": "wenigste Gegentore im gegnerischen Powerplay",
+            "value": 5.88,
+            "context": "wenigste zugelassene 5v5-Slot Shots",
             "shared_rank": false,
-            "comparison_value": 0.458,
-            "comparison_rank": 3,
+            "comparison_value": 6.56,
+            "comparison_rank": 6,
             "comparison_shared_rank": false
           },
           {
@@ -1172,7 +1169,7 @@
             "value": 3.44,
             "context": "meiste Tore pro Spiel",
             "shared_rank": false,
-            "comparison_value": 3.625,
+            "comparison_value": 3.56,
             "comparison_rank": 1,
             "comparison_shared_rank": false
           },
@@ -1186,9 +1183,9 @@
             "kind": "decimal",
             "value": 0.76,
             "context": "meiste Powerplay-Tore pro Spiel",
-            "shared_rank": true,
-            "comparison_value": 0.458,
-            "comparison_rank": 10,
+            "shared_rank": false,
+            "comparison_value": 0.44,
+            "comparison_rank": 11,
             "comparison_shared_rank": true
           },
           {
@@ -1202,8 +1199,8 @@
             "value": 25.0,
             "context": "höchste Powerplay-Erfolgsquote",
             "shared_rank": false,
-            "comparison_value": 15.493,
-            "comparison_rank": 10,
+            "comparison_value": 15.068,
+            "comparison_rank": 11,
             "comparison_shared_rank": false
           },
           {
@@ -1217,7 +1214,7 @@
             "value": 9.12,
             "context": "wenigste zugelassene 5v5-Slotversuche",
             "shared_rank": false,
-            "comparison_value": 9.333,
+            "comparison_value": 9.52,
             "comparison_rank": 4,
             "comparison_shared_rank": false
           },
@@ -1232,7 +1229,7 @@
             "value": 1510.08,
             "context": "längste Führungszeit pro Spiel",
             "shared_rank": false,
-            "comparison_value": 1656.375,
+            "comparison_value": 1590.12,
             "comparison_rank": 2,
             "comparison_shared_rank": false
           },
@@ -1247,8 +1244,8 @@
             "value": 22.414,
             "context": "geringster Verteidigeranteil am Scoring",
             "shared_rank": false,
-            "comparison_value": 25.957,
-            "comparison_rank": 9,
+            "comparison_value": 25.726,
+            "comparison_rank": 10,
             "comparison_shared_rank": false
           }
         ],
@@ -1259,47 +1256,62 @@
       },
       "del_insight": {
         "available": true,
-        "snapshot_at": "2026-12-11T19:54:50Z",
+        "snapshot_at": "2026-12-12T18:39:23Z",
         "rows": [
           {
             "label": "Pässe",
-            "ebb": "6611 / 7992",
+            "ebb": "6810 / 8236",
             "opponent": "6483 / 7883",
             "kind": "text"
           },
           {
             "label": "Passquote",
-            "ebb": 82.72,
+            "ebb": 82.69,
             "opponent": 82.24,
             "kind": "percent"
           },
           {
             "label": "Puck Contests",
-            "ebb": "2682 / 5007",
+            "ebb": "2787 / 5222",
             "opponent": "2725 / 5164",
             "kind": "text"
           },
           {
             "label": "PCW%",
-            "ebb": 53.57,
+            "ebb": 53.37,
             "opponent": 52.77,
             "kind": "percent"
           },
           {
             "label": "xG Summe",
-            "ebb": 84.03,
+            "ebb": 86.84,
             "opponent": 79.71,
             "kind": "decimal2"
           },
           {
             "label": "xG / Spiel",
-            "ebb": 3.5,
+            "ebb": 3.47,
             "opponent": 3.19,
             "kind": "decimal2"
           }
         ]
       },
       "ebb_recent": [
+        {
+          "match_id": 4564,
+          "match_date": "2026-12-11",
+          "opponent_team_id": 12,
+          "opponent_shortcut": "RBM",
+          "opponent_name": "EHC Red Bull München",
+          "home_road": "visitor",
+          "goals_for": 2,
+          "goals_against": 5,
+          "corsi_5v5_pct": 46.939,
+          "slot_attempts_for": 10,
+          "pdo_5v5": 97.98,
+          "result": "2:5",
+          "outcome": "L"
+        },
         {
           "match_id": 4558,
           "match_date": "2026-12-09",
@@ -1358,21 +1370,6 @@
           "slot_attempts_for": 20,
           "pdo_5v5": 97.037,
           "result": "2:1",
-          "outcome": "W"
-        },
-        {
-          "match_id": 4527,
-          "match_date": "2026-11-27",
-          "opponent_team_id": 13,
-          "opponent_shortcut": "AEV",
-          "opponent_name": "Augsburger Panther",
-          "home_road": "visitor",
-          "goals_for": 6,
-          "goals_against": 2,
-          "corsi_5v5_pct": 54.286,
-          "slot_attempts_for": 14,
-          "pdo_5v5": 106.731,
-          "result": "6:2",
           "outcome": "W"
         }
       ],
@@ -1603,7 +1600,7 @@
           "sa_5v5": 413,
           "ga_5v5": 37,
           "save_pct_5v5": 91.0,
-          "gsaa_5v5": 0.74,
+          "gsaa_5v5": 0.84,
           "slot_sa_5v5": 109,
           "slot_save_pct_5v5": 78.0,
           "last5_games": 5,
@@ -1624,7 +1621,7 @@
           "sa_5v5": 96,
           "ga_5v5": 6,
           "save_pct_5v5": 93.8,
-          "gsaa_5v5": 2.77,
+          "gsaa_5v5": 2.8,
           "slot_sa_5v5": 38,
           "slot_save_pct_5v5": 84.2,
           "last5_games": 5,
@@ -1658,63 +1655,63 @@
           "label": "Bilanz",
           "key": "record",
           "kind": "text",
-          "ebb": "17-7",
+          "ebb": "17-8",
           "opponent": "12-14"
         },
         {
           "label": "Corsi 5v5 %",
           "key": "corsi_5v5_pct",
           "kind": "percent",
-          "ebb": 57.217,
+          "ebb": 56.719,
           "opponent": 50.349
         },
         {
           "label": "Corsi / Spiel",
           "key": "corsi_per_game",
           "kind": "decimal",
-          "ebb": 60.62,
+          "ebb": 60.28,
           "opponent": 57.62
         },
         {
           "label": "SOG / Spiel",
           "key": "sog_per_game",
           "kind": "decimal",
-          "ebb": 33.46,
+          "ebb": 33.24,
           "opponent": 30.19
         },
         {
           "label": "Slot Attempts / Spiel",
           "key": "slot_per_game",
           "kind": "decimal",
-          "ebb": 17.04,
+          "ebb": 16.76,
           "opponent": 16.88
         },
         {
           "label": "Tore / Spiel",
           "key": "goals_per_game",
           "kind": "decimal",
-          "ebb": 3.62,
+          "ebb": 3.56,
           "opponent": 3.08
         },
         {
           "label": "Gegentore / Spiel",
           "key": "goals_against_per_game",
           "kind": "decimal",
-          "ebb": 2.17,
+          "ebb": 2.28,
           "opponent": 3.38
         },
         {
           "label": "PDO 5v5",
           "key": "pdo_5v5",
           "kind": "decimal",
-          "ebb": 103.553,
+          "ebb": 103.271,
           "opponent": 98.666
         },
         {
           "label": "Zeit in Führung / Spiel",
           "key": "time_leading_per_game_s",
           "kind": "time",
-          "ebb": 1656,
+          "ebb": 1590,
           "opponent": 1153
         }
       ],
@@ -1731,39 +1728,39 @@
             "value": 7.962,
             "context": "meiste Slot Shots bei 5v5",
             "shared_rank": false,
-            "comparison_value": 7.917,
+            "comparison_value": 7.8,
             "comparison_rank": 2,
             "comparison_shared_rank": false
+          },
+          {
+            "key": "pk_situations_per_game",
+            "label": "Unterzahlsituationen / Spiel",
+            "category": "Special Teams",
+            "tier": "top3",
+            "rank": 2,
+            "league_size": 14,
+            "kind": "decimal",
+            "value": 2.962,
+            "context": "wenigste rekonstruierte Unterzahlsituationen",
+            "shared_rank": false,
+            "comparison_value": 3.0,
+            "comparison_rank": 3,
+            "comparison_shared_rank": true
           },
           {
             "key": "slot_sog_for_per_game",
             "label": "Slot Shots / Spiel",
             "category": "Slot Shots",
             "tier": "top3",
-            "rank": 1,
+            "rank": 2,
             "league_size": 14,
             "kind": "decimal",
             "value": 11.385,
             "context": "meiste Schüsse aufs Tor aus dem Slot",
             "shared_rank": false,
-            "comparison_value": 11.083,
+            "comparison_value": 10.88,
             "comparison_rank": 4,
             "comparison_shared_rank": false
-          },
-          {
-            "key": "defense_goals_per_game",
-            "label": "Verteidiger-Tore / Spiel",
-            "category": "Scoring",
-            "tier": "bottom3",
-            "rank": 12,
-            "league_size": 14,
-            "kind": "decimal",
-            "value": 0.346,
-            "context": "wenigste Tore durch Verteidiger",
-            "shared_rank": false,
-            "comparison_value": 0.375,
-            "comparison_rank": 8,
-            "comparison_shared_rank": true
           },
           {
             "key": "save_pct_5v5",
@@ -1776,7 +1773,22 @@
             "value": 89.916,
             "context": "niedrigste Team-Fangquote bei 5v5",
             "shared_rank": false,
-            "comparison_value": 92.982,
+            "comparison_value": 92.754,
+            "comparison_rank": 1,
+            "comparison_shared_rank": false
+          },
+          {
+            "key": "goals_against_per_game",
+            "label": "Gegentore / Spiel",
+            "category": "Defensive",
+            "tier": "bottom3",
+            "rank": 13,
+            "league_size": 14,
+            "kind": "decimal",
+            "value": 3.385,
+            "context": "meiste Gegentore pro Spiel",
+            "shared_rank": false,
+            "comparison_value": 2.28,
             "comparison_rank": 1,
             "comparison_shared_rank": false
           },
@@ -1791,7 +1803,7 @@
             "value": 11.0,
             "context": "meiste zugelassene 5v5-Slotversuche",
             "shared_rank": false,
-            "comparison_value": 9.333,
+            "comparison_value": 9.52,
             "comparison_rank": 4,
             "comparison_shared_rank": false
           },
@@ -1806,23 +1818,23 @@
             "value": 7.731,
             "context": "meiste zugelassene 5v5-Slot Shots",
             "shared_rank": false,
-            "comparison_value": 6.375,
-            "comparison_rank": 5,
+            "comparison_value": 6.56,
+            "comparison_rank": 6,
             "comparison_shared_rank": false
           },
           {
-            "key": "goals_against_per_game",
-            "label": "Gegentore / Spiel",
-            "category": "Defensive",
+            "key": "slot_sog_against_per_game",
+            "label": "Gegner-Slot Shots / Spiel",
+            "category": "Slot Shots",
             "tier": "bottom3",
-            "rank": 14,
+            "rank": 13,
             "league_size": 14,
             "kind": "decimal",
-            "value": 3.385,
-            "context": "meiste Gegentore pro Spiel",
+            "value": 10.385,
+            "context": "meiste zugelassene Slot Shots",
             "shared_rank": false,
-            "comparison_value": 2.167,
-            "comparison_rank": 1,
+            "comparison_value": 9.56,
+            "comparison_rank": 8,
             "comparison_shared_rank": false
           }
         ],
@@ -1833,47 +1845,62 @@
       },
       "del_insight": {
         "available": true,
-        "snapshot_at": "2026-12-11T19:54:50Z",
+        "snapshot_at": "2026-12-12T18:39:23Z",
         "rows": [
           {
             "label": "Pässe",
-            "ebb": "6611 / 7992",
+            "ebb": "6810 / 8236",
             "opponent": null,
             "kind": "text"
           },
           {
             "label": "Passquote",
-            "ebb": 82.72,
+            "ebb": 82.69,
             "opponent": null,
             "kind": "percent"
           },
           {
             "label": "Puck Contests",
-            "ebb": "2682 / 5007",
+            "ebb": "2787 / 5222",
             "opponent": null,
             "kind": "text"
           },
           {
             "label": "PCW%",
-            "ebb": 53.57,
+            "ebb": 53.37,
             "opponent": null,
             "kind": "percent"
           },
           {
             "label": "xG Summe",
-            "ebb": 84.03,
+            "ebb": 86.84,
             "opponent": null,
             "kind": "decimal2"
           },
           {
             "label": "xG / Spiel",
-            "ebb": 3.5,
+            "ebb": 3.47,
             "opponent": null,
             "kind": "decimal2"
           }
         ]
       },
       "ebb_recent": [
+        {
+          "match_id": 4564,
+          "match_date": "2026-12-11",
+          "opponent_team_id": 12,
+          "opponent_shortcut": "RBM",
+          "opponent_name": "EHC Red Bull München",
+          "home_road": "visitor",
+          "goals_for": 2,
+          "goals_against": 5,
+          "corsi_5v5_pct": 46.939,
+          "slot_attempts_for": 10,
+          "pdo_5v5": 97.98,
+          "result": "2:5",
+          "outcome": "L"
+        },
         {
           "match_id": 4558,
           "match_date": "2026-12-09",
@@ -1932,21 +1959,6 @@
           "slot_attempts_for": 20,
           "pdo_5v5": 97.037,
           "result": "2:1",
-          "outcome": "W"
-        },
-        {
-          "match_id": 4527,
-          "match_date": "2026-11-27",
-          "opponent_team_id": 13,
-          "opponent_shortcut": "AEV",
-          "opponent_name": "Augsburger Panther",
-          "home_road": "visitor",
-          "goals_for": 6,
-          "goals_against": 2,
-          "corsi_5v5_pct": 54.286,
-          "slot_attempts_for": 14,
-          "pdo_5v5": 106.731,
-          "result": "6:2",
           "outcome": "W"
         }
       ],
@@ -2177,7 +2189,7 @@
           "sa_5v5": 418,
           "ga_5v5": 36,
           "save_pct_5v5": 91.4,
-          "gsaa_5v5": 2.2,
+          "gsaa_5v5": 2.3,
           "slot_sa_5v5": 134,
           "slot_save_pct_5v5": 85.1,
           "last5_games": 5,
@@ -2198,7 +2210,7 @@
           "sa_5v5": 177,
           "ga_5v5": 24,
           "save_pct_5v5": 86.4,
-          "gsaa_5v5": -7.82,
+          "gsaa_5v5": -7.78,
           "slot_sa_5v5": 67,
           "slot_save_pct_5v5": 73.1,
           "last5_games": 5,

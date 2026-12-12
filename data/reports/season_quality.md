@@ -1,36 +1,36 @@
 # DEL 2026/27 data quality
 
-Generated: 2026-12-11T19:54:41Z
+Generated: 2026-12-12T18:39:13Z
 
 ## Totals
 
-- Matches: 170
-- Shots: 18302
-- Shifts: 130246
-- Faceoffs: 9822
-- Events: 4269
-- Player game stats: 8955
-- Team game stats: 340
+- Matches: 176
+- Shots: 18934
+- Shifts: 134946
+- Faceoffs: 10179
+- Events: 4417
+- Player game stats: 9283
+- Team game stats: 352
 - Unclassified shot zones: 0
 - Reconstructed goal shots: 6
 
 ## On-ice quality
 
-- Exact: 18107
-- Boundary adjusted: 99
-- Low confidence: 92
+- Exact: 18734
+- Boundary adjusted: 103
+- Low confidence: 93
 
 ## D-zone faceoff sequences
 
-- D-zone faceoff -> shot <=10s: 187
-- Won D-zone faceoff -> shot <=10s: 145
+- D-zone faceoff -> shot <=10s: 195
+- Won D-zone faceoff -> shot <=10s: 150
 
 ## Cross-source integrity
 
 - Hard failures: 0
-- Warnings: 235
-- Goal events checked: 1009
-- Goal shots checked: 993
+- Warnings: 239
+- Goal events checked: 1048
+- Goal shots checked: 1031
 
 ### Warnings
 
@@ -84,7 +84,7 @@ Generated: 2026-12-11T19:54:41Z
 - reconstructed_goal_shot: match 4438 · official goal event was missing from the DEL shot feed and was reconstructed without coordinates
 - goal_balance_attendant_disagreement: match 4443 · EQ goal has 6v5 attendants; possible delayed penalty/extra attacker
 - goal_balance_attendant_disagreement: match 4444 · EQ goal has 6v5 attendants; possible delayed penalty/extra attacker
-- … 185 more
+- … 189 more
 
 ## Per match
 
@@ -260,3 +260,9 @@ Generated: 2026-12-11T19:54:41Z
 | 4558 | 2026-12-09 | Eisbären Berlin – Iserlohn Roosters | 112 | 60 | 807 | 0 | 0 |
 | 4559 | 2026-12-09 | Adler Mannheim – EHC Red Bull München | 122 | 48 | 775 | 1 | 0 |
 | 4560 | 2026-12-10 | Nürnberg Ice Tigers – ERC Ingolstadt | 111 | 49 | 716 | 0 | 0 |
+| 4561 | 2026-12-11 | Kölner Haie – Augsburger Panther | 108 | 67 | 808 | 0 | 0 |
+| 4562 | 2026-12-11 | Krefeld Pinguine – Löwen Frankfurt | 93 | 46 | 748 | 1 | 0 |
+| 4563 | 2026-12-11 | Iserlohn Roosters – Pinguins Bremerhaven | 89 | 59 | 790 | 1 | 0 |
+| 4564 | 2026-12-11 | EHC Red Bull München – Eisbären Berlin | 117 | 65 | 798 | 1 | 0 |
+| 4565 | 2026-12-11 | Schwenninger Wild Wings – Adler Mannheim | 117 | 68 | 808 | 1 | 1 |
+| 4566 | 2026-12-11 | Grizzlys Wolfsburg – Straubing Tigers | 108 | 52 | 748 | 0 | 0 |
