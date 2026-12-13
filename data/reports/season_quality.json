@@ -1,38 +1,38 @@
 {
   "season": 2026,
   "game_type": 1,
-  "generated_at_utc": "2026-12-12T18:39:13Z",
+  "generated_at_utc": "2026-12-13T18:08:01Z",
   "totals": {
-    "matches": 176,
-    "player_match_rows": 7262,
-    "shifts": 134946,
-    "shots": 18934,
-    "faceoffs": 10179,
-    "events": 4417,
-    "player_game_stats": 9283,
-    "team_game_stats": 352,
+    "matches": 181,
+    "player_match_rows": 7465,
+    "shifts": 138831,
+    "shots": 19449,
+    "faceoffs": 10461,
+    "events": 4536,
+    "player_game_stats": 9559,
+    "team_game_stats": 362,
     "unclassified_shots": 0,
-    "reconstructed_goal_shots": 6
+    "reconstructed_goal_shots": 7
   },
   "on_ice_quality": {
-    "boundary_adjusted": 103,
+    "boundary_adjusted": 105,
     "event_special": 4,
-    "exact": 18734,
-    "low_confidence": 93
+    "exact": 19246,
+    "low_confidence": 94
   },
   "manpower": {
-    "5v5": 13886,
-    "5v4": 2995,
-    "4v5": 706,
-    "6v5": 449,
-    "4v4": 187,
+    "5v5": 14281,
+    "5v4": 3069,
+    "4v5": 725,
+    "6v5": 466,
+    "4v4": 188,
     "3v3": 179,
-    "5v3": 127,
-    "5v6": 102,
+    "5v3": 128,
+    "5v6": 107,
+    "4v3": 72,
     "6v4": 72,
-    "4v3": 71,
     "0v0": 54,
-    "3v5": 34,
+    "3v5": 35,
     "3v4": 14,
     "4v6": 9,
     "7v5": 5,
@@ -60,13 +60,14 @@
     "6v7": 1,
     "6v8": 1,
     "7v6": 1,
+    "8v5": 1,
     "8v8": 1,
     "9v5": 1,
     "9v6": 1,
     "9v7": 1
   },
-  "dzone_faceoff_to_shot_10s": 195,
-  "dzone_faceoff_win_to_shot_10s": 150,
+  "dzone_faceoff_to_shot_10s": 206,
+  "dzone_faceoff_win_to_shot_10s": 159,
   "per_match": [
     {
       "match_id": 4389,
@@ -2003,18 +2004,73 @@
       "shifts": 748,
       "boundary_adjusted": 0,
       "low_confidence": 0
+    },
+    {
+      "match_id": 4567,
+      "match_date": "2026-12-13",
+      "home_team_name": "Eisbären Berlin",
+      "away_team_name": "Krefeld Pinguine",
+      "shots": 96,
+      "faceoffs": 51,
+      "shifts": 742,
+      "boundary_adjusted": 1,
+      "low_confidence": 0
+    },
+    {
+      "match_id": 4568,
+      "match_date": "2026-12-13",
+      "home_team_name": "Löwen Frankfurt",
+      "away_team_name": "EHC Red Bull München",
+      "shots": 99,
+      "faceoffs": 57,
+      "shifts": 756,
+      "boundary_adjusted": 0,
+      "low_confidence": 0
+    },
+    {
+      "match_id": 4570,
+      "match_date": "2026-12-13",
+      "home_team_name": "Pinguins Bremerhaven",
+      "away_team_name": "Kölner Haie",
+      "shots": 95,
+      "faceoffs": 51,
+      "shifts": 810,
+      "boundary_adjusted": 0,
+      "low_confidence": 1
+    },
+    {
+      "match_id": 4571,
+      "match_date": "2026-12-13",
+      "home_team_name": "ERC Ingolstadt",
+      "away_team_name": "Grizzlys Wolfsburg",
+      "shots": 115,
+      "faceoffs": 59,
+      "shifts": 779,
+      "boundary_adjusted": 1,
+      "low_confidence": 0
+    },
+    {
+      "match_id": 4572,
+      "match_date": "2026-12-13",
+      "home_team_name": "Straubing Tigers",
+      "away_team_name": "Schwenninger Wild Wings",
+      "shots": 110,
+      "faceoffs": 64,
+      "shifts": 798,
+      "boundary_adjusted": 0,
+      "low_confidence": 0
     }
   ],
   "integrity": {
     "checks": {
-      "team_game_matches": 176,
-      "matches": 176,
-      "team_game_rows": 352,
-      "goal_events": 1048,
-      "goal_shots": 1031,
-      "player_game_rows": 9283,
+      "team_game_matches": 181,
+      "matches": 181,
+      "team_game_rows": 362,
+      "goal_events": 1071,
+      "goal_shots": 1054,
+      "player_game_rows": 9559,
       "hard_failures": 0,
-      "warnings": 239
+      "warnings": 244
     },
     "hard_failures": [],
     "warnings": [
@@ -2951,6 +3007,25 @@
         "team_id": 15,
         "details": {
           "time_s": 3447
+        }
+      },
+      {
+        "code": "goal_balance_attendant_disagreement",
+        "message": "EQ goal has 6v5 attendants; possible delayed penalty/extra attacker",
+        "match_id": 4567,
+        "team_id": 5,
+        "details": {
+          "time_s": 3561
+        }
+      },
+      {
+        "code": "reconstructed_goal_shot",
+        "message": "official goal event was missing from the DEL shot feed and was reconstructed without coordinates",
+        "match_id": 4572,
+        "team_id": 6,
+        "details": {
+          "event_time_s": 1389,
+          "shot_id": -28749
         }
       },
       {
@@ -4652,6 +4727,22 @@
         }
       },
       {
+        "code": "implausible_manpower",
+        "message": "1 shot(s) have incomplete/overlapping shift context",
+        "match_id": 4570,
+        "details": {
+          "shots": 1,
+          "for_range": [
+            8,
+            8
+          ],
+          "against_range": [
+            5,
+            5
+          ]
+        }
+      },
+      {
         "code": "player_attempts_vs_shots",
         "message": "sum of player shot attempts differs from raw shot-feed attempts",
         "match_id": 4433,
@@ -4752,6 +4843,26 @@
         }
       },
       {
+        "code": "player_attempts_vs_shots",
+        "message": "sum of player shot attempts differs from raw shot-feed attempts",
+        "match_id": 4572,
+        "team_id": 6,
+        "details": {
+          "player_attempts": 59,
+          "shot_feed_attempts": 60
+        }
+      },
+      {
+        "code": "player_sog_vs_shots",
+        "message": "sum of player SOG differs from raw shot-feed SOG",
+        "match_id": 4572,
+        "team_id": 6,
+        "details": {
+          "player_sog": 33,
+          "shot_feed_sog": 34
+        }
+      },
+      {
         "code": "player_faceoffs_vs_feed",
         "message": "player faceoff totals differ from raw faceoff feed",
         "match_id": 4486,
@@ -4767,9 +4878,9 @@
   },
   "pipeline": {
     "schedule_matches": 364,
-    "completed_matches": 179,
+    "completed_matches": 185,
     "failed_downloads": 0,
-    "failed_imports": 3,
+    "failed_imports": 4,
     "import_errors": [
       {
         "match_id": 4424,
@@ -4781,6 +4892,10 @@
       },
       {
         "match_id": 4487,
+        "error": "raw data incomplete"
+      },
+      {
+        "match_id": 4569,
         "error": "raw data incomplete"
       }
     ]

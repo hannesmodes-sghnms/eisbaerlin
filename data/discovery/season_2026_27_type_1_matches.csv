@@ -178,13 +178,13 @@ match_id,start_date,status,home_team_id,home_team_name,away_team_id,away_team_na
 4564,2026-12-11 19:30:00,AFTER_MATCH,12,EHC Red Bull München,3,Eisbären Berlin,league-team-matches/2026/1/12.json|league-team-matches/2026/1/3.json
 4565,2026-12-11 19:30:00,AFTER_MATCH,15,Schwenninger Wild Wings,2,Adler Mannheim,league-team-matches/2026/1/15.json|league-team-matches/2026/1/2.json
 4566,2026-12-11 19:30:00,AFTER_MATCH,8,Grizzlys Wolfsburg,6,Straubing Tigers,league-team-matches/2026/1/6.json|league-team-matches/2026/1/8.json
-4567,2026-12-13 14:00:00,BEFORE_MATCH,3,Eisbären Berlin,5,Krefeld Pinguine,league-team-matches/2026/1/3.json|league-team-matches/2026/1/5.json
-4570,2026-12-13 14:00:00,BEFORE_MATCH,9,Pinguins Bremerhaven,11,Kölner Haie,league-team-matches/2026/1/11.json|league-team-matches/2026/1/9.json
-4571,2026-12-13 14:00:00,BEFORE_MATCH,1,ERC Ingolstadt,8,Grizzlys Wolfsburg,league-team-matches/2026/1/1.json|league-team-matches/2026/1/8.json
-4568,2026-12-13 16:30:00,BEFORE_MATCH,44,Löwen Frankfurt,12,EHC Red Bull München,league-team-matches/2026/1/12.json|league-team-matches/2026/1/44.json
-4569,2026-12-13 16:30:00,BEFORE_MATCH,2,Adler Mannheim,14,Nürnberg Ice Tigers,league-team-matches/2026/1/14.json|league-team-matches/2026/1/2.json
-4572,2026-12-13 16:30:00,BEFORE_MATCH,6,Straubing Tigers,15,Schwenninger Wild Wings,league-team-matches/2026/1/15.json|league-team-matches/2026/1/6.json
-4573,2026-12-13 19:00:00,BEFORE_MATCH,13,Augsburger Panther,7,Iserlohn Roosters,league-team-matches/2026/1/13.json|league-team-matches/2026/1/7.json
+4567,2026-12-13 14:00:00,AFTER_MATCH,3,Eisbären Berlin,5,Krefeld Pinguine,league-team-matches/2026/1/3.json|league-team-matches/2026/1/5.json
+4570,2026-12-13 14:00:00,AFTER_MATCH,9,Pinguins Bremerhaven,11,Kölner Haie,league-team-matches/2026/1/11.json|league-team-matches/2026/1/9.json
+4571,2026-12-13 14:00:00,AFTER_MATCH,1,ERC Ingolstadt,8,Grizzlys Wolfsburg,league-team-matches/2026/1/1.json|league-team-matches/2026/1/8.json
+4568,2026-12-13 16:30:00,AFTER_MATCH,44,Löwen Frankfurt,12,EHC Red Bull München,league-team-matches/2026/1/12.json|league-team-matches/2026/1/44.json
+4569,2026-12-13 16:30:00,AFTER_MATCH,2,Adler Mannheim,14,Nürnberg Ice Tigers,league-team-matches/2026/1/14.json|league-team-matches/2026/1/2.json
+4572,2026-12-13 16:30:00,AFTER_MATCH,6,Straubing Tigers,15,Schwenninger Wild Wings,league-team-matches/2026/1/15.json|league-team-matches/2026/1/6.json
+4573,2026-12-13 19:00:00,LIVE,13,Augsburger Panther,7,Iserlohn Roosters,league-team-matches/2026/1/13.json|league-team-matches/2026/1/7.json
 4574,2026-12-17 19:30:00,BEFORE_MATCH,1,ERC Ingolstadt,11,Kölner Haie,league-team-matches/2026/1/1.json|league-team-matches/2026/1/11.json
 4575,2026-12-18 19:30:00,BEFORE_MATCH,13,Augsburger Panther,5,Krefeld Pinguine,league-team-matches/2026/1/13.json|league-team-matches/2026/1/5.json
 4576,2026-12-18 19:30:00,BEFORE_MATCH,3,Eisbären Berlin,14,Nürnberg Ice Tigers,league-team-matches/2026/1/14.json|league-team-matches/2026/1/3.json

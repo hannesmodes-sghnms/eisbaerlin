@@ -2365,7 +2365,7 @@
     {
       "match_id": 4567,
       "start_date": "2026-12-13 14:00:00",
-      "status": "BEFORE_MATCH",
+      "status": "AFTER_MATCH",
       "home_team_id": 3,
       "home_team_name": "Eisbären Berlin",
       "away_team_id": 5,
@@ -2378,7 +2378,7 @@
     {
       "match_id": 4570,
       "start_date": "2026-12-13 14:00:00",
-      "status": "BEFORE_MATCH",
+      "status": "AFTER_MATCH",
       "home_team_id": 9,
       "home_team_name": "Pinguins Bremerhaven",
       "away_team_id": 11,
@@ -2391,7 +2391,7 @@
     {
       "match_id": 4571,
       "start_date": "2026-12-13 14:00:00",
-      "status": "BEFORE_MATCH",
+      "status": "AFTER_MATCH",
       "home_team_id": 1,
       "home_team_name": "ERC Ingolstadt",
       "away_team_id": 8,
@@ -2404,7 +2404,7 @@
     {
       "match_id": 4568,
       "start_date": "2026-12-13 16:30:00",
-      "status": "BEFORE_MATCH",
+      "status": "AFTER_MATCH",
       "home_team_id": 44,
       "home_team_name": "Löwen Frankfurt",
       "away_team_id": 12,
@@ -2417,7 +2417,7 @@
     {
       "match_id": 4569,
       "start_date": "2026-12-13 16:30:00",
-      "status": "BEFORE_MATCH",
+      "status": "AFTER_MATCH",
       "home_team_id": 2,
       "home_team_name": "Adler Mannheim",
       "away_team_id": 14,
@@ -2430,7 +2430,7 @@
     {
       "match_id": 4572,
       "start_date": "2026-12-13 16:30:00",
-      "status": "BEFORE_MATCH",
+      "status": "AFTER_MATCH",
       "home_team_id": 6,
       "home_team_name": "Straubing Tigers",
       "away_team_id": 15,
@@ -2443,7 +2443,7 @@
     {
       "match_id": 4573,
       "start_date": "2026-12-13 19:00:00",
-      "status": "BEFORE_MATCH",
+      "status": "LIVE",
       "home_team_id": 13,
       "home_team_name": "Augsburger Panther",
       "away_team_id": 7,

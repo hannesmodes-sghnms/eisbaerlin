@@ -1,36 +1,36 @@
 # DEL 2026/27 data quality
 
-Generated: 2026-12-12T18:39:13Z
+Generated: 2026-12-13T18:08:01Z
 
 ## Totals
 
-- Matches: 176
-- Shots: 18934
-- Shifts: 134946
-- Faceoffs: 10179
-- Events: 4417
-- Player game stats: 9283
-- Team game stats: 352
+- Matches: 181
+- Shots: 19449
+- Shifts: 138831
+- Faceoffs: 10461
+- Events: 4536
+- Player game stats: 9559
+- Team game stats: 362
 - Unclassified shot zones: 0
-- Reconstructed goal shots: 6
+- Reconstructed goal shots: 7
 
 ## On-ice quality
 
-- Exact: 18734
-- Boundary adjusted: 103
-- Low confidence: 93
+- Exact: 19246
+- Boundary adjusted: 105
+- Low confidence: 94
 
 ## D-zone faceoff sequences
 
-- D-zone faceoff -> shot <=10s: 195
-- Won D-zone faceoff -> shot <=10s: 150
+- D-zone faceoff -> shot <=10s: 206
+- Won D-zone faceoff -> shot <=10s: 159
 
 ## Cross-source integrity
 
 - Hard failures: 0
-- Warnings: 239
-- Goal events checked: 1048
-- Goal shots checked: 1031
+- Warnings: 244
+- Goal events checked: 1071
+- Goal shots checked: 1054
 
 ### Warnings
 
@@ -84,7 +84,7 @@ Generated: 2026-12-12T18:39:13Z
 - reconstructed_goal_shot: match 4438 · official goal event was missing from the DEL shot feed and was reconstructed without coordinates
 - goal_balance_attendant_disagreement: match 4443 · EQ goal has 6v5 attendants; possible delayed penalty/extra attacker
 - goal_balance_attendant_disagreement: match 4444 · EQ goal has 6v5 attendants; possible delayed penalty/extra attacker
-- … 189 more
+- … 194 more
 
 ## Per match
 
@@ -266,3 +266,8 @@ Generated: 2026-12-12T18:39:13Z
 | 4564 | 2026-12-11 | EHC Red Bull München – Eisbären Berlin | 117 | 65 | 798 | 1 | 0 |
 | 4565 | 2026-12-11 | Schwenninger Wild Wings – Adler Mannheim | 117 | 68 | 808 | 1 | 1 |
 | 4566 | 2026-12-11 | Grizzlys Wolfsburg – Straubing Tigers | 108 | 52 | 748 | 0 | 0 |
+| 4567 | 2026-12-13 | Eisbären Berlin – Krefeld Pinguine | 96 | 51 | 742 | 1 | 0 |
+| 4568 | 2026-12-13 | Löwen Frankfurt – EHC Red Bull München | 99 | 57 | 756 | 0 | 0 |
+| 4570 | 2026-12-13 | Pinguins Bremerhaven – Kölner Haie | 95 | 51 | 810 | 0 | 1 |
+| 4571 | 2026-12-13 | ERC Ingolstadt – Grizzlys Wolfsburg | 115 | 59 | 779 | 1 | 0 |
+| 4572 | 2026-12-13 | Straubing Tigers – Schwenninger Wild Wings | 110 | 64 | 798 | 0 | 0 |
