@@ -2443,7 +2443,7 @@
     {
       "match_id": 4573,
       "start_date": "2026-12-13 19:00:00",
-      "status": "LIVE",
+      "status": "AFTER_MATCH",
       "home_team_id": 13,
       "home_team_name": "Augsburger Panther",
       "away_team_id": 7,

@@ -11,7 +11,9 @@
     "period_events": [
       "matches/4569/period-events.json"
     ],
-    "shifts": [],
+    "shifts": [
+      "matches/4569/shiftsSC.json"
+    ],
     "faceoffs": [
       "matches/4569/faceoffs.json"
     ],
@@ -31,6 +33,7 @@
     "matches/4569/game-header.json",
     "matches/4569/period-events.json",
     "matches/4569/roster.json",
+    "matches/4569/shiftsSC.json",
     "matches/4569/team-stats/14.json",
     "matches/4569/team-stats/2.json",
     "matches/4569/top-goalies.json",

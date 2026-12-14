@@ -1,38 +1,38 @@
 {
   "season": 2026,
   "game_type": 1,
-  "generated_at_utc": "2026-12-13T18:08:01Z",
+  "generated_at_utc": "2026-12-14T19:47:00Z",
   "totals": {
-    "matches": 181,
-    "player_match_rows": 7465,
-    "shifts": 138831,
-    "shots": 19449,
-    "faceoffs": 10461,
-    "events": 4536,
-    "player_game_stats": 9559,
-    "team_game_stats": 362,
+    "matches": 183,
+    "player_match_rows": 7546,
+    "shifts": 140368,
+    "shots": 19695,
+    "faceoffs": 10583,
+    "events": 4590,
+    "player_game_stats": 9664,
+    "team_game_stats": 366,
     "unclassified_shots": 0,
-    "reconstructed_goal_shots": 7
+    "reconstructed_goal_shots": 6
   },
   "on_ice_quality": {
-    "boundary_adjusted": 105,
+    "boundary_adjusted": 106,
     "event_special": 4,
-    "exact": 19246,
+    "exact": 19491,
     "low_confidence": 94
   },
   "manpower": {
-    "5v5": 14281,
-    "5v4": 3069,
-    "4v5": 725,
-    "6v5": 466,
+    "5v5": 14463,
+    "5v4": 3108,
+    "4v5": 733,
+    "6v5": 478,
     "4v4": 188,
-    "3v3": 179,
+    "3v3": 180,
     "5v3": 128,
-    "5v6": 107,
+    "5v6": 110,
     "4v3": 72,
     "6v4": 72,
     "0v0": 54,
-    "3v5": 35,
+    "3v5": 36,
     "3v4": 14,
     "4v6": 9,
     "7v5": 5,
@@ -66,8 +66,8 @@
     "9v6": 1,
     "9v7": 1
   },
-  "dzone_faceoff_to_shot_10s": 206,
-  "dzone_faceoff_win_to_shot_10s": 159,
+  "dzone_faceoff_to_shot_10s": 210,
+  "dzone_faceoff_win_to_shot_10s": 161,
   "per_match": [
     {
       "match_id": 4389,
@@ -2028,6 +2028,17 @@
       "low_confidence": 0
     },
     {
+      "match_id": 4569,
+      "match_date": "2026-12-13",
+      "home_team_name": "Adler Mannheim",
+      "away_team_name": "Nürnberg Ice Tigers",
+      "shots": 128,
+      "faceoffs": 57,
+      "shifts": 729,
+      "boundary_adjusted": 0,
+      "low_confidence": 0
+    },
+    {
       "match_id": 4570,
       "match_date": "2026-12-13",
       "home_team_name": "Pinguins Bremerhaven",
@@ -2054,23 +2065,34 @@
       "match_date": "2026-12-13",
       "home_team_name": "Straubing Tigers",
       "away_team_name": "Schwenninger Wild Wings",
-      "shots": 110,
+      "shots": 109,
       "faceoffs": 64,
       "shifts": 798,
       "boundary_adjusted": 0,
+      "low_confidence": 0
+    },
+    {
+      "match_id": 4573,
+      "match_date": "2026-12-13",
+      "home_team_name": "Augsburger Panther",
+      "away_team_name": "Iserlohn Roosters",
+      "shots": 119,
+      "faceoffs": 65,
+      "shifts": 808,
+      "boundary_adjusted": 1,
       "low_confidence": 0
     }
   ],
   "integrity": {
     "checks": {
-      "team_game_matches": 181,
-      "matches": 181,
-      "team_game_rows": 362,
-      "goal_events": 1071,
-      "goal_shots": 1054,
-      "player_game_rows": 9559,
+      "team_game_matches": 183,
+      "matches": 183,
+      "team_game_rows": 366,
+      "goal_events": 1085,
+      "goal_shots": 1068,
+      "player_game_rows": 9664,
       "hard_failures": 0,
-      "warnings": 244
+      "warnings": 241
     },
     "hard_failures": [],
     "warnings": [
@@ -3016,16 +3038,6 @@
         "team_id": 5,
         "details": {
           "time_s": 3561
-        }
-      },
-      {
-        "code": "reconstructed_goal_shot",
-        "message": "official goal event was missing from the DEL shot feed and was reconstructed without coordinates",
-        "match_id": 4572,
-        "team_id": 6,
-        "details": {
-          "event_time_s": 1389,
-          "shot_id": -28749
         }
       },
       {
@@ -4843,26 +4855,6 @@
         }
       },
       {
-        "code": "player_attempts_vs_shots",
-        "message": "sum of player shot attempts differs from raw shot-feed attempts",
-        "match_id": 4572,
-        "team_id": 6,
-        "details": {
-          "player_attempts": 59,
-          "shot_feed_attempts": 60
-        }
-      },
-      {
-        "code": "player_sog_vs_shots",
-        "message": "sum of player SOG differs from raw shot-feed SOG",
-        "match_id": 4572,
-        "team_id": 6,
-        "details": {
-          "player_sog": 33,
-          "shot_feed_sog": 34
-        }
-      },
-      {
         "code": "player_faceoffs_vs_feed",
         "message": "player faceoff totals differ from raw faceoff feed",
         "match_id": 4486,
@@ -4878,9 +4870,9 @@
   },
   "pipeline": {
     "schedule_matches": 364,
-    "completed_matches": 185,
+    "completed_matches": 186,
     "failed_downloads": 0,
-    "failed_imports": 4,
+    "failed_imports": 3,
     "import_errors": [
       {
         "match_id": 4424,
@@ -4892,10 +4884,6 @@
       },
       {
         "match_id": 4487,
-        "error": "raw data incomplete"
-      },
-      {
-        "match_id": 4569,
         "error": "raw data incomplete"
       }
     ]
