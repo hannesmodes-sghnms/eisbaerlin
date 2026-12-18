@@ -1,37 +1,37 @@
 {
   "season": 2026,
   "game_type": 1,
-  "generated_at_utc": "2026-12-17T10:12:49Z",
+  "generated_at_utc": "2026-12-18T09:54:03Z",
   "totals": {
-    "matches": 183,
-    "player_match_rows": 7546,
-    "shifts": 140368,
-    "shots": 19695,
-    "faceoffs": 10583,
-    "events": 4590,
-    "player_game_stats": 9664,
-    "team_game_stats": 366,
+    "matches": 184,
+    "player_match_rows": 7585,
+    "shifts": 141182,
+    "shots": 19786,
+    "faceoffs": 10648,
+    "events": 4614,
+    "player_game_stats": 9720,
+    "team_game_stats": 368,
     "unclassified_shots": 0,
     "reconstructed_goal_shots": 6
   },
   "on_ice_quality": {
     "boundary_adjusted": 106,
     "event_special": 4,
-    "exact": 19491,
-    "low_confidence": 94
+    "exact": 19581,
+    "low_confidence": 95
   },
   "manpower": {
-    "5v5": 14463,
-    "5v4": 3108,
+    "5v5": 14540,
+    "5v4": 3120,
     "4v5": 733,
-    "6v5": 478,
+    "6v5": 479,
     "4v4": 188,
     "3v3": 180,
     "5v3": 128,
     "5v6": 110,
     "4v3": 72,
     "6v4": 72,
-    "0v0": 54,
+    "0v0": 55,
     "3v5": 36,
     "3v4": 14,
     "4v6": 9,
@@ -66,8 +66,8 @@
     "9v6": 1,
     "9v7": 1
   },
-  "dzone_faceoff_to_shot_10s": 210,
-  "dzone_faceoff_win_to_shot_10s": 161,
+  "dzone_faceoff_to_shot_10s": 211,
+  "dzone_faceoff_win_to_shot_10s": 162,
   "per_match": [
     {
       "match_id": 4389,
@@ -2081,18 +2081,29 @@
       "shifts": 808,
       "boundary_adjusted": 1,
       "low_confidence": 0
+    },
+    {
+      "match_id": 4574,
+      "match_date": "2026-12-17",
+      "home_team_name": "ERC Ingolstadt",
+      "away_team_name": "Kölner Haie",
+      "shots": 91,
+      "faceoffs": 65,
+      "shifts": 814,
+      "boundary_adjusted": 0,
+      "low_confidence": 1
     }
   ],
   "integrity": {
     "checks": {
-      "team_game_matches": 183,
-      "matches": 183,
-      "team_game_rows": 366,
-      "goal_events": 1085,
-      "goal_shots": 1068,
-      "player_game_rows": 9664,
+      "team_game_matches": 184,
+      "matches": 184,
+      "team_game_rows": 368,
+      "goal_events": 1092,
+      "goal_shots": 1075,
+      "player_game_rows": 9720,
       "hard_failures": 0,
-      "warnings": 241
+      "warnings": 243
     },
     "hard_failures": [],
     "warnings": [
@@ -3038,6 +3049,15 @@
         "team_id": 5,
         "details": {
           "time_s": 3561
+        }
+      },
+      {
+        "code": "goal_balance_attendant_disagreement",
+        "message": "EQ goal has 6v5 attendants; possible delayed penalty/extra attacker",
+        "match_id": 4574,
+        "team_id": 1,
+        "details": {
+          "time_s": 915
         }
       },
       {
@@ -4755,6 +4775,22 @@
         }
       },
       {
+        "code": "implausible_manpower",
+        "message": "1 shot(s) have incomplete/overlapping shift context",
+        "match_id": 4574,
+        "details": {
+          "shots": 1,
+          "for_range": [
+            0,
+            0
+          ],
+          "against_range": [
+            0,
+            0
+          ]
+        }
+      },
+      {
         "code": "player_attempts_vs_shots",
         "message": "sum of player shot attempts differs from raw shot-feed attempts",
         "match_id": 4433,
@@ -4870,7 +4906,7 @@
   },
   "pipeline": {
     "schedule_matches": 364,
-    "completed_matches": 186,
+    "completed_matches": 187,
     "failed_downloads": 0,
     "failed_imports": 3,
     "import_errors": [

@@ -1,36 +1,36 @@
 # DEL 2026/27 data quality
 
-Generated: 2026-12-17T10:12:49Z
+Generated: 2026-12-18T09:54:03Z
 
 ## Totals
 
-- Matches: 183
-- Shots: 19695
-- Shifts: 140368
-- Faceoffs: 10583
-- Events: 4590
-- Player game stats: 9664
-- Team game stats: 366
+- Matches: 184
+- Shots: 19786
+- Shifts: 141182
+- Faceoffs: 10648
+- Events: 4614
+- Player game stats: 9720
+- Team game stats: 368
 - Unclassified shot zones: 0
 - Reconstructed goal shots: 6
 
 ## On-ice quality
 
-- Exact: 19491
+- Exact: 19581
 - Boundary adjusted: 106
-- Low confidence: 94
+- Low confidence: 95
 
 ## D-zone faceoff sequences
 
-- D-zone faceoff -> shot <=10s: 210
-- Won D-zone faceoff -> shot <=10s: 161
+- D-zone faceoff -> shot <=10s: 211
+- Won D-zone faceoff -> shot <=10s: 162
 
 ## Cross-source integrity
 
 - Hard failures: 0
-- Warnings: 241
-- Goal events checked: 1085
-- Goal shots checked: 1068
+- Warnings: 243
+- Goal events checked: 1092
+- Goal shots checked: 1075
 
 ### Warnings
 
@@ -84,7 +84,7 @@ Generated: 2026-12-17T10:12:49Z
 - reconstructed_goal_shot: match 4438 · official goal event was missing from the DEL shot feed and was reconstructed without coordinates
 - goal_balance_attendant_disagreement: match 4443 · EQ goal has 6v5 attendants; possible delayed penalty/extra attacker
 - goal_balance_attendant_disagreement: match 4444 · EQ goal has 6v5 attendants; possible delayed penalty/extra attacker
-- … 191 more
+- … 193 more
 
 ## Per match
 
@@ -273,3 +273,4 @@ Generated: 2026-12-17T10:12:49Z
 | 4571 | 2026-12-13 | ERC Ingolstadt – Grizzlys Wolfsburg | 115 | 59 | 779 | 1 | 0 |
 | 4572 | 2026-12-13 | Straubing Tigers – Schwenninger Wild Wings | 109 | 64 | 798 | 0 | 0 |
 | 4573 | 2026-12-13 | Augsburger Panther – Iserlohn Roosters | 119 | 65 | 808 | 1 | 0 |
+| 4574 | 2026-12-17 | ERC Ingolstadt – Kölner Haie | 91 | 65 | 814 | 0 | 1 |
