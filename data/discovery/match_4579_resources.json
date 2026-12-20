@@ -1,0 +1,45 @@
+{
+  "match_id": 4579,
+  "match_prefix": "matches/4579/",
+  "resources": {
+    "game_header": [
+      "matches/4579/game-header.json"
+    ],
+    "roster": [
+      "matches/4579/roster.json"
+    ],
+    "period_events": [
+      "matches/4579/period-events.json"
+    ],
+    "shifts": [
+      "matches/4579/shiftsSC.json"
+    ],
+    "faceoffs": [
+      "matches/4579/faceoffs.json"
+    ],
+    "team_stats": [
+      "matches/4579/team-stats/6.json",
+      "matches/4579/team-stats/9.json"
+    ],
+    "goalies": [
+      "matches/4579/top-goalies.json"
+    ],
+    "other": [
+      "matches/4579/top-scorers.json"
+    ]
+  },
+  "all_keys": [
+    "matches/4579/faceoffs.json",
+    "matches/4579/game-header.json",
+    "matches/4579/period-events.json",
+    "matches/4579/roster.json",
+    "matches/4579/shiftsSC.json",
+    "matches/4579/team-stats/6.json",
+    "matches/4579/team-stats/9.json",
+    "matches/4579/top-goalies.json",
+    "matches/4579/top-scorers.json"
+  ],
+  "shot_key": "visualization/shots/4579.json",
+  "shot_url": "https://s3.eu-west-1.amazonaws.com/de.hokejovyzapis.cz/visualization/shots/4579.json",
+  "shot_exists": true
+}
