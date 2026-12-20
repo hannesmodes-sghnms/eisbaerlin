@@ -53,3 +53,15 @@ def test_internal_analytics_formula_errors_still_block_dataset():
     _, failures = evaluate_report(report, allow_incomplete=True)
 
     assert any("pdo_formula" in failure for failure in failures)
+
+
+def test_goal_feed_count_disagreement_is_nonblocking():
+    report = _report_with_integrity(warnings=[{
+        "code": "goal_feed_count_mismatch",
+        "message": "official goal events (4) != goal shots (5) for team",
+        "match_id": 4576,
+        "team_id": 3,
+    }])
+    warnings, failures = evaluate_report(report, allow_incomplete=True)
+    assert not failures
+    assert any("goal_feed_count_mismatch" in warning for warning in warnings)

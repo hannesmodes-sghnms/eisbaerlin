@@ -325,7 +325,9 @@ def audit_database(con: Any) -> dict[str, Any]:
             key=lambda row: (int(row.get("game_time_s") or 0), int(row.get("shot_id") or 0)),
         )
         if len(events) != len(shots):
-            hard.append(_issue(
+            # Upstream feeds can disagree; retain the warning and avoid
+            # pairing unequal goal lists. Internal reconciliation checks remain hard.
+            warnings.append(_issue(
                 "goal_feed_count_mismatch",
                 f"official goal events ({len(events)}) != goal shots ({len(shots)}) for team",
                 match_id=mid,
