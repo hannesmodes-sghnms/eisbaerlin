@@ -1,36 +1,36 @@
 # DEL 2026/27 data quality
 
-Generated: 2026-12-20T15:48:39Z
+Generated: 2026-12-21T10:58:26Z
 
 ## Totals
 
-- Matches: 193
-- Shots: 20767
-- Shifts: 148075
-- Faceoffs: 11126
-- Events: 4809
-- Player game stats: 10209
-- Team game stats: 386
+- Matches: 197
+- Shots: 21232
+- Shifts: 151124
+- Faceoffs: 11353
+- Events: 4921
+- Player game stats: 10424
+- Team game stats: 394
 - Unclassified shot zones: 0
 - Reconstructed goal shots: 6
 
 ## On-ice quality
 
-- Exact: 20554
-- Boundary adjusted: 109
-- Low confidence: 100
+- Exact: 21013
+- Boundary adjusted: 111
+- Low confidence: 104
 
 ## D-zone faceoff sequences
 
-- D-zone faceoff -> shot <=10s: 219
-- Won D-zone faceoff -> shot <=10s: 169
+- D-zone faceoff -> shot <=10s: 220
+- Won D-zone faceoff -> shot <=10s: 170
 
 ## Cross-source integrity
 
 - Hard failures: 0
-- Warnings: 251
-- Goal events checked: 1142
-- Goal shots checked: 1126
+- Warnings: 253
+- Goal events checked: 1165
+- Goal shots checked: 1148
 
 ### Warnings
 
@@ -84,7 +84,7 @@ Generated: 2026-12-20T15:48:39Z
 - reconstructed_goal_shot: match 4438 · official goal event was missing from the DEL shot feed and was reconstructed without coordinates
 - goal_balance_attendant_disagreement: match 4443 · EQ goal has 6v5 attendants; possible delayed penalty/extra attacker
 - goal_balance_attendant_disagreement: match 4444 · EQ goal has 6v5 attendants; possible delayed penalty/extra attacker
-- … 201 more
+- … 203 more
 
 ## Per match
 
@@ -282,4 +282,8 @@ Generated: 2026-12-20T15:48:39Z
 | 4580 | 2026-12-18 | Grizzlys Wolfsburg – Schwenninger Wild Wings | 98 | 52 | 737 | 1 | 0 |
 | 4581 | 2026-12-20 | Kölner Haie – Adler Mannheim | 105 | 58 | 800 | 1 | 0 |
 | 4582 | 2026-12-20 | Eisbären Berlin – ERC Ingolstadt | 106 | 54 | 795 | 0 | 2 |
-| 4584 | 2026-12-20 | Augsburger Panther – Pinguins Bremerhaven | 94 | 60 | 817 | 0 | 0 |
+| 4583 | 2026-12-20 | Nürnberg Ice Tigers – Straubing Tigers | 128 | 63 | 741 | 0 | 0 |
+| 4584 | 2026-12-20 | Augsburger Panther – Pinguins Bremerhaven | 95 | 60 | 817 | 0 | 0 |
+| 4585 | 2026-12-20 | EHC Red Bull München – Krefeld Pinguine | 109 | 51 | 728 | 0 | 2 |
+| 4586 | 2026-12-20 | Schwenninger Wild Wings – Iserlohn Roosters | 108 | 61 | 749 | 0 | 1 |
+| 4587 | 2026-12-20 | Löwen Frankfurt – Grizzlys Wolfsburg | 119 | 52 | 831 | 2 | 1 |
