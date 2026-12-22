@@ -1,11 +1,11 @@
 {
   "season": 2026,
   "game_type": 1,
-  "generated_at_utc": "2026-12-21T10:58:27Z",
+  "generated_at_utc": "2026-12-22T10:34:10Z",
   "schedule_matches": 364,
   "completed_matches": 200,
-  "refreshed_matches": 3,
-  "downloaded_matches": 7,
+  "refreshed_matches": 7,
+  "downloaded_matches": 3,
   "skipped_matches": 190,
   "failed_downloads": 0,
   "imported_matches": 197,
@@ -1979,7 +1979,7 @@
       "start_date": "2026-12-20 16:30:00",
       "home_team_name": "Nürnberg Ice Tigers",
       "away_team_name": "Straubing Tigers",
-      "action": "downloaded",
+      "action": "refreshed",
       "refresh": true,
       "downloaded_resources": 10,
       "error": null
@@ -1989,7 +1989,7 @@
       "start_date": "2026-12-20 16:30:00",
       "home_team_name": "EHC Red Bull München",
       "away_team_name": "Krefeld Pinguine",
-      "action": "downloaded",
+      "action": "refreshed",
       "refresh": true,
       "downloaded_resources": 10,
       "error": null
@@ -1999,7 +1999,7 @@
       "start_date": "2026-12-20 16:30:00",
       "home_team_name": "Schwenninger Wild Wings",
       "away_team_name": "Iserlohn Roosters",
-      "action": "downloaded",
+      "action": "refreshed",
       "refresh": true,
       "downloaded_resources": 10,
       "error": null
@@ -2009,7 +2009,7 @@
       "start_date": "2026-12-20 19:00:00",
       "home_team_name": "Löwen Frankfurt",
       "away_team_name": "Grizzlys Wolfsburg",
-      "action": "downloaded",
+      "action": "refreshed",
       "refresh": true,
       "downloaded_resources": 10,
       "error": null
