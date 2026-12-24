@@ -2638,7 +2638,7 @@
     {
       "match_id": 4588,
       "start_date": "2026-12-23 19:30:00",
-      "status": "BEFORE_MATCH",
+      "status": "AFTER_MATCH",
       "home_team_id": 11,
       "home_team_name": "Kölner Haie",
       "away_team_id": 13,
@@ -2651,7 +2651,7 @@
     {
       "match_id": 4589,
       "start_date": "2026-12-23 19:30:00",
-      "status": "BEFORE_MATCH",
+      "status": "AFTER_MATCH",
       "home_team_id": 14,
       "home_team_name": "Nürnberg Ice Tigers",
       "away_team_id": 44,
@@ -2664,7 +2664,7 @@
     {
       "match_id": 4590,
       "start_date": "2026-12-23 19:30:00",
-      "status": "BEFORE_MATCH",
+      "status": "AFTER_MATCH",
       "home_team_id": 5,
       "home_team_name": "Krefeld Pinguine",
       "away_team_id": 8,
@@ -2677,7 +2677,7 @@
     {
       "match_id": 4591,
       "start_date": "2026-12-23 19:30:00",
-      "status": "BEFORE_MATCH",
+      "status": "AFTER_MATCH",
       "home_team_id": 2,
       "home_team_name": "Adler Mannheim",
       "away_team_id": 6,
@@ -2690,7 +2690,7 @@
     {
       "match_id": 4592,
       "start_date": "2026-12-23 19:30:00",
-      "status": "BEFORE_MATCH",
+      "status": "AFTER_MATCH",
       "home_team_id": 9,
       "home_team_name": "Pinguins Bremerhaven",
       "away_team_id": 1,
@@ -2703,7 +2703,7 @@
     {
       "match_id": 4593,
       "start_date": "2026-12-23 19:30:00",
-      "status": "BEFORE_MATCH",
+      "status": "AFTER_MATCH",
       "home_team_id": 7,
       "home_team_name": "Iserlohn Roosters",
       "away_team_id": 3,
@@ -2716,7 +2716,7 @@
     {
       "match_id": 4594,
       "start_date": "2026-12-23 19:30:00",
-      "status": "BEFORE_MATCH",
+      "status": "AFTER_MATCH",
       "home_team_id": 12,
       "home_team_name": "EHC Red Bull München",
       "away_team_id": 15,

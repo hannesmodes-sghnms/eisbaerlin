@@ -1,15 +1,15 @@
 {
   "season": 2026,
   "game_type": 1,
-  "generated_at_utc": "2026-12-23T10:33:48Z",
+  "generated_at_utc": "2026-12-24T10:45:25Z",
   "schedule_matches": 364,
-  "completed_matches": 200,
+  "completed_matches": 207,
   "refreshed_matches": 0,
-  "downloaded_matches": 3,
+  "downloaded_matches": 10,
   "skipped_matches": 197,
   "failed_downloads": 0,
-  "imported_matches": 197,
-  "rebuilt_matches": 0,
+  "imported_matches": 204,
+  "rebuilt_matches": 7,
   "failed_imports": 3,
   "db_path": "data/del_2026_27.duckdb",
   "quality_report_path": "data/reports/season_quality.json",
@@ -2012,6 +2012,76 @@
       "action": "skipped",
       "refresh": false,
       "downloaded_resources": 0,
+      "error": null
+    },
+    {
+      "match_id": 4588,
+      "start_date": "2026-12-23 19:30:00",
+      "home_team_name": "Kölner Haie",
+      "away_team_name": "Augsburger Panther",
+      "action": "downloaded",
+      "refresh": true,
+      "downloaded_resources": 10,
+      "error": null
+    },
+    {
+      "match_id": 4589,
+      "start_date": "2026-12-23 19:30:00",
+      "home_team_name": "Nürnberg Ice Tigers",
+      "away_team_name": "Löwen Frankfurt",
+      "action": "downloaded",
+      "refresh": true,
+      "downloaded_resources": 10,
+      "error": null
+    },
+    {
+      "match_id": 4590,
+      "start_date": "2026-12-23 19:30:00",
+      "home_team_name": "Krefeld Pinguine",
+      "away_team_name": "Grizzlys Wolfsburg",
+      "action": "downloaded",
+      "refresh": true,
+      "downloaded_resources": 10,
+      "error": null
+    },
+    {
+      "match_id": 4591,
+      "start_date": "2026-12-23 19:30:00",
+      "home_team_name": "Adler Mannheim",
+      "away_team_name": "Straubing Tigers",
+      "action": "downloaded",
+      "refresh": true,
+      "downloaded_resources": 10,
+      "error": null
+    },
+    {
+      "match_id": 4592,
+      "start_date": "2026-12-23 19:30:00",
+      "home_team_name": "Pinguins Bremerhaven",
+      "away_team_name": "ERC Ingolstadt",
+      "action": "downloaded",
+      "refresh": true,
+      "downloaded_resources": 10,
+      "error": null
+    },
+    {
+      "match_id": 4593,
+      "start_date": "2026-12-23 19:30:00",
+      "home_team_name": "Iserlohn Roosters",
+      "away_team_name": "Eisbären Berlin",
+      "action": "downloaded",
+      "refresh": true,
+      "downloaded_resources": 10,
+      "error": null
+    },
+    {
+      "match_id": 4594,
+      "start_date": "2026-12-23 19:30:00",
+      "home_team_name": "EHC Red Bull München",
+      "away_team_name": "Schwenninger Wild Wings",
+      "action": "downloaded",
+      "refresh": true,
+      "downloaded_resources": 10,
       "error": null
     }
   ],
