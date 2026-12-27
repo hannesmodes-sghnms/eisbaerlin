@@ -1,6 +1,6 @@
 # DEL 2026/27 data quality
 
-Generated: 2026-12-26T10:24:21Z
+Generated: 2026-12-27T10:34:15Z
 
 ## Totals
 
