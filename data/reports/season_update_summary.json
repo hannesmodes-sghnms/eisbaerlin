@@ -1,15 +1,15 @@
 {
   "season": 2026,
   "game_type": 1,
-  "generated_at_utc": "2026-12-27T10:34:15Z",
+  "generated_at_utc": "2026-12-28T12:00:15Z",
   "schedule_matches": 364,
-  "completed_matches": 207,
+  "completed_matches": 213,
   "refreshed_matches": 0,
-  "downloaded_matches": 3,
+  "downloaded_matches": 9,
   "skipped_matches": 204,
   "failed_downloads": 0,
-  "imported_matches": 204,
-  "rebuilt_matches": 0,
+  "imported_matches": 210,
+  "rebuilt_matches": 6,
   "failed_imports": 3,
   "db_path": "data/del_2026_27.duckdb",
   "quality_report_path": "data/reports/season_quality.json",
@@ -2082,6 +2082,66 @@
       "action": "skipped",
       "refresh": false,
       "downloaded_resources": 0,
+      "error": null
+    },
+    {
+      "match_id": 4596,
+      "start_date": "2026-12-27 14:00:00",
+      "home_team_name": "Augsburger Panther",
+      "away_team_name": "Nürnberg Ice Tigers",
+      "action": "downloaded",
+      "refresh": true,
+      "downloaded_resources": 10,
+      "error": null
+    },
+    {
+      "match_id": 4600,
+      "start_date": "2026-12-27 14:00:00",
+      "home_team_name": "Grizzlys Wolfsburg",
+      "away_team_name": "Eisbären Berlin",
+      "action": "downloaded",
+      "refresh": true,
+      "downloaded_resources": 10,
+      "error": null
+    },
+    {
+      "match_id": 4597,
+      "start_date": "2026-12-27 16:30:00",
+      "home_team_name": "Pinguins Bremerhaven",
+      "away_team_name": "Iserlohn Roosters",
+      "action": "downloaded",
+      "refresh": true,
+      "downloaded_resources": 10,
+      "error": null
+    },
+    {
+      "match_id": 4598,
+      "start_date": "2026-12-27 16:30:00",
+      "home_team_name": "ERC Ingolstadt",
+      "away_team_name": "EHC Red Bull München",
+      "action": "downloaded",
+      "refresh": true,
+      "downloaded_resources": 10,
+      "error": null
+    },
+    {
+      "match_id": 4599,
+      "start_date": "2026-12-27 16:30:00",
+      "home_team_name": "Straubing Tigers",
+      "away_team_name": "Krefeld Pinguine",
+      "action": "downloaded",
+      "refresh": true,
+      "downloaded_resources": 10,
+      "error": null
+    },
+    {
+      "match_id": 4595,
+      "start_date": "2026-12-27 19:00:00",
+      "home_team_name": "Löwen Frankfurt",
+      "away_team_name": "Kölner Haie",
+      "action": "downloaded",
+      "refresh": true,
+      "downloaded_resources": 10,
       "error": null
     }
   ],
