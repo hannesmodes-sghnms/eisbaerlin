@@ -2807,7 +2807,7 @@
     {
       "match_id": 4601,
       "start_date": "2026-12-29 19:30:00",
-      "status": "BEFORE_MATCH",
+      "status": "AFTER_MATCH",
       "home_team_id": 11,
       "home_team_name": "Kölner Haie",
       "away_team_id": 12,
@@ -2820,7 +2820,7 @@
     {
       "match_id": 4602,
       "start_date": "2026-12-29 19:30:00",
-      "status": "BEFORE_MATCH",
+      "status": "AFTER_MATCH",
       "home_team_id": 3,
       "home_team_name": "Eisbären Berlin",
       "away_team_id": 13,
@@ -2833,7 +2833,7 @@
     {
       "match_id": 4603,
       "start_date": "2026-12-29 19:30:00",
-      "status": "BEFORE_MATCH",
+      "status": "AFTER_MATCH",
       "home_team_id": 5,
       "home_team_name": "Krefeld Pinguine",
       "away_team_id": 9,
@@ -2846,7 +2846,7 @@
     {
       "match_id": 4604,
       "start_date": "2026-12-29 19:30:00",
-      "status": "BEFORE_MATCH",
+      "status": "AFTER_MATCH",
       "home_team_id": 6,
       "home_team_name": "Straubing Tigers",
       "away_team_id": 8,
@@ -2859,7 +2859,7 @@
     {
       "match_id": 4605,
       "start_date": "2026-12-29 19:30:00",
-      "status": "BEFORE_MATCH",
+      "status": "AFTER_MATCH",
       "home_team_id": 15,
       "home_team_name": "Schwenninger Wild Wings",
       "away_team_id": 44,
