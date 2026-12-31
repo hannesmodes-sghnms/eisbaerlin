@@ -1,36 +1,36 @@
 # DEL 2026/27 data quality
 
-Generated: 2026-12-30T11:00:00Z
+Generated: 2026-12-31T11:21:28Z
 
 ## Totals
 
-- Matches: 215
-- Shots: 23189
-- Shifts: 164936
-- Faceoffs: 12357
-- Events: 5390
-- Player game stats: 11412
-- Team game stats: 430
+- Matches: 216
+- Shots: 23309
+- Shifts: 165755
+- Faceoffs: 12425
+- Events: 5415
+- Player game stats: 11466
+- Team game stats: 432
 - Unclassified shot zones: 0
 - Reconstructed goal shots: 6
 
 ## On-ice quality
 
-- Exact: 22961
+- Exact: 23081
 - Boundary adjusted: 117
 - Low confidence: 106
 
 ## D-zone faceoff sequences
 
-- D-zone faceoff -> shot <=10s: 242
-- Won D-zone faceoff -> shot <=10s: 187
+- D-zone faceoff -> shot <=10s: 243
+- Won D-zone faceoff -> shot <=10s: 188
 
 ## Cross-source integrity
 
 - Hard failures: 0
 - Warnings: 264
-- Goal events checked: 1282
-- Goal shots checked: 1264
+- Goal events checked: 1289
+- Goal shots checked: 1271
 
 ### Warnings
 
@@ -305,3 +305,4 @@ Generated: 2026-12-30T11:00:00Z
 | 4603 | 2026-12-29 | Krefeld Pinguine – Pinguins Bremerhaven | 104 | 63 | 772 | 1 | 0 |
 | 4604 | 2026-12-29 | Straubing Tigers – Grizzlys Wolfsburg | 103 | 59 | 810 | 0 | 0 |
 | 4605 | 2026-12-29 | Schwenninger Wild Wings – Löwen Frankfurt | 103 | 62 | 779 | 0 | 1 |
+| 4606 | 2026-12-30 | ERC Ingolstadt – Iserlohn Roosters | 120 | 68 | 819 | 0 | 0 |

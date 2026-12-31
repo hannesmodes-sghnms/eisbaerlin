@@ -4,7 +4,7 @@
     "abbr": "EBB",
     "name": "Eisbären Berlin"
   },
-  "generated_at": "2026-12-30T11:00:17.080880+00:00",
+  "generated_at": "2026-12-31T11:21:50.226443+00:00",
   "completed_games": [
     {
       "match_id": 4602,
@@ -575,7 +575,7 @@
             "context": "wenigste Tore durch Verteidiger",
             "shared_rank": false,
             "comparison_value": 0.387,
-            "comparison_rank": 11,
+            "comparison_rank": 12,
             "comparison_shared_rank": false
           },
           {
@@ -631,7 +631,7 @@
       },
       "del_insight": {
         "available": true,
-        "snapshot_at": "2026-12-30T11:00:06Z",
+        "snapshot_at": "2026-12-31T11:21:37Z",
         "rows": [
           {
             "label": "Pässe",
@@ -975,7 +975,7 @@
           "sa_5v5": 439,
           "ga_5v5": 37,
           "save_pct_5v5": 91.6,
-          "gsaa_5v5": 2.76,
+          "gsaa_5v5": 2.78,
           "slot_sa_5v5": 141,
           "slot_save_pct_5v5": 80.9,
           "last5_games": 5,
@@ -996,7 +996,7 @@
           "sa_5v5": 271,
           "ga_5v5": 27,
           "save_pct_5v5": 90.0,
-          "gsaa_5v5": -2.46,
+          "gsaa_5v5": -2.45,
           "slot_sa_5v5": 80,
           "slot_save_pct_5v5": 76.2,
           "last5_games": 5,
@@ -1171,6 +1171,21 @@
             "comparison_shared_rank": true
           },
           {
+            "key": "pp_goals_for_per_game",
+            "label": "Powerplay-Tore / Spiel",
+            "category": "Special Teams",
+            "tier": "bottom3",
+            "rank": 11,
+            "league_size": 14,
+            "kind": "decimal",
+            "value": 0.484,
+            "context": "wenigste Powerplay-Tore pro Spiel",
+            "shared_rank": true,
+            "comparison_value": 0.613,
+            "comparison_rank": 7,
+            "comparison_shared_rank": false
+          },
+          {
             "key": "goal_diff_per_game",
             "label": "Tordifferenz / Spiel",
             "category": "Bilanz",
@@ -1198,21 +1213,6 @@
             "shared_rank": false,
             "comparison_value": 102.931,
             "comparison_rank": 2,
-            "comparison_shared_rank": false
-          },
-          {
-            "key": "pp_goals_for_per_game",
-            "label": "Powerplay-Tore / Spiel",
-            "category": "Special Teams",
-            "tier": "bottom3",
-            "rank": 12,
-            "league_size": 14,
-            "kind": "decimal",
-            "value": 0.484,
-            "context": "wenigste Powerplay-Tore pro Spiel",
-            "shared_rank": false,
-            "comparison_value": 0.613,
-            "comparison_rank": 7,
             "comparison_shared_rank": false
           },
           {
@@ -1493,7 +1493,7 @@
       },
       "del_insight": {
         "available": true,
-        "snapshot_at": "2026-12-30T11:00:06Z",
+        "snapshot_at": "2026-12-31T11:21:37Z",
         "rows": [
           {
             "label": "Pässe",
@@ -1837,7 +1837,7 @@
           "sa_5v5": 580,
           "ga_5v5": 44,
           "save_pct_5v5": 92.4,
-          "gsaa_5v5": 8.53,
+          "gsaa_5v5": 8.55,
           "slot_sa_5v5": 212,
           "slot_save_pct_5v5": 83.0,
           "last5_games": 5,
@@ -1978,21 +1978,6 @@
             "comparison_value": 3.742,
             "comparison_rank": 9,
             "comparison_shared_rank": true
-          },
-          {
-            "key": "shooting_pct_5v5",
-            "label": "Schussquote 5v5",
-            "category": "Effizienz",
-            "tier": "top3",
-            "rank": 3,
-            "league_size": 14,
-            "kind": "percent",
-            "value": 9.899,
-            "context": "höchste Schussquote bei 5v5",
-            "shared_rank": false,
-            "comparison_value": 10.326,
-            "comparison_rank": 2,
-            "comparison_shared_rank": false
           },
           {
             "key": "slot_sog_against_per_game",
@@ -2272,7 +2257,7 @@
       },
       "del_insight": {
         "available": true,
-        "snapshot_at": "2026-12-30T11:00:06Z",
+        "snapshot_at": "2026-12-31T11:21:37Z",
         "rows": [
           {
             "label": "Pässe",
@@ -2616,7 +2601,7 @@
           "sa_5v5": 461,
           "ga_5v5": 42,
           "save_pct_5v5": 90.9,
-          "gsaa_5v5": -0.25,
+          "gsaa_5v5": -0.23,
           "slot_sa_5v5": 136,
           "slot_save_pct_5v5": 77.9,
           "last5_games": 5,
@@ -2637,7 +2622,7 @@
           "sa_5v5": 235,
           "ga_5v5": 30,
           "save_pct_5v5": 87.2,
-          "gsaa_5v5": -8.72,
+          "gsaa_5v5": -8.71,
           "slot_sa_5v5": 81,
           "slot_save_pct_5v5": 72.8,
           "last5_games": 5,

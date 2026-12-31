@@ -2872,7 +2872,7 @@
     {
       "match_id": 4606,
       "start_date": "2026-12-30 19:30:00",
-      "status": "BEFORE_MATCH",
+      "status": "AFTER_MATCH",
       "home_team_id": 1,
       "home_team_name": "ERC Ingolstadt",
       "away_team_id": 7,
