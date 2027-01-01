@@ -4,7 +4,7 @@
     "abbr": "EBB",
     "name": "Eisbären Berlin"
   },
-  "generated_at": "2026-12-31T11:21:50.226443+00:00",
+  "generated_at": "2027-01-01T11:33:00.403660+00:00",
   "completed_games": [
     {
       "match_id": 4602,
@@ -626,12 +626,12 @@
         ],
         "league_size": 14,
         "qualified": true,
-        "min_games": 23,
+        "min_games": 24,
         "metrics_analyzed": 33
       },
       "del_insight": {
         "available": true,
-        "snapshot_at": "2026-12-31T11:21:37Z",
+        "snapshot_at": "2027-01-01T11:32:50Z",
         "rows": [
           {
             "label": "Pässe",
@@ -975,7 +975,7 @@
           "sa_5v5": 439,
           "ga_5v5": 37,
           "save_pct_5v5": 91.6,
-          "gsaa_5v5": 2.78,
+          "gsaa_5v5": 2.81,
           "slot_sa_5v5": 141,
           "slot_save_pct_5v5": 80.9,
           "last5_games": 5,
@@ -996,7 +996,7 @@
           "sa_5v5": 271,
           "ga_5v5": 27,
           "save_pct_5v5": 90.0,
-          "gsaa_5v5": -2.45,
+          "gsaa_5v5": -2.43,
           "slot_sa_5v5": 80,
           "slot_save_pct_5v5": 76.2,
           "last5_games": 5,
@@ -1182,7 +1182,7 @@
             "context": "wenigste Powerplay-Tore pro Spiel",
             "shared_rank": true,
             "comparison_value": 0.613,
-            "comparison_rank": 7,
+            "comparison_rank": 6,
             "comparison_shared_rank": false
           },
           {
@@ -1488,12 +1488,12 @@
         ],
         "league_size": 14,
         "qualified": true,
-        "min_games": 23,
+        "min_games": 24,
         "metrics_analyzed": 33
       },
       "del_insight": {
         "available": true,
-        "snapshot_at": "2026-12-31T11:21:37Z",
+        "snapshot_at": "2027-01-01T11:32:50Z",
         "rows": [
           {
             "label": "Pässe",
@@ -1837,7 +1837,7 @@
           "sa_5v5": 580,
           "ga_5v5": 44,
           "save_pct_5v5": 92.4,
-          "gsaa_5v5": 8.55,
+          "gsaa_5v5": 8.59,
           "slot_sa_5v5": 212,
           "slot_save_pct_5v5": 83.0,
           "last5_games": 5,
@@ -1858,7 +1858,7 @@
           "sa_5v5": 74,
           "ga_5v5": 10,
           "save_pct_5v5": 86.5,
-          "gsaa_5v5": -3.3,
+          "gsaa_5v5": -3.29,
           "slot_sa_5v5": 29,
           "slot_save_pct_5v5": 75.9,
           "last5_games": 3,
@@ -2040,6 +2040,21 @@
             "comparison_shared_rank": false
           },
           {
+            "key": "pk_pct",
+            "label": "PK% (rekonstr.)",
+            "category": "Special Teams",
+            "tier": "bottom3",
+            "rank": 12,
+            "league_size": 14,
+            "kind": "percent",
+            "value": 75.269,
+            "context": "niedrigste Unterzahl-Erfolgsquote",
+            "shared_rank": false,
+            "comparison_value": 83.146,
+            "comparison_rank": 6,
+            "comparison_shared_rank": false
+          },
+          {
             "key": "shots_on_goal_for_per_game",
             "label": "Schüsse aufs Tor / Spiel",
             "category": "Offensive",
@@ -2052,6 +2067,21 @@
             "shared_rank": false,
             "comparison_value": 32.452,
             "comparison_rank": 2,
+            "comparison_shared_rank": false
+          },
+          {
+            "key": "slot_sog_5v5_for_per_game",
+            "label": "Slot Shots 5v5 / Spiel",
+            "category": "Slot Shots",
+            "tier": "bottom3",
+            "rank": 12,
+            "league_size": 14,
+            "kind": "decimal",
+            "value": 5.844,
+            "context": "wenigste Slot Shots bei 5v5",
+            "shared_rank": false,
+            "comparison_value": 7.677,
+            "comparison_rank": 3,
             "comparison_shared_rank": false
           },
           {
@@ -2130,21 +2160,6 @@
             "comparison_shared_rank": false
           },
           {
-            "key": "slot_sog_5v5_for_per_game",
-            "label": "Slot Shots 5v5 / Spiel",
-            "category": "Slot Shots",
-            "tier": "bottom3",
-            "rank": 13,
-            "league_size": 14,
-            "kind": "decimal",
-            "value": 5.844,
-            "context": "wenigste Slot Shots bei 5v5",
-            "shared_rank": false,
-            "comparison_value": 7.677,
-            "comparison_rank": 3,
-            "comparison_shared_rank": false
-          },
-          {
             "key": "slot_sog_for_per_game",
             "label": "Slot Shots / Spiel",
             "category": "Slot Shots",
@@ -2201,7 +2216,7 @@
             "context": "wenigste Powerplay-Tore pro Spiel",
             "shared_rank": false,
             "comparison_value": 0.613,
-            "comparison_rank": 7,
+            "comparison_rank": 6,
             "comparison_shared_rank": false
           },
           {
@@ -2252,12 +2267,12 @@
         ],
         "league_size": 14,
         "qualified": true,
-        "min_games": 23,
+        "min_games": 24,
         "metrics_analyzed": 33
       },
       "del_insight": {
         "available": true,
-        "snapshot_at": "2026-12-31T11:21:37Z",
+        "snapshot_at": "2027-01-01T11:32:50Z",
         "rows": [
           {
             "label": "Pässe",
@@ -2601,7 +2616,7 @@
           "sa_5v5": 461,
           "ga_5v5": 42,
           "save_pct_5v5": 90.9,
-          "gsaa_5v5": -0.23,
+          "gsaa_5v5": -0.2,
           "slot_sa_5v5": 136,
           "slot_save_pct_5v5": 77.9,
           "last5_games": 5,
@@ -2622,7 +2637,7 @@
           "sa_5v5": 235,
           "ga_5v5": 30,
           "save_pct_5v5": 87.2,
-          "gsaa_5v5": -8.71,
+          "gsaa_5v5": -8.69,
           "slot_sa_5v5": 81,
           "slot_save_pct_5v5": 72.8,
           "last5_games": 5,

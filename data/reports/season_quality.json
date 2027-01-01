@@ -1,32 +1,32 @@
 {
   "season": 2026,
   "game_type": 1,
-  "generated_at_utc": "2026-12-31T11:21:28Z",
+  "generated_at_utc": "2027-01-01T11:32:41Z",
   "totals": {
-    "matches": 216,
-    "player_match_rows": 8887,
-    "shifts": 165755,
-    "shots": 23309,
-    "faceoffs": 12425,
-    "events": 5415,
-    "player_game_stats": 11466,
-    "team_game_stats": 432,
+    "matches": 217,
+    "player_match_rows": 8929,
+    "shifts": 166564,
+    "shots": 23409,
+    "faceoffs": 12482,
+    "events": 5433,
+    "player_game_stats": 11522,
+    "team_game_stats": 434,
     "unclassified_shots": 0,
     "reconstructed_goal_shots": 6
   },
   "on_ice_quality": {
-    "boundary_adjusted": 117,
+    "boundary_adjusted": 118,
     "event_special": 5,
-    "exact": 23081,
+    "exact": 23180,
     "low_confidence": 106
   },
   "manpower": {
-    "5v5": 17249,
-    "5v4": 3583,
-    "4v5": 868,
+    "5v5": 17319,
+    "5v4": 3603,
+    "4v5": 870,
     "6v5": 549,
+    "3v3": 220,
     "4v4": 215,
-    "3v3": 212,
     "5v3": 137,
     "5v6": 123,
     "6v4": 92,
@@ -67,8 +67,8 @@
     "9v6": 1,
     "9v7": 1
   },
-  "dzone_faceoff_to_shot_10s": 243,
-  "dzone_faceoff_win_to_shot_10s": 188,
+  "dzone_faceoff_to_shot_10s": 244,
+  "dzone_faceoff_win_to_shot_10s": 189,
   "per_match": [
     {
       "match_id": 4389,
@@ -2445,16 +2445,27 @@
       "shifts": 819,
       "boundary_adjusted": 0,
       "low_confidence": 0
+    },
+    {
+      "match_id": 4642,
+      "match_date": "2026-12-31",
+      "home_team_name": "Kölner Haie",
+      "away_team_name": "Pinguins Bremerhaven",
+      "shots": 100,
+      "faceoffs": 57,
+      "shifts": 809,
+      "boundary_adjusted": 1,
+      "low_confidence": 0
     }
   ],
   "integrity": {
     "checks": {
-      "team_game_matches": 216,
-      "matches": 216,
-      "team_game_rows": 432,
-      "goal_events": 1289,
-      "goal_shots": 1271,
-      "player_game_rows": 11466,
+      "team_game_matches": 217,
+      "matches": 217,
+      "team_game_rows": 434,
+      "goal_events": 1294,
+      "goal_shots": 1276,
+      "player_game_rows": 11522,
       "hard_failures": 0,
       "warnings": 264
     },
@@ -5510,7 +5521,7 @@
   },
   "pipeline": {
     "schedule_matches": 364,
-    "completed_matches": 219,
+    "completed_matches": 220,
     "failed_downloads": 0,
     "failed_imports": 3,
     "import_errors": [
