@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2027-01-01T11:32:50Z",
+  "generated_at_utc": "2027-01-02T10:39:51Z",
   "season": "2026-27",
   "phase": "hauptrunde",
   "source": "PENNY DEL / Wisehockey public player statistics",
@@ -2756,6 +2756,23 @@
       "xg_avg": 0.03,
       "goals": 2,
       "xg_diff": 0.09
+    },
+    {
+      "player_id": 4921,
+      "team_id": 8,
+      "jersey": 92,
+      "player_name": "Tracey Brayden",
+      "position": "S",
+      "passes_completed": 0,
+      "passes_attempted": 0,
+      "pass_pct": 0.0,
+      "total_pass_distance_m": 0,
+      "forward_pass_distance_m": 0,
+      "received_passes": 0,
+      "xg_sum": 0.0,
+      "xg_avg": 0.0,
+      "goals": 0,
+      "xg_diff": 0.0
     },
     {
       "player_id": 1846,
@@ -6838,7 +6855,7 @@
       "xg_sum": 94.88,
       "goals": 83,
       "xg_diff": -11.88,
-      "players": 28,
+      "players": 29,
       "xg_per_game": null
     },
     {
@@ -6968,5 +6985,5 @@
       "xg_per_game": null
     }
   ],
-  "content_sha256": "a658e09de218aa4eb6bcf38b954f8222355e62437bea4751482821996ec8c97e"
+  "content_sha256": "935b6513c5b5294161e801df93bcbd9a077b1a3012acf810bd86c2d28ad47afe"
 }
